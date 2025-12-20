@@ -1,0 +1,139 @@
+{
+  "created_at": "2025-12-11T18:34:08.106Z",
+  "last_updated": "2025-12-11T18:34:08.106Z",
+  "module_id": "mod_1765477600902",
+  "module_title": "pp1",
+  "total_count": 10,
+  "questions": [
+    {
+      "question": "Wat wordt bedoeld met externe soevereiniteit in de context van de opkomst van de soevereine staat?",
+      "options": [
+        "onderwerping",
+        "onafhankelijk",
+        "kerkelijke macht",
+        "intern gezag"
+      ],
+      "correct_answer": "onafhankelijk",
+      "topic": "Externe en interne soevereiniteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving past het best bij de middeleeuwse respublica christiana?",
+      "options": [
+        "een gelaagde orde van besturen in de christenheid",
+        "een louter nationale en seculiere rechtsorde",
+        "een feodaal contract tussen gelijke vorsten",
+        "een strikt territoriale soevereine staat"
+      ],
+      "correct_answer": "een gelaagde orde van besturen in de christenheid",
+      "topic": "Respublica Christiana",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke factor droeg het meest bij tot de versnippering van de rechtsmacht in de middeleeuwse orde van de Christenheid?",
+      "options": [
+        "het feodale en heerlijk stelsel in Europa",
+        "de universele macht van de keizer",
+        "de Gregoriaanse Revolutie in Rome",
+        "de codificatie door Justinianus"
+      ],
+      "correct_answer": "het feodale en heerlijk stelsel in Europa",
+      "topic": "Feodaliteit en rechtsversnippering",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was een centraal gevolg van de Gregoriaanse Revolutie voor de positie van de Kerk?",
+      "options": [
+        "versterking van de hiërarchie van kerkelijke rechtbanken",
+        "opheffing van alle wereldlijke rechtbanken",
+        "onderwerping van de paus aan de keizer",
+        "afschaffing van het canonieke recht"
+      ],
+      "correct_answer": "versterking van de hiërarchie van kerkelijke rechtbanken",
+      "topic": "Gregoriaanse Revolutie",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat illustreert het citaat ‘Peccatum non dimittur, nisi restituatur ablatum’ over de kerkelijke rechtsmacht in het externe forum?",
+      "options": [
+        "dat zondevergeving gekoppeld werd aan herstel",
+        "dat alleen de keizer zonden kon vergeven",
+        "dat enkel wereldlijke rechters konden oordelen",
+        "dat eigendom altijd onvervreemdbaar was"
+      ],
+      "correct_answer": "dat zondevergeving gekoppeld werd aan herstel",
+      "topic": "Twee rechtsordes en kerkelijke rechtsmacht",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling over het feodale contract is het meest juist volgens het leerstuk van commendatio en beneficium?",
+      "options": [
+        "het verbond persoonlijke trouw met het verlenen van een leen",
+        "het schafte alle persoonlijke afhankelijkheden af",
+        "het maakte lenen onmiddellijk volledig allodiaal",
+        "het verbood erfelijkheid van feodale rechten"
+      ],
+      "correct_answer": "het verbond persoonlijke trouw met het verlenen van een leen",
+      "topic": "Feodaal stelsel",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe droeg de opkomst van het klassiek canoniek recht bij tot de eenheid binnen de Christenheid?",
+      "options": [
+        "door een gemeenschappelijk corpus van kerkelijk recht te scheppen",
+        "door alle wereldlijke wetten ongeldig te verklaren",
+        "door de pauselijke macht volledig te beperken",
+        "door de Romeinse keizer als hoogste rechter aan te wijzen"
+      ],
+      "correct_answer": "door een gemeenschappelijk corpus van kerkelijk recht te scheppen",
+      "topic": "Canoniek recht en eenheid",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat geeft de formule ‘rex imperator in regno suo’ uit de bulle Per venerabilem (1202) vooral weer?",
+      "options": [
+        "dat een koning binnen zijn rijk soevereine macht bezit",
+        "dat de paus alle wereldlijke macht in handen heeft",
+        "dat de keizer geen enkele rechtsmacht meer heeft",
+        "dat alle koningen aan de steden onderworpen zijn"
+      ],
+      "correct_answer": "dat een koning binnen zijn rijk soevereine macht bezit",
+      "topic": "Opkomst soevereine koninkrijken",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke rol speelde het Romeinse recht (Corpus Juris Civilis) in het Heilig Roomse Rijk volgens de leer van de universele monarchie?",
+      "options": [
+        "het legitimeerde de aanspraak van de keizer op wereldlijke hegemonie",
+        "het werd enkel toegepast in kerkelijke rechtbanken",
+        "het diende uitsluitend als morele richtlijn",
+        "het werd vervangen door louter gewoonterecht"
+      ],
+      "correct_answer": "het legitimeerde de aanspraak van de keizer op wereldlijke hegemonie",
+      "topic": "Corpus Juris Civilis en universele monarchie",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Waarom wordt het aftreden van Karel V vaak gezien als een symbolische afsluiting van de respublica christiana?",
+      "options": [
+        "omdat het de overgang naar territoriale soevereine staten markeert",
+        "omdat daarmee het feodale stelsel volledig hersteld werd",
+        "omdat de paus toen alle wereldlijke macht verkreeg",
+        "omdat het Ottomaanse rijk ophield te bestaan"
+      ],
+      "correct_answer": "omdat het de overgang naar territoriale soevereine staten markeert",
+      "topic": "Crisis respublica christiana en Karel V",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    }
+  ]
+}

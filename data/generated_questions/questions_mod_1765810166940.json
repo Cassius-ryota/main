@@ -1,0 +1,139 @@
+{
+  "created_at": "2025-12-15T14:53:28.190Z",
+  "last_updated": "2025-12-15T14:53:28.190Z",
+  "module_id": "mod_1765810166940",
+  "module_title": "filosofie pp2",
+  "total_count": 10,
+  "questions": [
+    {
+      "question": "Welke uitspraak vat het best de kern van Heraclitus’ filosofie van het worden samen?",
+      "options": [
+        "Alles vloeit, niets blijft.",
+        "Het zijnde is onveranderlijk.",
+        "Kennis is deugd en inzicht.",
+        "Geluk is afwezigheid van pijn."
+      ],
+      "correct_answer": "Alles vloeit, niets blijft.",
+      "topic": "Heraclitus – filosofie van het worden",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Parmenides stelt dat alleen het zijnde werkelijk is. Welke implicatie volgt daar volgens het leerstofkader logisch uit?",
+      "options": [
+        "Werkelijke verandering is onmogelijk.",
+        "Oorlog is de vader van alles.",
+        "Genot is het hoogste goed.",
+        "Deugd is gelijk aan inzicht."
+      ],
+      "correct_answer": "Werkelijke verandering is onmogelijk.",
+      "topic": "Parmenides – filosofie van het zijn",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "De overgang van mythos naar logos in de Griekse oudheid duidt vooral op:",
+      "options": [
+        "Van godenverhalen naar rationele verklaring.",
+        "Van democratie naar aristocratie.",
+        "Van handel naar landbouwsamenleving.",
+        "Van beeldende kunst naar muziek."
+      ],
+      "correct_answer": "Van godenverhalen naar rationele verklaring.",
+      "topic": "Oudheid – van mythos naar logos",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Heraclitus noemt ‘oorlog de vader van alles’. Hoe kan deze uitspraak het best filosofisch geïnterpreteerd worden?",
+      "options": [
+        "Conflict is constitutief voor orde.",
+        "Vrede is het hoogste morele doel.",
+        "Politiek geweld is steeds onrecht.",
+        "Goden bepalen elke menselijke daad."
+      ],
+      "correct_answer": "Conflict is constitutief voor orde.",
+      "topic": "Heraclitus – conflict en kosmos",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke tegenstelling staat centraal bij de ethische problematiek in de Griekse polis volgens de leerstof?",
+      "options": [
+        "Physis tegenover nomos.",
+        "Ziel tegenover lichaam.",
+        "Vrede tegenover oorlog.",
+        "Genot tegenover plicht."
+      ],
+      "correct_answer": "Physis tegenover nomos.",
+      "topic": "Ethiek – physis vs. nomos",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Waarom creëerde de overgang van phulai naar dèmoi in Athene volgens de leerstof een ‘ethisch vacuüm’?",
+      "options": [
+        "Traditionele bloedwraak verdween zonder nieuwe normen.",
+        "De landbouw werd volledig gemonopoliseerd.",
+        "Religieuze rituelen werden strenger voorgeschreven.",
+        "Filosofie werd wettelijk verboden in Athene."
+      ],
+      "correct_answer": "Traditionele bloedwraak verdween zonder nieuwe normen.",
+      "topic": "Ethiek – democratie en ethisch vacuüm",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat typeert de sofisten volgens het leerstofkader het meest?",
+      "options": [
+        "Rondtrekkende leraren in democratisch Athene.",
+        "Monastieke kloosterorden in de polis.",
+        "Koninklijke raadslieden van Sparta.",
+        "Priesters van de traditionele culten."
+      ],
+      "correct_answer": "Rondtrekkende leraren in democratisch Athene.",
+      "topic": "Sofisten – rol in Athene",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe verhoudt Socrates’ ethisch intellectualisme zich tot het relativisme van (sommige) sofisten?",
+      "options": [
+        "Socrates verdedigt objectieve deugd als inzicht.",
+        "Socrates verwerpt alle vormen van dialoog.",
+        "Socrates stelt dat waarheid louter retoriek is.",
+        "Socrates ontkent het bestaan van morele kennis."
+      ],
+      "correct_answer": "Socrates verdedigt objectieve deugd als inzicht.",
+      "topic": "Socrates – ethisch intellectualisme",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk verschil in methode tussen sofisten en Socrates volgens de leerstof?",
+      "options": [
+        "Sofisten gebruiken monoloog, Socrates dialoog.",
+        "Sofisten schrijven gedichten, Socrates schildert.",
+        "Sofisten vereren goden, Socrates verwerpt religie.",
+        "Sofisten verbieden vragen, Socrates zwijgt steeds."
+      ],
+      "correct_answer": "Sofisten gebruiken monoloog, Socrates dialoog.",
+      "topic": "Sofisten vs. Socrates – methode",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "De ‘systeembouwers’ Plato en Aristoteles sluiten aan bij de natuurfilosofen, maar gaan verder. Welke omschrijving past het best bij hun rol volgens de leerstof?",
+      "options": [
+        "Zij ontwikkelen omvattende filosofische systemen.",
+        "Zij beperken zich tot losse aforismen.",
+        "Zij verwerpen alle eerdere denkers volledig.",
+        "Zij schrijven enkel over schilderkunst."
+      ],
+      "correct_answer": "Zij ontwikkelen omvattende filosofische systemen.",
+      "topic": "Plato & Aristoteles – systeembouwers",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    }
+  ]
+}

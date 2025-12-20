@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Exam Generator</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Main layout wrapper -->
+    <div class="page-container">
+
+        <!-- App Explanation Section -->
+        <section class="app-info">
+            <h1>AI Examination Builder</h1>
+            <p>
+                Upload or select a learning module containing your course material.
+                Then configure how you want your exam to look and generate or recall questions.
+            </p>
+
+            <!-- 🧠 Module Manager -->
+            <div class="module-manager">
+                <div class="toggle-group module-mode-toggle">
+                    <label>
+                        <input type="radio" name="moduleMode" value="new" checked />
+                        <span>New module</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="moduleMode" value="select" />
+                        <span>Select module</span>
+                    </label>
+                </div>
+
+                <!-- New Module View -->
+                <div id="module-new" class="module-view">
+                    <div class="form-group">
+                        <label for="module-name">Module name</label>
+                        <input type="text" id="module-name" placeholder="e.g. Problem Solving – Chapter 3" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="module-file">Upload module file (ppt only for now)</label>
+                        <input type="file" id="module-file" accept=".ppt,.pptx" />
+                    </div>
+
+                    <button id="save-module-btn">Save module</button>
+                </div>
+
+                <!-- Select Module View -->
+              <div id="module-select" class="module-view hidden">
+                <div class="form-group">
+                    <span class="label">Select an existing module</span>
+
+                    <div id="module-list" class="module-list-box">
+                        <!-- JS will insert module items here -->
+                        <!-- Example of one item:
+                        <div class="module-item" data-id="mod_001">My Module Name</div>
+                        -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Exam Settings Section -->
+        <section class="exam-settings">
+            <h2>Exam Settings</h2>
+
+            <!-- Mode Toggle: Generate vs Recall vs Terms -->
+            <div class="form-group">
+                <span class="label">Question Mode</span>
+                <div class="toggle-group" id="mode-toggle">
+                    <label>
+                        <input type="radio" name="mode" value="generate" checked />
+                        <span>Generate</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="mode" value="recall" />
+                        <span>Recall</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="mode" value="terms" />
+                        <span>Terms</span>
+                    </label>
+                </div>
+            </div>
+            <!-- Question Type Toggle -->
+            <div class="form-group" id="question-type-group">
+                <span class="label">Question Type</span>
+                <div class="toggle-group" id="question-type-toggle">
+                    <label>
+                        <input type="radio" name="questionType" value="mcq" checked />
+                        <span>MCQ</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="questionType" value="open" />
+                        <span>Open Q</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="questionType" value="essay" />
+                        <span>Essay</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Recall Mode: Question Mix Options (hidden by default) -->
+            <div class="form-group hidden" id="recall-mix-group">
+                <span class="label">Question Mix</span>
+                <div class="question-mix-inputs">
+                    <div class="mix-input-row">
+                        <label for="mcq-count">MCQ:</label>
+                        <input type="range" id="mcq-count" min="0" max="20" value="0" />
+                        <span class="mix-counter"><span id="mcq-counter">0</span> / <span id="mcq-max">0</span></span>
+                    </div>
+                    <div class="mix-input-row">
+                        <label for="open-count">Open Q:</label>
+                        <input type="range" id="open-count" min="0" max="20" value="0" />
+                        <span class="mix-counter"><span id="open-counter">0</span> / <span id="open-max">0</span></span>
+                    </div>
+                    <div class="mix-input-row">
+                        <label for="essay-count">Essay:</label>
+                        <input type="range" id="essay-count" min="0" max="20" value="0" />
+                        <span class="mix-counter"><span id="essay-counter">0</span> / <span id="essay-max">0</span></span>
+                    </div>
+                </div>
+            </div>
+            
+                <!-- Question Amount Slider (for Generate mode) -->
+                 <div class="form-group" id="question-amount-group">
+                    <span class="label">Number of Questions</span>
+                    <div class="slider-row">
+                        <input 
+                            type="range" 
+                            id="question-amount" 
+                            min="1" 
+                            max="20" 
+                            value="5" 
+                        />
+                        <input 
+                            type="number" 
+                            id="question-amount-counter" 
+                            min="1" 
+                            max="20" 
+                            value="5"
+                        />
+                    </div>
+                </div>
+            <!-- Difficulty Toggle -->
+            <div class="form-group">
+                <span class="label">Difficulty</span>
+                <div class="toggle-group" id="difficulty-toggle">
+                    <label>
+                        <input type="radio" name="difficulty" value="mixed" checked />
+                        <span>Mixed</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="difficulty" value="low" />
+                        <span>Low level</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="difficulty" value="high" />
+                        <span>High level</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Settings Actions -->
+            <div class="settings-actions">
+                <button id="generate-exam-btn" type="button">Generate Questions</button>
+            </div>
+            
+            <!-- Terms Filter (hidden by default, shown in Terms mode) -->
+            <div class="form-group hidden" id="terms-filter-group">
+                <span class="label">Filter by Module</span>
+                <select id="terms-module-filter">
+                    <option value="all">All Modules</option>
+                    <!-- Populated by JS -->
+                </select>
+                
+                <span class="label">Filter by Date</span>
+                <select id="terms-date-filter">
+                    <option value="all">All Dates</option>
+                    <!-- Populated by JS -->
+                </select>
+            </div>
+        </section>
+
+        <!-- Exam Content Section -->
+        <section class="exam-container">
+            <h2>Your Examination</h2>
+            
+            <div id="exam-content">
+                <!-- Questions, input boxes, and corrections will be injected here -->
+                <p class="placeholder">Your questions will appear here once generated.</p>
+            </div>
+
+            <div class="exam-actions">
+                <button id="submit-answers-btn" disabled>Submit Answers</button>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 AI Examination Tool – Powered by LLM technology</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

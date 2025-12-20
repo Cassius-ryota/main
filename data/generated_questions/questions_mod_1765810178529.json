@@ -1,0 +1,139 @@
+{
+  "created_at": "2025-12-15T14:56:16.452Z",
+  "last_updated": "2025-12-15T14:56:16.452Z",
+  "module_id": "mod_1765810178529",
+  "module_title": "filosofie pp3",
+  "total_count": 10,
+  "questions": [
+    {
+      "question": "Welke stelling vat het onderscheid tussen de zintuiglijke wereld en de ideeënwereld bij Plato het best samen?",
+      "options": [
+        "tijdelijke beelden",
+        "eeuwige vormen",
+        "stoffelijke ziel",
+        "relatieve normen"
+      ],
+      "correct_answer": "B",
+      "topic": "Plato - epistemologie (twee werelden leer)",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Plato de hoogste Idee die hij vergelijkt met de zon in de Politeia?",
+      "options": [
+        "deugd",
+        "het Goede",
+        "ware zijn",
+        "zuivere ziel"
+      ],
+      "correct_answer": "B",
+      "topic": "Plato - Idee van het Goede",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitspraak sluit het best aan bij Plato’s opvatting dat filosofen zich oefenen in het ‘leren sterven’ (Phaedo)?",
+      "options": [
+        "ze zoeken losmaking",
+        "zij vereren lichamen",
+        "zij verwerpen inzicht",
+        "ze volgen sofisten"
+      ],
+      "correct_answer": "A",
+      "topic": "Plato - ethiek en zielsleer",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke term hoort het meest direct bij Plato’s opvatting dat kennis herinnering is?",
+      "options": [
+        "mimesis",
+        "anamnese",
+        "dialectiek",
+        "mythische logos"
+      ],
+      "correct_answer": "B",
+      "topic": "Plato - methode van kennisverwerving",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe verhouden volgens Plato ziel en staat zich in zijn ethisch-politieke denken?",
+      "options": [
+        "ze zijn parallel",
+        "zij zijn tegengesteld",
+        "zij vallen samen",
+        "zij zijn onkenbaar"
+      ],
+      "correct_answer": "A",
+      "topic": "Plato - ethiek en politieke filosofie",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke filosofische beweging uit de late oudheid sluit het nauwst aan bij een verdere uitwerking van Plato’s ideeënleer?",
+      "options": [
+        "epicurisme",
+        "neoplatonisme",
+        "stoicijnse leer",
+        "sofistische praxis"
+      ],
+      "correct_answer": "B",
+      "topic": "Late oudheid en platonische traditie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat illustreert de metafoor van de tweespan paarden in de Phaedrus vooral over de menselijke ziel?",
+      "options": [
+        "haar innerlijke tweestrijd",
+        "haar stoffelijke oorsprong",
+        "haar politieke taak",
+        "haar zintuiglijkheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Plato - zielsleer (Phaedrus)",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de overgang van mythos naar logos kenmerkend voor de natuurfilosofen zoals Heraclitus en Parmenides?",
+      "options": [
+        "rationele verklaring",
+        "mythische verhalen",
+        "politieke retoriek",
+        "religieuze ritus"
+      ],
+      "correct_answer": "A",
+      "topic": "Oudheid - van mythos naar logos",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke houding neemt Socrates in ten opzichte van het ethisch relativisme van de sofisten?",
+      "options": [
+        "kritische afwijzing",
+        "volledige instemming",
+        "politieke neutraliteit",
+        "agnostische twijfel"
+      ],
+      "correct_answer": "A",
+      "topic": "Socrates en sofisten - ethiek",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de scala amoris in het Symposium het eindpunt van de filosofische weg van de liefde?",
+      "options": [
+        "een mooi lichaam",
+        "schoonheid zelf",
+        "politieke macht",
+        "zinnelijk genot"
+      ],
+      "correct_answer": "B",
+      "topic": "Plato - eros en scala amoris",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    }
+  ]
+}

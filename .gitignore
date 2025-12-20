@@ -1,0 +1,16 @@
+# Environment variables - NEVER commit this!
+.env
+
+# Node modules
+node_modules/
+
+# Uploaded files (may contain sensitive data)
+data/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

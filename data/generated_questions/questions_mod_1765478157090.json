@@ -1,0 +1,139 @@
+{
+  "created_at": "2025-12-11T18:39:31.230Z",
+  "last_updated": "2025-12-11T18:39:31.230Z",
+  "module_id": "mod_1765478157090",
+  "module_title": "pp1 filosofie",
+  "total_count": 10,
+  "questions": [
+    {
+      "question": "Wat is volgens het cursusmateriaal een centraal doel van het vak 'Fundamentele wijsbegeerte'?",
+      "options": [
+        "kennis van termen",
+        "reflectief denken",
+        "praktische vaardigheden",
+        "economische analyse"
+      ],
+      "correct_answer": "reflectief denken",
+      "topic": "Leerdoelen van het vak",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke combinatie beschrijft het beste de evaluatievorm van het vak 'Fundamentele wijsbegeerte'?",
+      "options": [
+        "mondeling examen",
+        "schriftelijk examen",
+        "permanent werk",
+        "groepspresentatie"
+      ],
+      "correct_answer": "schriftelijk examen",
+      "topic": "Evaluatievorm",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitspraak sluit het nauwst aan bij Hegels idee over de historiciteit van de filosofie, zoals in de cursus vermeld?",
+      "options": [
+        "tijdloze waarheid",
+        "tijd in gedachten",
+        "eeuwige beginselen",
+        "universele maatstaf"
+      ],
+      "correct_answer": "tijd in gedachten",
+      "topic": "Historiciteit van de filosofie (Hegel)",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens het leermateriaal een belangrijk verschil tussen filosofie en ideologie?",
+      "options": [
+        "absolute zekerheid",
+        "open voor kritiek",
+        "religieuze basis",
+        "afkeer van debat"
+      ],
+      "correct_answer": "open voor kritiek",
+      "topic": "Filosofie versus ideologie",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in de cursus genoemd als kenmerk van een wereldbeeld?",
+      "options": [
+        "vrij gekozen kader",
+        "onveranderlijk systeem",
+        "bestaanshorizon",
+        "puur rationeel"
+      ],
+      "correct_answer": "bestaanshorizon",
+      "topic": "Wereldbeelden",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe verhoudt de filosofische canon zich volgens de cursus tot de geschiedenis?",
+      "options": [
+        "volledig tijdloos",
+        "historisch bepaald",
+        "louter subjectief",
+        "puur politiek"
+      ],
+      "correct_answer": "historisch bepaald",
+      "topic": "Canon",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke overgang wordt in de oudheid beschreven als de beweging van 'mythos' naar 'logos'?",
+      "options": [
+        "van ritueel naar wet",
+        "van verhaal naar rede",
+        "van kunst naar moraal",
+        "van geloof naar macht"
+      ],
+      "correct_answer": "van verhaal naar rede",
+      "topic": "Mythos naar logos",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de cursus een kenmerk van de mythische benadering (mythos) in tegenstelling tot de filosofische benadering?",
+      "options": [
+        "kritische analyse",
+        "niet kritisch",
+        "empirisch onderzoek",
+        "logische bewijsvoering"
+      ],
+      "correct_answer": "niet kritisch",
+      "topic": "Mythos versus logos",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Waarom wordt de filosofie in de cursus beschreven als 'wezenlijk historisch'?",
+      "options": [
+        "tijdloze dogma",
+        "onafhankelijk heden",
+        "veranderende vragen",
+        "zuiver formeel"
+      ],
+      "correct_answer": "veranderende vragen",
+      "topic": "Historiciteit van de filosofie",
+      "cognitive_level": "high",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke filosofische ontwikkeling wordt in het onderdeel 'Oudheid' expliciet verbonden met de oorsprong van de filosofie?",
+      "options": [
+        "politieke theorie",
+        "religieuze mystiek",
+        "natuurfilosofie",
+        "esthetische kunst"
+      ],
+      "correct_answer": "natuurfilosofie",
+      "topic": "Oorsprong filosofie in de oudheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}

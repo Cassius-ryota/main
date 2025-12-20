@@ -1,0 +1,59 @@
+import fs from "fs/promises";
+import path from "path";
+import { fileURLToPath } from "url";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const dbPath = path.join(__dirname, "..", "data", "terms.json");
+
+async function loadDB() {
+    const raw = await fs.readFile(dbPath, "utf-8").catch(() => null);
+
+    if (!raw) {
+        const initial = { terms: [] };
+        await fs.writeFile(dbPath, JSON.stringify(initial, null, 2));
+        return initial;
+    }
+
+    return JSON.parse(raw);
+}
+
+async function saveDB(db) {
+    await fs.writeFile(dbPath, JSON.stringify(db, null, 2));
+}
+
+export async function addTerm(term) {
+    const db = await loadDB();
+    
+    // Check if term already exists (case-insensitive)
+    const exists = db.terms.some(t => t.term.toLowerCase() === term.term.toLowerCase());
+    if (exists) {
+        return { exists: true, term: null };
+    }
+    
+    const newTerm = {
+        id: "term_" + Date.now(),
+        term: term.term,
+        context: term.context || "",
+        question_id: term.question_id || null,
+        module_id: term.module_id || null,
+        saved_at: new Date().toISOString()
+    };
+    
+    db.terms.push(newTerm);
+    await saveDB(db);
+    return { exists: false, term: newTerm };
+}
+
+export async function getTerms() {
+    const db = await loadDB();
+    return db.terms;
+}
+
+export async function deleteTerm(termId) {
+    const db = await loadDB();
+    db.terms = db.terms.filter(t => t.id !== termId);
+    await saveDB(db);
+    return true;
+}

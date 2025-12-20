@@ -1,0 +1,204 @@
+{
+  "created_at": "2025-12-18T12:27:21.984Z",
+  "last_updated": "2025-12-18T12:27:21.984Z",
+  "module_id": "mod_1766060294035",
+  "module_title": "geschiedenis 2",
+  "total_count": 15,
+  "questions": [
+    {
+      "question": "Wat wordt bedoeld met externe soevereiniteit in de context van de opkomst van de soevereine staat?",
+      "options": [
+        "onafhankelijk",
+        "kerkelijke macht",
+        "intern forum",
+        "feodaal stelsel"
+      ],
+      "correct_answer": "onafhankelijk",
+      "topic": "Souvereiniteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe wordt interne soevereiniteit in de leerstof gedefinieerd?",
+      "options": [
+        "alle rechtsmacht",
+        "pauselijk gezag",
+        "keizerlijk recht",
+        "canoniek recht"
+      ],
+      "correct_answer": "alle rechtsmacht",
+      "topic": "Souvereiniteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een centraal kenmerk van de middeleeuwse respublica christiana?",
+      "options": [
+        "gelaagde orde",
+        "absolute koning",
+        "nationale staat",
+        "militaire macht"
+      ],
+      "correct_answer": "gelaagde orde",
+      "topic": "Respublica Christiana",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in de leerstof genoemd als gevolg van het feodale stelsel voor de rechtsmacht?",
+      "options": [
+        "versnippering",
+        "centralisatie",
+        "codificatie",
+        "uniformiteit"
+      ],
+      "correct_answer": "versnippering",
+      "topic": "Feodaliteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe wordt de verhouding tussen heer en vazal in het feodale stelsel juridisch vormgegeven?",
+      "options": [
+        "feodaal contract",
+        "canonieke norm",
+        "keizerlijk edict",
+        "stadsprivilege"
+      ],
+      "correct_answer": "feodaal contract",
+      "topic": "Feodaliteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de leerstof een heerlijkheid?",
+      "options": [
+        "geheel van rechten",
+        "kerkelijk ambt",
+        "keizerlijk hof",
+        "militaire orde"
+      ],
+      "correct_answer": "geheel van rechten",
+      "topic": "Heerlijkheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke drieslag van standen wordt door Adalbero van Laon genoemd?",
+      "options": [
+        "oratores bellatores laboratores",
+        "paupers et divites",
+        "clerus et populus",
+        "rex et barones"
+      ],
+      "correct_answer": "oratores bellatores laboratores",
+      "topic": "Standenmaatschappij",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt het beginsel van judicium parium in?",
+      "options": [
+        "oordeel door gelijken",
+        "recht van beroep",
+        "keizerlijk monopolie",
+        "kerkelijk privilege"
+      ],
+      "correct_answer": "oordeel door gelijken",
+      "topic": "Rechtspraak middeleeuwen",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke paus wordt in verband gebracht met de Gregoriaanse Revolutie?",
+      "options": [
+        "Gregorius VII",
+        "Innocentius IV",
+        "Alexander VI",
+        "Urbanus II"
+      ],
+      "correct_answer": "Gregorius VII",
+      "topic": "Gregoriaanse Revolutie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke verzamelnaam wordt gegeven aan Decretum Gratiani, Liber extra en Liber sextus?",
+      "options": [
+        "Corpus Juris Canonici",
+        "Corpus Juris Civilis",
+        "Liber feudorum",
+        "Codex Theodosianus"
+      ],
+      "correct_answer": "Corpus Juris Canonici",
+      "topic": "Canoniek recht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke vier delen vormen samen het Corpus Juris Civilis van Justinianus?",
+      "options": [
+        "Institutiones Digesta Codex Novellae",
+        "Decretum Liber extra sextus",
+        "Novit ille decretales",
+        "Codex feudorum"
+      ],
+      "correct_answer": "Institutiones Digesta Codex Novellae",
+      "topic": "Romeins recht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke formule uit de Vrede van Augsburg vat het religieuze principe samen?",
+      "options": [
+        "cujus regio, ejus religio",
+        "pacta sunt servanda",
+        "rex imperator in regno suo",
+        "superiorem non recognoscens"
+      ],
+      "correct_answer": "cujus regio, ejus religio",
+      "topic": "Reformatie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitdrukking gebruikt Bartolus van Sassoferrato om een vorst zonder hoger gezag te typeren?",
+      "options": [
+        "superiorem non recognoscens",
+        "dominus mundi",
+        "jus gentium",
+        "imperium et dominium"
+      ],
+      "correct_answer": "superiorem non recognoscens",
+      "topic": "Souvereiniteit middeleeuwen",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke twee dimensies onderscheidt de leerstof in het begrip dominium in de vroegmoderne tijd?",
+      "options": [
+        "imperium en dominium",
+        "jus civile",
+        "jus canonicum",
+        "jus in sacris"
+      ],
+      "correct_answer": "imperium en dominium",
+      "topic": "Dominium",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling verdedigt Francisco de Vitoria over de pauselijke macht in wereldlijke zaken?",
+      "options": [
+        "geen wereldlijke heerser",
+        "absolute monarchie",
+        "civiele wereldmacht",
+        "universeel imperium"
+      ],
+      "correct_answer": "geen wereldlijke heerser",
+      "topic": "Vitoria en pauselijke macht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}
