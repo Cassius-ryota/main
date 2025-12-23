@@ -71,7 +71,7 @@ export async function generateQuestions(moduleContent, options = {}) {
     } else if (difficulty === "high") {
         userPrompt += ` that requires analysis, synthesis, or evaluation (high-level).`;
     } else {
-        userPrompt += ` with a mix of difficulty levels (low-level and high-level).`;
+        userPrompt += ` with a mix of difficulty levels (low-level: recall and understanding, and high-level - analysis, synthesis, or evaluation).`;
     }
 
     if (questionType === "mcq") {
@@ -92,9 +92,10 @@ export async function generateQuestions(moduleContent, options = {}) {
 ]`;
     } else if (questionType === "open") {
         userPrompt += `\n\nFor each question, provide:
-1. The question text (exclusively)
+1. The question (exclusively and maximum 2 sentences)
 2. A topic/category label (the concept being tested)
 3. The cognitive level (high or low)
+Note: If question difficulty is on high, ensure that the answer for open question type is a maximum of 3 sentences.
 
 Strictly use the JSON array:
 [
@@ -134,7 +135,7 @@ Stricly use the JSON array:
             ],
             response_format: { type: "json_object" },
             temperature: 0.7,
-            max_completion_tokens: 2000
+            max_completion_tokens: 5000
         });
 
         const responseText = completion.choices[0].message.content;
