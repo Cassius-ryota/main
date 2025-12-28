@@ -4,11 +4,20 @@ import multer from "multer";
 import path from "path";
 import fs from "fs/promises";
 import { fileURLToPath } from "url";
-import { addModule, getModules, deleteModule } from "./modulesRepo.js";
+import { addModule, getModules, deleteModule, getModulesByFolder, updateModule } from "./modulesRepo.js";
 import { processModuleAndGenerateQuestions, gradeOpenQuestion, gradeEssayQuestion } from "./llm.js";
 import { saveGeneratedQuestions, getSavedQuestionFiles, loadQuestions } from "./questionsRepo.js";
 import { saveSubmission, getAllSubmissions, loadSubmission } from "./submissionsRepo.js";
 import { addTerm, getTerms, deleteTerm } from "./termsRepo.js";
+import { 
+    addFolder, 
+    getFolders, 
+    getFolder, 
+    updateFolder, 
+    deleteFolder, 
+    getFolderTree, 
+    getFolderPath 
+} from "./foldersRepo.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -65,7 +74,7 @@ app.get("/api/modules", async (req, res) => {
 // Save a module
 app.post("/api/modules", upload.single("file"), async (req, res) => {
     try {
-        const { title } = req.body;
+        const { title, folderId } = req.body;
         const file = req.file;
 
         if (!title || !file) {
@@ -75,6 +84,7 @@ app.post("/api/modules", upload.single("file"), async (req, res) => {
         const module = {
             id: "mod_" + Date.now(),
             title: title.trim(),
+            folder_id: folderId || "root",
             original_filename: file.originalname,
             stored_filename: file.filename,
             stored_path: `/data/uploads/${file.filename}`,
@@ -86,6 +96,24 @@ app.post("/api/modules", upload.single("file"), async (req, res) => {
     } catch (err) {
         console.error("Error in POST /api/modules:", err);
         res.status(500).json({ error: "Failed to save module" });
+    }
+});
+
+// Update/rename a module
+app.patch("/api/modules/:moduleId", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const { title } = req.body;
+        
+        if (!title) {
+            return res.status(400).json({ error: "Title is required" });
+        }
+        
+        const updated = await updateModule(moduleId, { title: title.trim() });
+        res.json({ module: updated });
+    } catch (err) {
+        console.error("Error in PATCH /api/modules/:moduleId:", err);
+        res.status(500).json({ error: err.message || "Failed to update module" });
     }
 });
 
@@ -107,6 +135,220 @@ app.delete("/api/modules/:moduleId", async (req, res) => {
     } catch (err) {
         console.error("Error in DELETE /api/modules:", err);
         res.status(500).json({ error: "Failed to delete module" });
+    }
+});
+
+// ========================
+//  FOLDER ROUTES
+// ========================
+
+// Get folder tree
+app.get("/api/folders/tree", async (req, res) => {
+    try {
+        const tree = await getFolderTree();
+        res.json({ tree });
+    } catch (err) {
+        console.error("Error in GET /api/folders/tree:", err);
+        res.status(500).json({ error: "Failed to load folder tree" });
+    }
+});
+
+// Get all folders
+app.get("/api/folders", async (req, res) => {
+    try {
+        const folders = await getFolders();
+        res.json({ folders });
+    } catch (err) {
+        console.error("Error in GET /api/folders:", err);
+        res.status(500).json({ error: "Failed to load folders" });
+    }
+});
+
+// Get folder by ID
+app.get("/api/folders/:folderId", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const folder = await getFolder(folderId);
+        
+        if (!folder) {
+            return res.status(404).json({ error: "Folder not found" });
+        }
+        
+        res.json({ folder });
+    } catch (err) {
+        console.error("Error in GET /api/folders/:folderId:", err);
+        res.status(500).json({ error: "Failed to load folder" });
+    }
+});
+
+// Get folder path (breadcrumb)
+app.get("/api/folders/:folderId/path", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const path = await getFolderPath(folderId);
+        res.json({ path });
+    } catch (err) {
+        console.error("Error in GET /api/folders/:folderId/path:", err);
+        res.status(500).json({ error: "Failed to load folder path" });
+    }
+});
+
+// Get modules in folder
+app.get("/api/folders/:folderId/modules", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const modules = await getModulesByFolder(folderId);
+        res.json({ modules });
+    } catch (err) {
+        console.error("Error in GET /api/folders/:folderId/modules:", err);
+        res.status(500).json({ error: "Failed to load modules" });
+    }
+});
+
+// Create folder
+app.post("/api/folders", async (req, res) => {
+    try {
+        const { name, parentId } = req.body;
+        
+        if (!name) {
+            return res.status(400).json({ error: "Folder name is required" });
+        }
+        
+        const folder = {
+            id: "folder_" + Date.now(),
+            name: name.trim(),
+            parent_id: parentId || "root",
+            created_at: new Date().toISOString()
+        };
+        
+        const saved = await addFolder(folder);
+        res.status(201).json({ folder: saved });
+    } catch (err) {
+        console.error("Error in POST /api/folders:", err);
+        res.status(500).json({ error: "Failed to create folder" });
+    }
+});
+
+// Update folder (rename or move)
+app.patch("/api/folders/:folderId", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const { name, parent_id } = req.body;
+        
+        const updates = {};
+        if (name !== undefined) updates.name = name.trim();
+        if (parent_id !== undefined) updates.parent_id = parent_id;
+        
+        if (Object.keys(updates).length === 0) {
+            return res.status(400).json({ error: "Name or parent_id is required" });
+        }
+        
+        const updated = await updateFolder(folderId, updates);
+        res.json({ folder: updated });
+    } catch (err) {
+        console.error("Error in PATCH /api/folders/:folderId:", err);
+        res.status(500).json({ error: err.message || "Failed to update folder" });
+    }
+});
+
+// Delete folder
+app.delete("/api/folders/:folderId", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        
+        // Check if folder has modules
+        const modules = await getModulesByFolder(folderId);
+        if (modules.length > 0) {
+            return res.status(400).json({ 
+                error: "Cannot delete folder with files. Delete or move files first." 
+            });
+        }
+        
+        const deletedFolder = await deleteFolder(folderId);
+        res.json({ success: true, folder: deletedFolder });
+    } catch (err) {
+        console.error("Error in DELETE /api/folders/:folderId:", err);
+        res.status(500).json({ error: err.message || "Failed to delete folder" });
+    }
+});
+
+// Move module to folder
+app.patch("/api/modules/:moduleId/move", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const { folderId } = req.body;
+        
+        if (!folderId) {
+            return res.status(400).json({ error: "Folder ID is required" });
+        }
+        
+        const updated = await updateModule(moduleId, { folder_id: folderId });
+        res.json({ module: updated });
+    } catch (err) {
+        console.error("Error in PATCH /api/modules/:moduleId/move:", err);
+        res.status(500).json({ error: "Failed to move module" });
+    }
+});
+
+// Copy module
+app.post("/api/modules/:moduleId/copy", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const { folderId } = req.body;
+        
+        // Get original module
+        const modules = await getModules();
+        const original = modules.find(m => m.id === moduleId);
+        
+        if (!original) {
+            return res.status(404).json({ error: "Module not found" });
+        }
+        
+        // Create copy with new ID and updated folder
+        const copy = {
+            id: "mod_" + Date.now(),
+            title: original.title + " (Copy)",
+            folder_id: folderId || original.folder_id,
+            original_filename: original.original_filename,
+            stored_filename: original.stored_filename,
+            stored_path: original.stored_path,
+            uploaded_at: new Date().toISOString()
+        };
+        
+        const saved = await addModule(copy);
+        res.status(201).json({ module: saved });
+    } catch (err) {
+        console.error("Error in POST /api/modules/:moduleId/copy:", err);
+        res.status(500).json({ error: "Failed to copy module" });
+    }
+});
+
+// Copy folder
+app.post("/api/folders/:folderId/copy", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const { parentId } = req.body;
+        
+        // Get original folder
+        const original = await getFolder(folderId);
+        
+        if (!original) {
+            return res.status(404).json({ error: "Folder not found" });
+        }
+        
+        // Create copy with new ID
+        const copy = {
+            id: "folder_" + Date.now(),
+            name: original.name + " (Copy)",
+            parent_id: parentId || original.parent_id,
+            created_at: new Date().toISOString()
+        };
+        
+        const saved = await addFolder(copy);
+        res.status(201).json({ folder: saved });
+    } catch (err) {
+        console.error("Error in POST /api/folders/:folderId/copy:", err);
+        res.status(500).json({ error: "Failed to copy folder" });
     }
 });
 

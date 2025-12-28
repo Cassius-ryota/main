@@ -19,8 +19,8 @@
     --color-text-muted: #6b6b76;
     --color-border: #dadbe6;
     --color-input-bg: #fafafa;
-    --radius-lg: 18px;
-    --radius-md: 12px;
+    --radius-lg: 3px;
+    --radius-md: 3px;
     --shadow-soft: 0 14px 30px rgba(0, 0, 0, 0.06);
 }
 
@@ -53,7 +53,7 @@ body {
     padding: 0 32px;
 
     display: grid;
-    grid-template-columns: 1fr 1fr; /* Two equal columns for top row */
+    grid-template-columns: 2fr 1fr; /* 2/3 and 1/3 for top row */
     grid-template-areas:
         "info settings"
         "exam exam"; /* Exam container below, spanning full width */
@@ -240,6 +240,434 @@ section {
 .module-item:has(input[type="checkbox"]:checked) label {
     color: #ffffff;
     font-weight: 500;
+}
+
+/* ============================================
+   eIFINDER FILE MANAGER STYLES
+   ============================================ */
+
+.eifinder-container {
+    margin-top: 16px;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 450px;
+}
+
+/* Toolbar */
+.eifinder-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    background: #faf8ff;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.eifinder-toolbar button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background: #ffffff;
+    color: var(--color-text-main);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.eifinder-toolbar button:hover {
+    background: var(--color-soft);
+    border-color: var(--color-primary);
+}
+
+.eifinder-toolbar button.primary {
+    background: var(--color-primary);
+    color: #ffffff;
+    border-color: var(--color-primary);
+}
+
+.eifinder-toolbar button.primary:hover {
+    background: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+}
+
+.eifinder-toolbar button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.eifinder-toolbar .separator {
+    width: 1px;
+    height: 24px;
+    background: var(--color-border);
+    margin: 0 4px;
+}
+
+/* Breadcrumb Navigation */
+.eifinder-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 12px;
+    background: #f9f9fb;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.85rem;
+}
+
+.breadcrumb-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--color-text-muted);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb-item:hover {
+    color: var(--color-primary);
+}
+
+.breadcrumb-item.active {
+    color: var(--color-text-main);
+    font-weight: 500;
+    cursor: default;
+}
+
+.breadcrumb-separator {
+    color: var(--color-border);
+    margin: 0 4px;
+}
+
+/* Main Browser Area */
+.eifinder-browser {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Folder Tree Sidebar */
+.eifinder-sidebar {
+    width: 200px;
+    background: #fafafa;
+    border-right: 1px solid var(--color-border);
+    overflow-y: auto;
+    padding: 8px;
+}
+
+.folder-tree {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.folder-tree-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.2s ease;
+}
+
+.folder-tree-item:hover {
+    background: #e9e9f1;
+}
+
+.folder-tree-item.active {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+.folder-tree-item .folder-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.folder-tree-item .folder-name {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.folder-tree-item.indent-1 {
+    padding-left: 24px;
+}
+
+.folder-tree-item.indent-2 {
+    padding-left: 40px;
+}
+
+.folder-tree-item.indent-3 {
+    padding-left: 56px;
+}
+
+/* File Grid */
+.eifinder-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    background: #ffffff;
+}
+
+.file-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.file-item,
+.folder-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.file-item:hover,
+.folder-item:hover {
+    background: var(--color-soft);
+    border-color: var(--color-primary);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.file-item.selected,
+.folder-item.selected {
+    background: var(--color-primary);
+    border-color: var(--color-primary-dark);
+    color: #ffffff;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+}
+
+.file-icon,
+.folder-icon-large {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.file-name,
+.folder-name-large {
+    font-size: 0.8rem;
+    text-align: center;
+    word-break: break-word;
+    line-height: 1.3;
+}
+
+.file-item.selected .file-name,
+.folder-item.selected .folder-name-large {
+    color: #ffffff;
+}
+
+.file-meta {
+    font-size: 0.7rem;
+    color: var(--color-text-muted);
+    margin-top: 4px;
+}
+
+.file-item.selected .file-meta {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Selection checkbox */
+.file-checkbox {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+/* Empty state */
+.eifinder-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.eifinder-empty-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    opacity: 0.3;
+}
+
+/* Context Menu */
+.eifinder-context-menu {
+    position: absolute;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 4px 0;
+    min-width: 160px;
+    z-index: 1000;
+}
+
+.context-menu-item {
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.2s ease;
+}
+
+.context-menu-item:hover {
+    background: var(--color-soft);
+}
+
+.context-menu-separator {
+    height: 1px;
+    background: var(--color-border);
+    margin: 4px 0;
+}
+
+/* Drag and Drop */
+.eifinder-content.drag-over {
+    background: var(--color-soft);
+    border: 2px dashed var(--color-primary);
+}
+
+.file-item.dragging,
+.folder-item.dragging {
+    opacity: 0.5;
+    transform: scale(0.95);
+}
+
+.file-item.cut-item,
+.folder-item.cut-item {
+    opacity: 0.6;
+    border: 2px dashed var(--color-primary);
+}
+
+.file-item.drag-over,
+.folder-item.drag-over {
+    background: var(--color-accent);
+    border-color: var(--color-primary-dark);
+    transform: scale(1.05);
+}
+
+/* Modal for rename/new folder */
+.eifinder-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.eifinder-modal-content {
+    background: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    min-width: 400px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.eifinder-modal-header {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--color-primary-dark);
+}
+
+.eifinder-modal-body {
+    margin-bottom: 20px;
+}
+
+.eifinder-modal-body input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.eifinder-modal-footer {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.eifinder-modal-footer button {
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background: #ffffff;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.eifinder-modal-footer button.primary {
+    background: var(--color-primary);
+    color: #ffffff;
+    border-color: var(--color-primary);
+}
+
+.eifinder-modal-footer button:hover {
+    opacity: 0.8;
+}
+
+/* Icons (using Unicode symbols) */
+.icon-folder::before {
+    content: "📁";
+}
+
+.icon-file::before {
+    content: "📄";
+}
+
+.icon-ppt::before {
+    content: "📊";
+}
+
+.icon-home::before {
+    content: "🏠";
+}
+
+.icon-upload::before {
+    content: "📤";
+}
+
+.icon-new-folder::before {
+    content: "📁+";
+}
+
+.icon-delete::before {
+    content: "🗑️";
+}
+
+.icon-rename::before {
+    content: "✏️";
 }
 
 /* Form Elements */

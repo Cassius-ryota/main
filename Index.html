@@ -22,46 +22,75 @@
                 Then configure how you want your exam to look and generate or recall questions.
             </p>
 
-            <!-- 🧠 Module Manager -->
+            <!-- 🧠 Module Manager - eIfinder File Browser -->
             <div class="module-manager">
-                <div class="toggle-group module-mode-toggle">
-                    <label>
-                        <input type="radio" name="moduleMode" value="new" checked />
-                        <span>New module</span>
-                    </label>
-                    <label>
-                        <input type="radio" name="moduleMode" value="select" />
-                        <span>Select module</span>
-                    </label>
-                </div>
-
-                <!-- New Module View -->
-                <div id="module-new" class="module-view">
-                    <div class="form-group">
-                        <label for="module-name">Module name</label>
-                        <input type="text" id="module-name" placeholder="e.g. Problem Solving – Chapter 3" />
+                <h3 style="margin-bottom: 12px; font-size: 1rem; color: var(--color-primary-dark);">📚 Learning Modules</h3>
+                
+                <div class="eifinder-container">
+                    <!-- Toolbar -->
+                    <div class="eifinder-toolbar">
+                        <button id="eifinder-upload-btn" class="primary" title="Upload files">
+                            <span class="icon-upload"></span>
+                            Upload
+                        </button>
+                        <button id="eifinder-new-folder-btn" title="Create new folder">
+                            <span class="icon-new-folder"></span>
+                            New Folder
+                        </button>
+                        <div class="separator"></div>
+                        <button id="eifinder-copy-btn" disabled title="Copy (Ctrl+C)">
+                            📋 Copy
+                        </button>
+                        <button id="eifinder-cut-btn" disabled title="Cut (Ctrl+X)">
+                            ✂️ Cut
+                        </button>
+                        <button id="eifinder-paste-btn" disabled title="Paste (Ctrl+V)">
+                            📄 Paste
+                        </button>
+                        <div class="separator"></div>
+                        <button id="eifinder-delete-btn" disabled title="Delete selected">
+                            <span class="icon-delete"></span>
+                            Delete
+                        </button>
+                        <button id="eifinder-rename-btn" disabled title="Rename">
+                            <span class="icon-rename"></span>
+                            Rename
+                        </button>
+                        <input type="file" id="eifinder-file-input" accept=".ppt,.pptx" multiple style="display: none;" />
                     </div>
 
-                    <div class="form-group">
-                        <label for="module-file">Upload module file (ppt only for now)</label>
-                        <input type="file" id="module-file" accept=".ppt,.pptx" />
+                    <!-- Breadcrumb -->
+                    <div class="eifinder-breadcrumb" id="eifinder-breadcrumb">
+                        <span class="breadcrumb-item active">
+                            <span class="icon-home"></span>
+                            <span>My Modules</span>
+                        </span>
                     </div>
 
-                    <button id="save-module-btn">Save module</button>
-                </div>
+                    <!-- Browser Area -->
+                    <div class="eifinder-browser">
+                        <!-- Folder Tree Sidebar -->
+                        <div class="eifinder-sidebar">
+                            <div class="folder-tree" id="folder-tree">
+                                <div class="folder-tree-item active" data-folder-id="root">
+                                    <span class="folder-icon icon-home"></span>
+                                    <span class="folder-name">My Modules</span>
+                                </div>
+                                <!-- Dynamic folders will be inserted here -->
+                            </div>
+                        </div>
 
-                <!-- Select Module View -->
-              <div id="module-select" class="module-view hidden">
-                <div class="form-group">
-                    <span class="label">Select an existing module</span>
-
-                    <div id="module-list" class="module-list-box">
-                        <!-- JS will insert module items here -->
-                        <!-- Example of one item:
-                        <div class="module-item" data-id="mod_001">My Module Name</div>
-                        -->
+                        <!-- File Grid -->
+                        <div class="eifinder-content" id="eifinder-content">
+                            <div class="file-grid" id="file-grid">
+                                <!-- Files and folders will be dynamically inserted here -->
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+                <!-- Selected files indicator -->
+                <div id="selection-info" style="margin-top: 12px; font-size: 0.85rem; color: var(--color-text-muted);"></div>
             </div>
         </section>
 

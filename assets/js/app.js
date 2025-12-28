@@ -139,14 +139,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 recallMixGroup.classList.remove("hidden");
                 termsFilterGroup.classList.add("hidden");
                 generateBtn.style.display = "block";
-                // Switch to select module mode
-                const selectModuleRadio = document.querySelector('input[name="moduleMode"][value="select"]');
-                if (selectModuleRadio && !selectModuleRadio.checked) {
-                    selectModuleRadio.checked = true;
-                    selectModuleRadio.dispatchEvent(new Event('change'));
-                }
                 // Update slider max values
                 await updateRecallSliderMaxValues();
+                // Re-render to show checkboxes
+                await loadModulesInFolder(currentFolderId);
             } else if (radio.value === "terms" && radio.checked) {
                 // Show terms filter, hide other options
                 questionTypeGroup.classList.add("hidden");
@@ -163,6 +159,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 recallMixGroup.classList.add("hidden");
                 termsFilterGroup.classList.add("hidden");
                 generateBtn.style.display = "block";
+                // Re-render to show single selection
+                await loadModulesInFolder(currentFolderId);
             }
             
             // Update save-for-recall checkbox visibility based on mode
@@ -174,9 +172,6 @@ document.addEventListener("DOMContentLoaded", () => {
                     checkbox.style.display = 'none';
                 }
             });
-            
-            // Re-render module list to show checkboxes or single selection
-            renderModuleList();
         });
     });
 
@@ -191,252 +186,969 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // --- Module mode toggle (New vs Select) ---
-    const moduleNewView = document.getElementById("module-new");
-    const moduleSelectView = document.getElementById("module-select");
-    const moduleModeRadios = document.querySelectorAll('input[name="moduleMode"]');
+    // === Module elements - eIfinder ===
+    const eifinderContent = document.getElementById("eifinder-content");
+    const fileGrid = document.getElementById("file-grid");
+    const folderTree = document.getElementById("folder-tree");
+    const breadcrumbNav = document.getElementById("eifinder-breadcrumb");
+    const uploadBtn = document.getElementById("eifinder-upload-btn");
+    const fileInput = document.getElementById("eifinder-file-input");
+    const newFolderBtn = document.getElementById("eifinder-new-folder-btn");
+    const copyBtn = document.getElementById("eifinder-copy-btn");
+    const cutBtn = document.getElementById("eifinder-cut-btn");
+    const pasteBtn = document.getElementById("eifinder-paste-btn");
+    const deleteBtn = document.getElementById("eifinder-delete-btn");
+    const renameBtn = document.getElementById("eifinder-rename-btn");
+    const selectionInfo = document.getElementById("selection-info");
 
-    moduleModeRadios.forEach((radio) => {
-        radio.addEventListener("change", () => {
-            if (radio.value === "new" && radio.checked) {
-                moduleNewView.classList.remove("hidden");
-                moduleSelectView.classList.add("hidden");
-            } else if (radio.value === "select" && radio.checked) {
-                moduleNewView.classList.add("hidden");
-                moduleSelectView.classList.remove("hidden");
+    let savedModules = [];
+    let folders = [];
+    let currentFolderId = "root";
+    let selectedModuleId = null; // For generate mode (single selection)
+    let selectedModuleIds = []; // For recall mode (multiple selection)
+    let selectedItems = []; // Currently selected files/folders { type: 'file'|'folder', id: string }
+    let clipboard = { items: [], operation: null }; // { items: [{type, id, name}], operation: 'copy'|'cut' }
+
+    // ===  eIfinder: Load folders ===
+    async function loadFolders() {
+        try {
+            const res = await fetch("http://localhost:4000/api/folders/tree");
+            if (!res.ok) throw new Error("Failed to fetch folders");
+            const data = await res.json();
+            folders = data.tree;
+            renderFolderTree();
+        } catch (err) {
+            console.error("Error loading folders:", err);
+        }
+    }
+
+    // ===  eIfinder: Render folder tree ===
+    function renderFolderTree() {
+        if (!folderTree) return;
+        
+        folderTree.innerHTML = "";
+        
+        function renderNode(node, indent = 0) {
+            const item = document.createElement("div");
+            item.className = `folder-tree-item${indent > 0 ? ` indent-${indent}` : ""}`;
+            if (node.id === currentFolderId) {
+                item.classList.add("active");
+            }
+            item.dataset.folderId = node.id;
+            
+            const icon = document.createElement("span");
+            icon.className = node.id === "root" ? "folder-icon icon-home" : "folder-icon icon-folder";
+            
+            const name = document.createElement("span");
+            name.className = "folder-name";
+            name.textContent = node.name;
+            
+            item.appendChild(icon);
+            item.appendChild(name);
+            
+            item.addEventListener("click", () => {
+                navigateToFolder(node.id);
+            });
+            
+            folderTree.appendChild(item);
+            
+            // Render children
+            if (node.children && node.children.length > 0) {
+                node.children.forEach(child => renderNode(child, indent + 1));
+            }
+        }
+        
+        renderNode(folders);
+    }
+
+    // ===  eIfinder: Navigate to folder ===
+    async function navigateToFolder(folderId) {
+        currentFolderId = folderId;
+        selectedItems = [];
+        await Promise.all([
+            loadModulesInFolder(folderId),
+            updateBreadcrumb(folderId),
+            loadFolders() // Reload to update active state
+        ]);
+        updateToolbarButtons();
+        updateSelectionInfo();
+    }
+
+    // ===  eIfinder: Update breadcrumb ===
+    async function updateBreadcrumb(folderId) {
+        if (!breadcrumbNav) return;
+        
+        try {
+            const res = await fetch(`http://localhost:4000/api/folders/${folderId}/path`);
+            if (!res.ok) throw new Error("Failed to fetch path");
+            const data = await res.json();
+            const path = data.path;
+            
+            breadcrumbNav.innerHTML = "";
+            
+            path.forEach((folder, index) => {
+                if (index > 0) {
+                    const separator = document.createElement("span");
+                    separator.className = "breadcrumb-separator";
+                    separator.textContent = "›";
+                    breadcrumbNav.appendChild(separator);
+                }
+                
+                const item = document.createElement("span");
+                item.className = "breadcrumb-item";
+                if (index === path.length - 1) {
+                    item.classList.add("active");
+                }
+                
+                const icon = document.createElement("span");
+                icon.className = folder.id === "root" ? "icon-home" : "icon-folder";
+                const name = document.createElement("span");
+                name.textContent = folder.name;
+                
+                item.appendChild(icon);
+                item.appendChild(name);
+                
+                if (index < path.length - 1) {
+                    item.addEventListener("click", () => {
+                        navigateToFolder(folder.id);
+                    });
+                }
+                
+                breadcrumbNav.appendChild(item);
+            });
+        } catch (err) {
+            console.error("Error updating breadcrumb:", err);
+        }
+    }
+
+    // ===  eIfinder: Load modules in folder ===
+    async function loadModulesInFolder(folderId) {
+        if (!fileGrid) return;
+        
+        try {
+            // Get subfolders
+            const allFoldersRes = await fetch("http://localhost:4000/api/folders");
+            const allFoldersData = await allFoldersRes.json();
+            const subfolders = (allFoldersData.folders || []).filter(f => f.parent_id === folderId);
+            
+            // Get modules in folder
+            const modulesRes = await fetch(`http://localhost:4000/api/folders/${folderId}/modules`);
+            const modulesData = await modulesRes.json();
+            savedModules = modulesData.modules || [];
+            
+            renderFileGrid(subfolders, savedModules);
+        } catch (err) {
+            console.error("Error loading modules in folder:", err);
+            fileGrid.innerHTML = `<div class="eifinder-empty"><div class="eifinder-empty-icon">📁</div><p>Failed to load contents</p></div>`;
+        }
+    }
+
+    // ===  eIfinder: Render file grid ===
+    function renderFileGrid(subfolders, modules) {
+        if (!fileGrid) return;
+        
+        fileGrid.innerHTML = "";
+        
+        if (subfolders.length === 0 && modules.length === 0) {
+            fileGrid.innerHTML = `<div class="eifinder-empty"><div class="eifinder-empty-icon">📁</div><p>This folder is empty</p><small>Upload files or create folders to get started</small></div>`;
+            return;
+        }
+        
+        const currentMode = getSelectedRadio("mode");
+        const isRecallMode = currentMode === "recall";
+        
+        // Render folders first
+        subfolders.forEach(folder => {
+            const item = document.createElement("div");
+            item.className = "folder-item";
+            item.dataset.folderId = folder.id;
+            item.dataset.type = "folder";
+            item.draggable = true;
+            
+            const icon = document.createElement("div");
+            icon.className = "folder-icon-large icon-folder";
+            
+            const name = document.createElement("div");
+            name.className = "folder-name-large";
+            name.textContent = folder.name;
+            
+            item.appendChild(icon);
+            item.appendChild(name);
+            
+            // Make folders draggable
+            item.addEventListener("dragstart", (e) => {
+                e.dataTransfer.effectAllowed = "move";
+                e.dataTransfer.setData("itemType", "folder");
+                e.dataTransfer.setData("itemId", folder.id);
+                item.classList.add("dragging");
+            });
+            
+            item.addEventListener("dragend", () => {
+                item.classList.remove("dragging");
+            });
+            
+            // Make folders drop targets
+            item.addEventListener("dragover", (e) => {
+                e.preventDefault();
+                e.dataTransfer.dropEffect = "move";
+                item.classList.add("drag-over");
+            });
+            
+            item.addEventListener("dragleave", () => {
+                item.classList.remove("drag-over");
+            });
+            
+            item.addEventListener("drop", async (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                item.classList.remove("drag-over");
+                
+                const itemType = e.dataTransfer.getData("itemType");
+                const itemId = e.dataTransfer.getData("itemId");
+                
+                if (itemType && itemId && itemId !== folder.id) {
+                    await moveItem(itemType, itemId, folder.id);
+                }
+            });
+            
+            item.addEventListener("click", (e) => {
+                if (e.target.type === "checkbox") return;
+                navigateToFolder(folder.id);
+            });
+            
+            item.addEventListener("contextmenu", (e) => {
+                e.preventDefault();
+                showContextMenu(e, { type: "folder", id: folder.id, name: folder.name });
+            });
+            
+            fileGrid.appendChild(item);
+        });
+        
+        // Render files
+        modules.forEach(module => {
+            const item = document.createElement("div");
+            item.className = "file-item";
+            item.dataset.moduleId = module.id;
+            item.dataset.type = "file";
+            item.draggable = true;
+            
+            const icon = document.createElement("div");
+            icon.className = "file-icon icon-ppt";
+            
+            const name = document.createElement("div");
+            name.className = "file-name";
+            name.textContent = module.title;
+            
+            const meta = document.createElement("div");
+            meta.className = "file-meta";
+            const date = new Date(module.uploaded_at);
+            meta.textContent = date.toLocaleDateString();
+            
+            item.appendChild(icon);
+            item.appendChild(name);
+            item.appendChild(meta);
+            
+            // Make files draggable
+            item.addEventListener("dragstart", (e) => {
+                e.dataTransfer.effectAllowed = "move";
+                e.dataTransfer.setData("itemType", "file");
+                e.dataTransfer.setData("itemId", module.id);
+                item.classList.add("dragging");
+            });
+            
+            item.addEventListener("dragend", () => {
+                item.classList.remove("dragging");
+            });
+            
+            // Selection logic
+            if (isRecallMode) {
+                // Multi-select with checkboxes
+                const checkbox = document.createElement("input");
+                checkbox.type = "checkbox";
+                checkbox.className = "file-checkbox";
+                checkbox.checked = selectedModuleIds.includes(module.id);
+                
+                checkbox.addEventListener("change", (e) => {
+                    e.stopPropagation();
+                    handleFileSelection(module.id, checkbox.checked);
+                });
+                
+                item.insertBefore(checkbox, item.firstChild);
+            } else {
+                // Single select for generate mode
+                if (module.id === selectedModuleId) {
+                    item.classList.add("selected");
+                }
+                
+                item.addEventListener("click", (e) => {
+                    if (e.target.type === "checkbox") return;
+                    if (examInProgress) return;
+                    
+                    document.querySelectorAll(".file-item").forEach(el => el.classList.remove("selected"));
+                    item.classList.add("selected");
+                    selectedModuleId = module.id;
+                    selectedItems = [{ type: "file", id: module.id }];
+                    updateToolbarButtons();
+                    updateSelectionInfo();
+                });
+            }
+            
+            item.addEventListener("contextmenu", (e) => {
+                e.preventDefault();
+                showContextMenu(e, { type: "file", id: module.id, name: module.title });
+            });
+            
+            fileGrid.appendChild(item);
+        });
+    }
+
+    // ===  eIfinder: Handle file selection (recall mode) ===
+    async function handleFileSelection(moduleId, isChecked) {
+        if (isChecked) {
+            if (!selectedModuleIds.includes(moduleId)) {
+                selectedModuleIds.push(moduleId);
+            }
+        } else {
+            selectedModuleIds = selectedModuleIds.filter(id => id !== moduleId);
+        }
+        
+        // Update UI
+        await updateRecallSliderMaxValues();
+        updateSelectionInfo();
+    }
+
+    // ===  eIfinder: Move item to folder ===
+    async function moveItem(itemType, itemId, targetFolderId) {
+        console.log(`Moving ${itemType} ${itemId} to folder ${targetFolderId}`);
+        
+        try {
+            if (itemType === "file") {
+                const res = await fetch(`http://localhost:4000/api/modules/${itemId}/move`, {
+                    method: "PATCH",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ folderId: targetFolderId })
+                });
+                
+                if (!res.ok) throw new Error("Failed to move file");
+                console.log("File moved successfully");
+            } else if (itemType === "folder") {
+                const res = await fetch(`http://localhost:4000/api/folders/${itemId}`, {
+                    method: "PATCH",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ parent_id: targetFolderId })
+                });
+                
+                if (!res.ok) throw new Error("Failed to move folder");
+                console.log("Folder moved successfully");
+            }
+            
+            await Promise.all([
+                loadFolders(),
+                loadModulesInFolder(currentFolderId)
+            ]);
+        } catch (err) {
+            console.error("Error moving item:", err);
+            alert("Failed to move item: " + err.message);
+        }
+    }
+
+    // ===  eIfinder: Upload files ===
+    if (uploadBtn) {
+        console.log("Upload button found, attaching event listener");
+        uploadBtn.addEventListener("click", () => {
+            console.log("Upload button clicked");
+            fileInput.click();
+        });
+    } else {
+        console.error("Upload button not found!");
+    }
+
+    if (fileInput) {
+        console.log("File input found, attaching change listener");
+        fileInput.addEventListener("change", async () => {
+            console.log("File input changed, files:", fileInput.files.length);
+            const files = fileInput.files;
+            if (!files || files.length === 0) return;
+            
+            uploadBtn.disabled = true;
+            uploadBtn.innerHTML = '<span class="icon-upload"></span> Uploading...';
+            
+            try {
+                for (const file of files) {
+                    console.log("Uploading file:", file.name);
+                    const formData = new FormData();
+                    formData.append("title", file.name.replace(/\.(ppt|pptx)$/i, ""));
+                    formData.append("file", file);
+                    formData.append("folderId", currentFolderId);
+                    
+                    const res = await fetch("http://localhost:4000/api/modules", {
+                        method: "POST",
+                        body: formData
+                    });
+                    
+                    if (!res.ok) throw new Error("Upload failed");
+                    console.log("File uploaded successfully:", file.name);
+                }
+                
+                await loadModulesInFolder(currentFolderId);
+                fileInput.value = "";
+            } catch (err) {
+                console.error("Error uploading files:", err);
+                alert("Failed to upload files");
+            } finally {
+                uploadBtn.disabled = false;
+                uploadBtn.innerHTML = '<span class="icon-upload"></span> Upload';
             }
         });
-    });
+    } else {
+        console.error("File input not found!");
+    }
 
-    // === Module elements ===
+    // ===  eIfinder: New folder ===
+    if (newFolderBtn) {
+        console.log("New folder button found, attaching event listener");
+        newFolderBtn.addEventListener("click", () => {
+            console.log("New folder button clicked");
+            showModal("Create New Folder", "", async (folderName) => {
+                console.log("Modal confirmed with name:", folderName);
+                if (!folderName.trim()) {
+                    alert("Please enter a folder name");
+                    return false;
+                }
+                
+                try {
+                    const res = await fetch("http://localhost:4000/api/folders", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                            name: folderName.trim(),
+                            parentId: currentFolderId
+                        })
+                    });
+                    
+                    if (!res.ok) throw new Error("Failed to create folder");
+                    
+                    await Promise.all([
+                        loadFolders(),
+                        loadModulesInFolder(currentFolderId)
+                    ]);
+                    
+                    console.log("Folder created successfully");
+                    return true;
+                } catch (err) {
+                    console.error("Error creating folder:", err);
+                    alert("Failed to create folder");
+                    return false;
+                }
+            });
+        });
+    } else {
+        console.error("New folder button not found!");
+    }
+
+    // ===  eIfinder: Copy ===
+    if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+            if (selectedItems.length === 0) return;
+            
+            clipboard.items = selectedItems.map(item => ({
+                type: item.type,
+                id: item.id,
+                name: item.name || (item.type === "file" 
+                    ? savedModules.find(m => m.id === item.id)?.title 
+                    : "")
+            }));
+            clipboard.operation = "copy";
+            
+            console.log("Copied to clipboard:", clipboard.items);
+            updateToolbarButtons();
+        });
+    }
+
+    // ===  eIfinder: Cut ===
+    if (cutBtn) {
+        cutBtn.addEventListener("click", () => {
+            if (selectedItems.length === 0) return;
+            
+            clipboard.items = selectedItems.map(item => ({
+                type: item.type,
+                id: item.id,
+                name: item.name || (item.type === "file" 
+                    ? savedModules.find(m => m.id === item.id)?.title 
+                    : "")
+            }));
+            clipboard.operation = "cut";
+            
+            // Mark items as cut with visual feedback
+            document.querySelectorAll(".file-item, .folder-item").forEach(el => {
+                const itemId = el.dataset.moduleId || el.dataset.folderId;
+                const isCut = clipboard.items.some(item => item.id === itemId);
+                if (isCut) {
+                    el.classList.add("cut-item");
+                }
+            });
+            
+            console.log("Cut to clipboard:", clipboard.items);
+            updateToolbarButtons();
+        });
+    }
+
+    // ===  eIfinder: Paste ===
+    if (pasteBtn) {
+        pasteBtn.addEventListener("click", async () => {
+            if (clipboard.items.length === 0) return;
+            
+            pasteBtn.disabled = true;
+            
+            try {
+                for (const item of clipboard.items) {
+                    if (clipboard.operation === "copy") {
+                        // Copy item
+                        await copyItem(item.type, item.id, currentFolderId);
+                    } else if (clipboard.operation === "cut") {
+                        // Move item
+                        await moveItem(item.type, item.id, currentFolderId);
+                    }
+                }
+                
+                // Clear clipboard after cut
+                if (clipboard.operation === "cut") {
+                    clipboard = { items: [], operation: null };
+                }
+                
+                await Promise.all([
+                    loadFolders(),
+                    loadModulesInFolder(currentFolderId)
+                ]);
+                
+                updateToolbarButtons();
+            } catch (err) {
+                console.error("Error pasting:", err);
+                alert("Failed to paste items: " + err.message);
+            } finally {
+                pasteBtn.disabled = false;
+            }
+        });
+    }
+
+    // ===  eIfinder: Copy item ===
+    async function copyItem(itemType, itemId, targetFolderId) {
+        console.log(`Copying ${itemType} ${itemId} to folder ${targetFolderId}`);
+        
+        try {
+            if (itemType === "file") {
+                const res = await fetch(`http://localhost:4000/api/modules/${itemId}/copy`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ folderId: targetFolderId })
+                });
+                
+                if (!res.ok) throw new Error("Failed to copy file");
+                console.log("File copied successfully");
+            } else if (itemType === "folder") {
+                const res = await fetch(`http://localhost:4000/api/folders/${itemId}/copy`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ parentId: targetFolderId })
+                });
+                
+                if (!res.ok) throw new Error("Failed to copy folder");
+                console.log("Folder copied successfully");
+            }
+        } catch (err) {
+            console.error("Error copying item:", err);
+            throw err;
+        }
+    }
+
+    // ===  eIfinder: Delete ===
+    if (deleteBtn) {
+        deleteBtn.addEventListener("click", async () => {
+            if (selectedItems.length === 0) return;
+            
+            const confirmMsg = selectedItems.length === 1 
+                ? `Delete this item?`
+                : `Delete ${selectedItems.length} items?`;
+            
+            if (!confirm(confirmMsg)) return;
+            
+            deleteBtn.disabled = true;
+            
+            try {
+                for (const item of selectedItems) {
+                    if (item.type === "file") {
+                        await fetch(`http://localhost:4000/api/modules/${item.id}`, {
+                            method: "DELETE"
+                        });
+                    } else if (item.type === "folder") {
+                        await fetch(`http://localhost:4000/api/folders/${item.id}`, {
+                            method: "DELETE"
+                        });
+                    }
+                }
+                
+                selectedItems = [];
+                selectedModuleId = null;
+                selectedModuleIds = selectedModuleIds.filter(id => 
+                    !selectedItems.some(item => item.type === "file" && item.id === id)
+                );
+                
+                await Promise.all([
+                    loadFolders(),
+                    loadModulesInFolder(currentFolderId)
+                ]);
+            } catch (err) {
+                console.error("Error deleting items:", err);
+                alert("Failed to delete some items. Check console for details.");
+            } finally {
+                deleteBtn.disabled = false;
+            }
+        });
+    }
+
+    // ===  eIfinder: Rename ===
+    if (renameBtn) {
+        renameBtn.addEventListener("click", async () => {
+            console.log("Rename button clicked, selectedItems:", selectedItems);
+            if (selectedItems.length !== 1) return;
+            
+            const item = selectedItems[0];
+            let currentName = "";
+            
+            if (item.type === "file") {
+                const module = savedModules.find(m => m.id === item.id);
+                currentName = module?.title || "";
+            } else if (item.type === "folder") {
+                // Get folder name from API
+                try {
+                    const res = await fetch(`http://localhost:4000/api/folders/${item.id}`);
+                    if (res.ok) {
+                        const data = await res.json();
+                        currentName = data.folder?.name || "";
+                    }
+                } catch (err) {
+                    console.error("Error fetching folder:", err);
+                }
+            }
+            
+            console.log("Current name:", currentName);
+            
+            showModal("Rename", currentName, async (newName) => {
+                console.log("New name:", newName);
+                if (!newName.trim()) {
+                    alert("Please enter a name");
+                    return false;
+                }
+                
+                try {
+                    if (item.type === "folder") {
+                        const res = await fetch(`http://localhost:4000/api/folders/${item.id}`, {
+                            method: "PATCH",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({ name: newName.trim() })
+                        });
+                        
+                        if (!res.ok) throw new Error("Failed to rename folder");
+                        console.log("Folder renamed successfully");
+                    } else if (item.type === "file") {
+                        const res = await fetch(`http://localhost:4000/api/modules/${item.id}`, {
+                            method: "PATCH",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({ title: newName.trim() })
+                        });
+                        
+                        if (!res.ok) throw new Error("Failed to rename file");
+                        console.log("File renamed successfully");
+                    }
+                    
+                    await Promise.all([
+                        loadFolders(),
+                        loadModulesInFolder(currentFolderId)
+                    ]);
+                    
+                    return true;
+                } catch (err) {
+                    console.error("Error renaming:", err);
+                    alert("Failed to rename: " + err.message);
+                    return false;
+                }
+            });
+        });
+    }
+
+    // ===  eIfinder: Update toolbar buttons ===
+    function updateToolbarButtons() {
+        if (deleteBtn) {
+            deleteBtn.disabled = selectedItems.length === 0;
+        }
+        if (renameBtn) {
+            renameBtn.disabled = selectedItems.length !== 1;
+        }
+        if (copyBtn) {
+            copyBtn.disabled = selectedItems.length === 0;
+        }
+        if (cutBtn) {
+            cutBtn.disabled = selectedItems.length === 0;
+        }
+        if (pasteBtn) {
+            pasteBtn.disabled = clipboard.items.length === 0;
+        }
+    }
+
+    // ===  eIfinder: Update selection info ===
+    function updateSelectionInfo() {
+        if (!selectionInfo) return;
+        
+        const currentMode = getSelectedRadio("mode");
+        if (currentMode === "recall") {
+            if (selectedModuleIds.length > 0) {
+                selectionInfo.textContent = `${selectedModuleIds.length} module(s) selected for recall`;
+            } else {
+                selectionInfo.textContent = "";
+            }
+        } else {
+            if (selectedModuleId) {
+                const module = savedModules.find(m => m.id === selectedModuleId);
+                selectionInfo.textContent = module ? `Selected: ${module.title}` : "";
+            } else {
+                selectionInfo.textContent = "";
+            }
+        }
+    }
+
+    // ===  eIfinder: Show modal ===
+    function showModal(title, defaultValue, onConfirm) {
+        const modal = document.createElement("div");
+        modal.className = "eifinder-modal";
+        
+        const content = document.createElement("div");
+        content.className = "eifinder-modal-content";
+        
+        const header = document.createElement("div");
+        header.className = "eifinder-modal-header";
+        header.textContent = title;
+        
+        const body = document.createElement("div");
+        body.className = "eifinder-modal-body";
+        
+        const input = document.createElement("input");
+        input.type = "text";
+        input.value = defaultValue;
+        input.autofocus = true;
+        
+        body.appendChild(input);
+        
+        const footer = document.createElement("div");
+        footer.className = "eifinder-modal-footer";
+        
+        const cancelBtn = document.createElement("button");
+        cancelBtn.textContent = "Cancel";
+        cancelBtn.addEventListener("click", () => {
+            document.body.removeChild(modal);
+        });
+        
+        const confirmBtn = document.createElement("button");
+        confirmBtn.className = "primary";
+        confirmBtn.textContent = "OK";
+        confirmBtn.addEventListener("click", async () => {
+            const success = await onConfirm(input.value);
+            if (success) {
+                document.body.removeChild(modal);
+            }
+        });
+        
+        footer.appendChild(cancelBtn);
+        footer.appendChild(confirmBtn);
+        
+        content.appendChild(header);
+        content.appendChild(body);
+        content.appendChild(footer);
+        modal.appendChild(content);
+        
+        document.body.appendChild(modal);
+        
+        input.focus();
+        input.select();
+        
+        input.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") {
+                confirmBtn.click();
+            }
+        });
+    }
+
+    // ===  eIfinder: Context menu ===
+    function showContextMenu(event, item) {
+        // Remove any existing context menu
+        const existing = document.querySelector(".eifinder-context-menu");
+        if (existing) existing.remove();
+        
+        const menu = document.createElement("div");
+        menu.className = "eifinder-context-menu";
+        menu.style.left = event.pageX + "px";
+        menu.style.top = event.pageY + "px";
+        
+        const copyItem = document.createElement("div");
+        copyItem.className = "context-menu-item";
+        copyItem.textContent = "Copy";
+        copyItem.addEventListener("click", () => {
+            document.body.removeChild(menu);
+            selectedItems = [item];
+            copyBtn.click();
+        });
+        
+        const cutItem = document.createElement("div");
+        cutItem.className = "context-menu-item";
+        cutItem.textContent = "Cut";
+        cutItem.addEventListener("click", () => {
+            document.body.removeChild(menu);
+            selectedItems = [item];
+            cutBtn.click();
+        });
+        
+        const pasteItem = document.createElement("div");
+        pasteItem.className = "context-menu-item";
+        pasteItem.textContent = "Paste";
+        pasteItem.style.display = clipboard.items.length > 0 ? "block" : "none";
+        pasteItem.addEventListener("click", () => {
+            document.body.removeChild(menu);
+            pasteBtn.click();
+        });
+        
+        const separator1 = document.createElement("div");
+        separator1.className = "context-menu-separator";
+        
+        const renameItem = document.createElement("div");
+        renameItem.className = "context-menu-item";
+        renameItem.textContent = "Rename";
+        renameItem.addEventListener("click", () => {
+            document.body.removeChild(menu);
+            selectedItems = [item];
+            renameBtn.click();
+        });
+        
+        const deleteItem = document.createElement("div");
+        deleteItem.className = "context-menu-item";
+        deleteItem.textContent = "Delete";
+        deleteItem.addEventListener("click", () => {
+            document.body.removeChild(menu);
+            selectedItems = [item];
+            deleteBtn.click();
+        });
+        
+        menu.appendChild(copyItem);
+        menu.appendChild(cutItem);
+        if (clipboard.items.length > 0) {
+            menu.appendChild(pasteItem);
+        }
+        menu.appendChild(separator1);
+        menu.appendChild(renameItem);
+        menu.appendChild(deleteItem);
+        
+        document.body.appendChild(menu);
+        
+        // Close menu on click outside
+        setTimeout(() => {
+            document.addEventListener("click", function closeMenu() {
+                if (document.body.contains(menu)) {
+                    document.body.removeChild(menu);
+                }
+                document.removeEventListener("click", closeMenu);
+            });
+        }, 0);
+    }
+
+    // ===  eIfinder: Drag and drop ===
+    if (eifinderContent) {
+        // Handle drag over empty space to move to current folder
+        eifinderContent.addEventListener("dragover", (e) => {
+            // Check if dragging internal items or files from desktop
+            const hasFiles = e.dataTransfer.types.includes("Files");
+            const hasItemType = e.dataTransfer.types.includes("itemtype");
+            
+            if (hasFiles || hasItemType) {
+                e.preventDefault();
+                e.dataTransfer.dropEffect = "move";
+            }
+        });
+        
+        // Handle drop on empty space
+        eifinderContent.addEventListener("drop", async (e) => {
+            const files = e.dataTransfer.files;
+            
+            // Check if dropping files from desktop
+            if (files && files.length > 0) {
+                e.preventDefault();
+                
+                const pptFiles = Array.from(files).filter(f => 
+                    f.name.endsWith(".ppt") || f.name.endsWith(".pptx")
+                );
+                
+                if (pptFiles.length === 0) {
+                    alert("Please drop PowerPoint files (.ppt or .pptx)");
+                    return;
+                }
+                
+                // Use the file input's change handler logic
+                const dataTransfer = new DataTransfer();
+                pptFiles.forEach(file => dataTransfer.items.add(file));
+                fileInput.files = dataTransfer.files;
+                fileInput.dispatchEvent(new Event("change"));
+            } else {
+                // Dropping internal items to current folder
+                const itemType = e.dataTransfer.getData("itemType");
+                const itemId = e.dataTransfer.getData("itemId");
+                
+                if (itemType && itemId) {
+                    e.preventDefault();
+                    await moveItem(itemType, itemId, currentFolderId);
+                }
+            }
+        });
+    }
+
+    // === Initialize eIfinder ===
+    console.log("Initializing eIfinder...");
+    console.log("uploadBtn:", uploadBtn);
+    console.log("newFolderBtn:", newFolderBtn);
+    console.log("fileInput:", fileInput);
+    console.log("folderTree:", folderTree);
+    console.log("fileGrid:", fileGrid);
+    
+    // Keyboard shortcuts
+    document.addEventListener("keydown", (e) => {
+        // Only handle shortcuts if not typing in an input
+        if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+        
+        if (e.ctrlKey || e.metaKey) {
+            if (e.key === "c") {
+                e.preventDefault();
+                if (selectedItems.length > 0) copyBtn.click();
+            } else if (e.key === "x") {
+                e.preventDefault();
+                if (selectedItems.length > 0) cutBtn.click();
+            } else if (e.key === "v") {
+                e.preventDefault();
+                if (clipboard.items.length > 0) pasteBtn.click();
+            }
+        }
+    });
+    
+    loadFolders();
+    navigateToFolder("root");
+    
+    // Helper to get modules
+    async function getModules() {
+        return savedModules;
+    }
+
+    // === Legacy module compatibility ===
     const moduleNameInput = document.getElementById("module-name");
     const moduleFileInput = document.getElementById("module-file");
     const saveModuleBtn = document.getElementById("save-module-btn");
     const moduleListBox = document.getElementById("module-list");
 
-    let savedModules = [];
-    let selectedModuleId = null; // For generate mode (single selection)
-    let selectedModuleIds = []; // For recall mode (multiple selection)
-
-    function renderModuleList() {
-        if (!moduleListBox) return;
-
-        moduleListBox.innerHTML = "";
-
-        if (!savedModules.length) {
-            moduleListBox.innerHTML = `<p class="placeholder">No modules yet.</p>`;
-            selectedModuleId = null;
-            selectedModuleIds = [];
-            return;
-        }
-
-        const currentMode = getSelectedRadio("mode");
-        const isRecallMode = currentMode === "recall";
-        
-        console.log("Rendering modules, mode:", currentMode, "isRecallMode:", isRecallMode, "modules count:", savedModules.length);
-
-        savedModules.forEach((mod) => {
-            const item = document.createElement("div");
-            item.className = "module-item";
-            item.dataset.id = mod.id;
-
-            if (isRecallMode) {
-                // Recall mode: Use checkboxes for multi-select
-                const checkbox = document.createElement("input");
-                checkbox.type = "checkbox";
-                checkbox.id = `module-${mod.id}`;
-                checkbox.value = mod.id;
-                checkbox.checked = selectedModuleIds.includes(mod.id);
-                
-                const label = document.createElement("label");
-                label.htmlFor = `module-${mod.id}`;
-                label.textContent = mod.title;
-                
-                checkbox.addEventListener("change", async () => {
-                    if (checkbox.checked) {
-                        if (!selectedModuleIds.includes(mod.id)) {
-                            selectedModuleIds.push(mod.id);
-                        }
-                    } else {
-                        selectedModuleIds = selectedModuleIds.filter(id => id !== mod.id);
-                    }
-                    console.log("Selected modules:", selectedModuleIds);
-                    
-                    // Reset sliders and update max values
-                    mcqCountInput.value = 0;
-                    mcqCounter.textContent = 0;
-                    openCountInput.value = 0;
-                    openCounter.textContent = 0;
-                    essayCountInput.value = 0;
-                    essayCounter.textContent = 0;
-                    
-                    await updateRecallSliderMaxValues();
-                });
-                
-                item.appendChild(checkbox);
-                item.appendChild(label);
-            } else {
-                // Generate mode: Single selection
-                const titleSpan = document.createElement("span");
-                titleSpan.textContent = mod.title;
-                titleSpan.className = "module-title";
-                
-                const deleteBtn = document.createElement("button");
-                deleteBtn.textContent = "×";
-                deleteBtn.className = "module-delete-btn";
-                deleteBtn.title = "Delete module";
-                deleteBtn.addEventListener("click", async (e) => {
-                    e.stopPropagation();
-                    if (confirm(`Delete module "${mod.title}"?`)) {
-                        await deleteModuleById(mod.id);
-                    }
-                });
-                
-                item.appendChild(titleSpan);
-                item.appendChild(deleteBtn);
-                
-                if (mod.id === selectedModuleId) {
-                    item.classList.add("selected");
-                }
-                
-                item.addEventListener("click", () => {
-                    if (examInProgress) return; // prevent changing module during active exam
-                    console.log("Module clicked:", mod.title, mod.id);
-                    document
-                        .querySelectorAll(".module-item")
-                        .forEach((el) => el.classList.remove("selected"));
-
-                    item.classList.add("selected");
-                    selectedModuleId = mod.id;
-                    console.log("Selected module:", selectedModuleId);
-                });
-            }
-
-            moduleListBox.appendChild(item);
-        });
-    }
-
-    async function deleteModuleById(moduleId) {
-        try {
-            const res = await fetch(`http://localhost:4000/api/modules/${moduleId}`, {
-                method: "DELETE"
-            });
-            
-            if (!res.ok) throw new Error("Failed to delete module");
-            
-            // Remove from local array
-            savedModules = savedModules.filter(m => m.id !== moduleId);
-            
-            // Clear selection if deleted module was selected
-            if (selectedModuleId === moduleId) {
-                selectedModuleId = null;
-            }
-            selectedModuleIds = selectedModuleIds.filter(id => id !== moduleId);
-            
-            // Re-render
-            renderModuleList();
-            await populateTermsModuleFilter();
-        } catch (err) {
-            console.error("Error deleting module:", err);
-            alert("Failed to delete module.");
-        }
-    }
-
-    async function fetchModules() {
-        if (!moduleListBox) return;
-
-        try {
-            const res = await fetch("http://localhost:4000/api/modules");
-            if (!res.ok) throw new Error("Failed to fetch modules");
-
-            const data = await res.json();
-            savedModules = data.modules || [];
-            renderModuleList();
-            populateTermsDateFilter();
-            
-            // Update recall sliders if in recall mode
-            const currentMode = getSelectedRadio("mode");
-            if (currentMode === "recall" && selectedModuleId) {
-                await updateRecallSliderMaxValues();
-            }
-        } catch (err) {
-            console.error("Error fetching modules:", err);
-            moduleListBox.innerHTML = `<p class="placeholder">Failed to load modules.</p>`;
-        }
-    }
-    
-    // Helper to get modules
-    async function getModules() {
-        try {
-            const res = await fetch("http://localhost:4000/api/modules");
-            if (!res.ok) return [];
-            const data = await res.json();
-            return data.modules || [];
-        } catch (err) {
-            console.error("Error getting modules:", err);
-            return [];
-        }
-    }
-
-    // Load modules on page load
-    fetchModules();
-
-    // === Save module button ===
-    if (saveModuleBtn) {
-        saveModuleBtn.addEventListener("click", async () => {
-            console.log("Save module clicked");
-
-            const title = moduleNameInput.value.trim();
-            const file = moduleFileInput.files[0];
-
-            if (!title) {
-                alert("Please enter a module name.");
-                return;
-            }
-            if (!file) {
-                alert("Please choose a PPT/PPTX file.");
-                return;
-            }
-
-            const formData = new FormData();
-            formData.append("title", title);
-            formData.append("file", file);
-
-            try {
-                saveModuleBtn.disabled = true;
-                saveModuleBtn.textContent = "Saving...";
-
-                const res = await fetch("http://localhost:4000/api/modules", {
-                    method: "POST",
-                    body: formData
-                });
-
-                if (!res.ok) {
-                    throw new Error("Failed to save module");
-                }
-
-                const data = await res.json();
-                const newModule = data.module;
-
-                savedModules.push(newModule);
-                selectedModuleId = newModule.id;
-                renderModuleList();
-
-                moduleNameInput.value = "";
-                moduleFileInput.value = "";
-
-                saveModuleBtn.textContent = "Save module";
-                saveModuleBtn.disabled = false;
-            } catch (err) {
-                console.error("Error saving module:", err);
-                alert("Failed to save module. Check the console for details.");
-                saveModuleBtn.textContent = "Save module";
-                saveModuleBtn.disabled = false;
-            }
-        });
-    }
-
-    // --- Slider + counter sync ---
+    // === Slider + counter sync ---
     if (amountSlider && amountCounter) {
         const syncFromSlider = () => {
             amountCounter.value = amountSlider.value;

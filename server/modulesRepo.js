@@ -36,6 +36,25 @@ export async function getModules() {
     return db.modules;
 }
 
+export async function getModulesByFolder(folderId) {
+    const db = await loadDB();
+    return db.modules.filter(m => m.folder_id === folderId);
+}
+
+export async function updateModule(moduleId, updates) {
+    const db = await loadDB();
+    const index = db.modules.findIndex(m => m.id === moduleId);
+    
+    if (index === -1) {
+        throw new Error("Module not found");
+    }
+    
+    db.modules[index] = { ...db.modules[index], ...updates };
+    await saveDB(db);
+    
+    return db.modules[index];
+}
+
 export async function deleteModule(moduleId) {
     const db = await loadDB();
     const index = db.modules.findIndex(m => m.id === moduleId);
