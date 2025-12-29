@@ -1556,6 +1556,11 @@ input[type="range"]::-moz-range-track {
     overflow-y: auto;
 }
 
+body.dark-mode #exam-content {
+    background: #1a1a1f;
+    border-color: #3f3f46;
+}
+
 /* Question Section Titles (Recall Mode) */
 .section-title {
     font-size: 1.1rem;
@@ -2283,4 +2288,82 @@ footer {
 
 .primary-btn:hover {
     background: var(--color-primary-dark);
+}
+
+/* Dark mode for Terms section */
+body.dark-mode .terms-display {
+    background: #1a1a1f;
+}
+
+body.dark-mode .terms-date-header {
+    color: #e4e4e7;
+}
+
+body.dark-mode .term-display-item {
+    background: #27272a;
+    border-color: var(--color-border);
+}
+
+body.dark-mode .term-display-text {
+    color: #e4e4e7;
+}
+
+body.dark-mode .term-display-context {
+    color: #a1a1aa;
+}
+
+body.dark-mode .term-review-content {
+    background: #27272a;
+}
+
+body.dark-mode .term-review-content h2 {
+    color: #e4e4e7;
+}
+
+body.dark-mode .term-review-content > p {
+    color: #a1a1aa;
+}
+
+body.dark-mode .term-review-list {
+    border-color: var(--color-border);
+}
+
+body.dark-mode .term-review-item {
+    background: #1a1a1f;
+}
+
+body.dark-mode .term-review-text strong {
+    color: #e4e4e7;
+}
+
+body.dark-mode .term-review-context {
+    color: #a1a1aa;
+}
+
+body.dark-mode .term-edit-input {
+    background: #1a1a1f;
+    color: #e4e4e7;
+    border-color: var(--color-primary);
+}
+
+body.dark-mode .term-review-add input {
+    background: #1a1a1f;
+    color: #e4e4e7;
+    border-color: var(--color-border);
+}
+
+body.dark-mode #terms-module-filter,
+body.dark-mode #terms-date-filter {
+    background: #1a1a1f;
+    color: #e4e4e7;
+    border-color: var(--color-border);
+}
+
+body.dark-mode .secondary-btn {
+    background: #3f3f46;
+    color: #e4e4e7;
+}
+
+body.dark-mode .secondary-btn:hover {
+    background: #52525b;
 }
