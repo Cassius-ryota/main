@@ -4,13 +4,82 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AI Exam Generator</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Navigation Bar -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>AI Exam Builder</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-link active" data-page="learning">
+                    <span class="nav-icon">📚</span>
+                    <span>Learning</span>
+                </a>
+                <a href="#" class="nav-link" data-page="profile">
+                    <span class="nav-icon">📊</span>
+                    <span>Profile</span>
+                </a>
+            </div>
+            <button class="theme-toggle" id="theme-toggle" title="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
 
+    <!-- ========== HOME PAGE ========== -->
+    <div class="page-content" id="page-home">
+        <div class="home-container">
+            <section class="hero-section">
+                <h1>Welcome to AI Examination Builder</h1>
+                <p class="hero-description">
+                    Create, manage, and analyze your exam performance with AI-powered question generation.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="navigateToPage('learning')">Start Learning</button>
+                    <button class="btn-secondary" onclick="navigateToPage('profile')">View Analytics</button>
+                </div>
+            </section>
+
+            <section class="features-section">
+                <h2>Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>AI-Generated Questions</h3>
+                        <p>Generate MCQ, open, and essay questions from your learning modules using advanced AI</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>Performance Analytics</h3>
+                        <p>Track your scores and progress across different question types and difficulty levels</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📁</div>
+                        <h3>Module Management</h3>
+                        <p>Organize your learning materials in folders and easily access them anytime</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Adaptive Learning</h3>
+                        <p>Choose difficulty levels and question types tailored to your learning needs</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- ========== LEARNING PAGE ========== -->
+    <div class="page-content active" id="page-learning">
     <!-- Main layout wrapper -->
     <div class="page-container">
 
@@ -233,12 +302,76 @@
         </section>
 
     </div>
+    </div>
+
+    <!-- ========== PROFILE PAGE ========== -->
+    <div class="page-content" id="page-profile">
+        <div class="profile-container">
+            <section class="profile-header">
+                <h1>Performance Dashboard</h1>
+                <p>Track your exam performance across all modules</p>
+            </section>
+
+            <!-- Dashboard Filters -->
+            <section class="dashboard-filters">
+                <div class="filter-group">
+                    <label for="dashboard-folder-filter">
+                        <span class="filter-icon">📁</span>
+                        Filter by Course:
+                    </label>
+                    <select id="dashboard-folder-filter">
+                        <option value="all">All Courses</option>
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+            </section>
+
+            <section class="analytics-summary">
+                <div class="summary-card">
+                    <div class="summary-icon">📝</div>
+                    <div class="summary-content">
+                        <h3 id="total-submissions">0</h3>
+                        <p>Total Exams</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">📚</div>
+                    <div class="summary-content">
+                        <h3 id="modules-studied">0</h3>
+                        <p>Modules Studied</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">⭐</div>
+                    <div class="summary-content">
+                        <h3 id="average-score">0%</h3>
+                        <p>Average Score</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">🎯</div>
+                    <div class="summary-content">
+                        <h3 id="total-questions">0</h3>
+                        <p>Questions Answered</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="module-analytics-section">
+                <h2>Module Performance</h2>
+                <div id="module-analytics-container">
+                    <!-- Module analytics cards will be dynamically inserted here -->
+                    <p class="placeholder">No analytics data available yet. Complete some exams to see your performance!</p>
+                </div>
+            </section>
+        </div>
+    </div>
 
     <!-- Footer -->
     <footer>
         <p>&copy; 2025 AI Examination Tool – Powered by LLM technology</p>
     </footer>
 
-    <script src="assets/js/app.js"></script>
+    <script src="/assets/js/app.js"></script>
 </body>
 </html>

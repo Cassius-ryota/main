@@ -5,6 +5,24 @@
       "name": "My Modules",
       "parent_id": null,
       "created_at": "2025-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "folder_1767002746070",
+      "name": "geschiedenis",
+      "parent_id": "root",
+      "created_at": "2025-12-29T10:05:46.070Z"
+    },
+    {
+      "id": "folder_1767002749796",
+      "name": "rechten",
+      "parent_id": "root",
+      "created_at": "2025-12-29T10:05:49.796Z"
+    },
+    {
+      "id": "folder_1767012232348",
+      "name": "filosofie",
+      "parent_id": "root",
+      "created_at": "2025-12-29T12:43:52.348Z"
     }
   ]
 }

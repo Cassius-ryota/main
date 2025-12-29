@@ -1,0 +1,185 @@
+{
+  "submitted_at": "2025-12-29T13:28:07.053Z",
+  "module_ids": [
+    "mod_1767012821110"
+  ],
+  "total_questions": 7,
+  "mcq_count": 7,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 100,
+  "open_avg_score": null,
+  "overall_score": 100,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Welke stelling over aangeboren ideeën wordt door John Locke verdedigd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. De geest bevat vanaf de geboorte volledige morele principes en duidelijke ideeën",
+        "B. De geest is bij de geboorte een onbeschreven blad zonder aangeboren ideeën",
+        "C. De geest bezit enkel aangeboren ideeën over God en natuurwetten",
+        "D. De geest heeft aangeboren begrippen maar geen aangeboren oordelen"
+      ],
+      "userAnswerText": "B. De geest is bij de geboorte een onbeschreven blad zonder aangeboren ideeën",
+      "correctAnswerText": "B. De geest is bij de geboorte een onbeschreven blad zonder aangeboren ideeën",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is volgens Hume het belangrijkste kenmerk van ‘relations of ideas’ in zijn vork van Hume?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "A. Ze zijn gebaseerd op ervaring en hun tegendeel blijft altijd mogelijk",
+        "B. Ze zijn afhankelijk van bestaande dingen en worden inductief vastgesteld",
+        "C. Ze zijn a priori kenbaar en hun ontkenning leidt tot een contradictie",
+        "D. Ze zijn slechts waarschijnlijk en nooit met zekerheid vast te stellen"
+      ],
+      "userAnswerText": "C. Ze zijn a priori kenbaar en hun ontkenning leidt tot een contradictie",
+      "correctAnswerText": "C. Ze zijn a priori kenbaar en hun ontkenning leidt tot een contradictie",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat bedoelt Kant met zijn ‘Copernicaanse wending’ in de kenleer?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. Dat alle kennis volledig afhankelijk is van de dingen op zichzelf buiten ons",
+        "B. Dat de objecten zich moeten richten naar de structuur van onze kennis",
+        "C. Dat de rede zich volledig moet onderwerpen aan de zintuiglijke indrukken",
+        "D. Dat metafysica als wetenschap volledig moet worden afgeschaft"
+      ],
+      "userAnswerText": "B. Dat de objecten zich moeten richten naar de structuur van onze kennis",
+      "correctAnswerText": "B. Dat de objecten zich moeten richten naar de structuur van onze kennis",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Hoe typeert het filosofisch woordenboek ‘empirisme’ in relatie tot kennis van de werkelijkheid?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "A. Zekerheid over de werkelijkheid wordt verworven door aangeboren ideeën van de rede",
+        "B. Zekerheid over de werkelijkheid wordt verworven door logische wiskundige deductie",
+        "C. Zekerheid over de werkelijkheid wordt verworven door zintuiglijke waarneming",
+        "D. Zekerheid over de werkelijkheid wordt verworven door goddelijke openbaring"
+      ],
+      "userAnswerText": "C. Zekerheid over de werkelijkheid wordt verworven door zintuiglijke waarneming",
+      "correctAnswerText": "C. Zekerheid over de werkelijkheid wordt verworven door zintuiglijke waarneming",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is volgens Marx de kern van het historisch materialisme?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "A. Dat religieuze ideeën de economische structuren van de samenleving bepalen",
+        "B. Dat de ideologische bovenbouw de productiekrachten rechtstreeks voortbrengt",
+        "C. Dat de economische onderbouw het bewustzijn en de ideologische bovenbouw vormt",
+        "D. Dat individuele morele keuzes de loop van de geschiedenis volledig bepalen"
+      ],
+      "userAnswerText": "C. Dat de economische onderbouw het bewustzijn en de ideologische bovenbouw vormt",
+      "correctAnswerText": "C. Dat de economische onderbouw het bewustzijn en de ideologische bovenbouw vormt",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Welke uitspraak vat Hegels absoluut idealisme het best samen?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. Het redelijke is werkelijk en het werkelijke is volledig onafhankelijk van denken",
+        "B. Het redelijke is werkelijk en het werkelijke is in wezen door de rede denkbaar",
+        "C. Het redelijke is onwerkelijk en alleen het zintuiglijke is werkelijk bestaand",
+        "D. Het redelijke is tijdelijk en het werkelijke is een star en onveranderlijk gegeven"
+      ],
+      "userAnswerText": "B. Het redelijke is werkelijk en het werkelijke is in wezen door de rede denkbaar",
+      "correctAnswerText": "B. Het redelijke is werkelijk en het werkelijke is in wezen door de rede denkbaar",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat verstaat Kant onder een ‘synthetisch a priori’-oordeel in zijn kennistheorie?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "A. Een oordeel dat niets toevoegt en enkel via ervaring kan worden vastgesteld",
+        "B. Een oordeel dat begrippen analyseert en volledig a posteriori wordt gekend",
+        "C. Een oordeel dat nieuwe inhoud toevoegt en toch noodzakelijk en a priori is",
+        "D. Een oordeel dat louter waarschijnlijk is en berust op inductieve gewoonten"
+      ],
+      "userAnswerText": "C. Een oordeel dat nieuwe inhoud toevoegt en toch noodzakelijk en a priori is",
+      "correctAnswerText": "C. Een oordeel dat nieuwe inhoud toevoegt en toch noodzakelijk en a priori is",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Welke stelling over aangeboren ideeën wordt door John Locke verdedigd?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is volgens Hume het belangrijkste kenmerk van ‘relations of ideas’ in zijn vork van Hume?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat bedoelt Kant met zijn ‘Copernicaanse wending’ in de kenleer?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe typeert het filosofisch woordenboek ‘empirisme’ in relatie tot kennis van de werkelijkheid?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is volgens Marx de kern van het historisch materialisme?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitspraak vat Hegels absoluut idealisme het best samen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat verstaat Kant onder een ‘synthetisch a priori’-oordeel in zijn kennistheorie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767012821110",
+      "score": 100,
+      "correct": true
+    }
+  ]
+}

@@ -7,7 +7,7 @@ import { fileURLToPath } from "url";
 import { addModule, getModules, deleteModule, getModulesByFolder, updateModule } from "./modulesRepo.js";
 import { processModuleAndGenerateQuestions, gradeOpenQuestion, gradeEssayQuestion } from "./llm.js";
 import { saveGeneratedQuestions, getSavedQuestionFiles, loadQuestions } from "./questionsRepo.js";
-import { saveSubmission, getAllSubmissions, loadSubmission } from "./submissionsRepo.js";
+import { saveSubmission, getAllSubmissions, loadSubmission, getModuleAnalytics, getAllModulesAnalytics, deleteSubmissionsByModule } from "./submissionsRepo.js";
 import { addTerm, getTerms, deleteTerm } from "./termsRepo.js";
 import { 
     addFolder, 
@@ -31,8 +31,16 @@ const PORT = 4000;
 app.use(cors());
 app.use(express.json());
 
+// Serve static files (HTML, CSS, JS)
+app.use("/assets", express.static(path.join(__dirname, "..", "assets")));
+
 // Serve the /data folder statically (including uploads)
-app.use("/data", express.static(path.join(process.cwd(), "data")));
+app.use("/data", express.static(path.join(__dirname, "..", "data")));
+
+// Serve Index.html at root
+app.get("/", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "Index.html"));
+});
 
 // ========================
 //  MULTER SETUP
@@ -123,7 +131,7 @@ app.delete("/api/modules/:moduleId", async (req, res) => {
         const { moduleId } = req.params;
         const deletedModule = await deleteModule(moduleId);
         
-        // Optionally delete the uploaded file
+        // Delete the uploaded file
         if (deletedModule.stored_filename) {
             const filePath = path.join(__dirname, "..", "data", "uploads", deletedModule.stored_filename);
             await fs.unlink(filePath).catch(err => {
@@ -131,7 +139,11 @@ app.delete("/api/modules/:moduleId", async (req, res) => {
             });
         }
         
-        res.json({ success: true, module: deletedModule });
+        // Delete all submissions related to this module
+        const deletedSubmissions = await deleteSubmissionsByModule(moduleId);
+        console.log(`Deleted ${deletedSubmissions} submissions for module ${moduleId}`);
+        
+        res.json({ success: true, module: deletedModule, deletedSubmissions });
     } catch (err) {
         console.error("Error in DELETE /api/modules:", err);
         res.status(500).json({ error: "Failed to delete module" });
@@ -602,7 +614,7 @@ app.post("/api/submissions/grade", async (req, res) => {
 // === POST /api/submissions/save - Save a graded submission ===
 app.post("/api/submissions/save", async (req, res) => {
     try {
-        const { results, summary, moduleIds } = req.body;
+        const { results, summary, moduleIds, questions } = req.body;
 
         if (!results || !summary) {
             return res.status(400).json({ error: "Results and summary are required" });
@@ -618,7 +630,8 @@ app.post("/api/submissions/save", async (req, res) => {
             mcq_score: summary.mcq_score,
             open_avg_score: summary.open_avg_score,
             overall_score: summary.overall_score,
-            results: results
+            results: results,
+            questions: questions || [] // Include question metadata for analytics
         };
 
         const filename = await saveSubmission(submission);
@@ -661,6 +674,52 @@ app.get("/api/submissions/:filename", async (req, res) => {
         console.error("Error in GET /api/submissions/:filename:", err);
         res.status(500).json({ 
             error: "Failed to load submission",
+            details: err.message
+        });
+    }
+});
+
+// ========================
+//  ANALYTICS ENDPOINTS
+// ========================
+
+// === GET /api/analytics - Get analytics for all modules ===
+// Supports optional ?folderId query param to filter by folder
+app.get("/api/analytics", async (req, res) => {
+    try {
+        const { folderId } = req.query;
+        let analytics = await getAllModulesAnalytics();
+        
+        // If folder filter is specified, filter analytics to only include modules in that folder
+        if (folderId && folderId !== "all") {
+            const modules = await getModules();
+            const moduleIdsInFolder = modules
+                .filter(m => m.folder_id === folderId)
+                .map(m => m.id);
+            
+            analytics = analytics.filter(a => moduleIdsInFolder.includes(a.module_id));
+        }
+        
+        res.json({ analytics });
+    } catch (err) {
+        console.error("Error in GET /api/analytics:", err);
+        res.status(500).json({ 
+            error: "Failed to load analytics",
+            details: err.message
+        });
+    }
+});
+
+// === GET /api/analytics/:moduleId - Get analytics for a specific module ===
+app.get("/api/analytics/:moduleId", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const analytics = await getModuleAnalytics(moduleId);
+        res.json({ analytics });
+    } catch (err) {
+        console.error("Error in GET /api/analytics/:moduleId:", err);
+        res.status(500).json({ 
+            error: "Failed to load module analytics",
             details: err.message
         });
     }

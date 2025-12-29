@@ -1,0 +1,217 @@
+{
+  "created_at": "2025-12-29T10:11:20.929Z",
+  "last_updated": "2025-12-29T10:11:20.929Z",
+  "module_id": "mod_1767002757291",
+  "module_title": "Presentation1",
+  "total_count": 16,
+  "questions": [
+    {
+      "question": "Wat wordt in de cursus bedoeld met het objectieve recht?",
+      "options": [
+        "Het geheel van door de overheid afdwingbare regels voor uiterlijke gedragingen",
+        "De individuele aanspraken die een persoon aan een rechtsnorm kan ontlenen",
+        "De morele en religieuze normen die het gedrag van burgers sturen",
+        "De geheel van niet-afdwingbare afspraken tussen particulieren"
+      ],
+      "correct_answer": "A",
+      "topic": "Objectief recht – definitie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in de cursus bedoeld met het subjectieve recht?",
+      "options": [
+        "Een aanspraak die een persoon aan een rechtsnorm ontleent tegenover een andere",
+        "Het geheel van geschreven en ongeschreven regels dat de overheid uitvaardigt",
+        "De verzameling van morele plichten zonder juridische afdwingbaarheid",
+        "Een politiek programma dat de gewenste toekomstige regelgeving weergeeft"
+      ],
+      "correct_answer": "A",
+      "topic": "Subjectief recht – begrip",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving stemt overeen met de klassieke definitie van het objectieve recht?",
+      "options": [
+        "Het geheel van imperatieve, door de overheid afdwingbare regels voor de uiterlijke gedragingen van rechtssubjecten",
+        "Het samenstel van morele regels dat het innerlijk gedrag van burgers in de samenleving stuurt",
+        "Het geheel van politieke richtlijnen dat de toekomstige wetgeving moet inspireren",
+        "Het geheel van individuele aanspraken die burgers tegenover elkaar kunnen doen gelden"
+      ],
+      "correct_answer": "A",
+      "topic": "Klassieke definitie objectief recht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de cursus een kenmerk van rechtsregels ten opzichte van religieuze of morele regels?",
+      "options": [
+        "Zij zijn door de overheid afdwingbaar via juridische sancties en procedures",
+        "Zij richten zich uitsluitend tot de innerlijke overtuiging van de rechtssubjecten",
+        "Zij zijn louter declaratief en leggen geen afdwingbare verplichtingen op",
+        "Zij gelden enkel voor bepaalde religieuze of morele gemeenschappen"
+      ],
+      "correct_answer": "A",
+      "topic": "Afdwingbaarheid van het recht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving geeft het beste de band weer tussen objectief en subjectief recht?",
+      "options": [
+        "Zij zijn twee zijden van dezelfde medaille: een plicht van A correspondeert met een recht van B",
+        "Zij staan los van elkaar: het objectieve recht creëert geen individuele aanspraken",
+        "Zij vallen volledig samen: elk objectief recht is tegelijk een morele verplichting",
+        "Zij zijn elkaars tegenpolen: subjectief recht sluit objectieve rechtsregels steeds uit"
+      ],
+      "correct_answer": "A",
+      "topic": "Relatie objectief–subjectief recht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke drie constitutieve elementen worden in artikel 6.5 BW genoemd voor buitencontractuele foutaansprakelijkheid?",
+      "options": [
+        "Fout, schade en oorzakelijk verband tussen gedraging en schade",
+        "Schuld, opzet en voorafgaande ingebrekestelling van de dader",
+        "Schending van een contract, verzuim en ingebrekestelling",
+        "Onrechtmatige daad, strafrechtelijke veroordeling en boete"
+      ],
+      "correct_answer": "A",
+      "topic": "Buitencontractuele aansprakelijkheid – elementen",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat verstaat de cursus onder een inspanningsverbintenis volgens artikel 5.72 BW?",
+      "options": [
+        "Een verbintenis waarbij de schuldenaar alle zorg moet aanwenden om een bepaald resultaat te bereiken",
+        "Een verbintenis waarbij de schuldenaar absoluut het beloofde resultaat moet realiseren",
+        "Een verbintenis waarbij de schuldenaar zelfs bij overmacht aansprakelijk blijft",
+        "Een verbintenis waarbij de schuldenaar enkel moreel, maar niet juridisch, gebonden is"
+      ],
+      "correct_answer": "A",
+      "topic": "Inspanningsverbintenis – begrip",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is kenmerkend voor een resultaatsverbintenis volgens de gegeven indeling?",
+      "options": [
+        "De schuldenaar is gehouden een bepaald resultaat te bereiken en fout wordt vermoed, behoudens overmacht",
+        "De schuldenaar moet enkel redelijke inspanningen leveren zonder resultaatsgarantie",
+        "De schuldenaar blijft aansprakelijk ongeacht overmacht of toeval",
+        "De schuldenaar kan nooit tot schadevergoeding worden veroordeeld bij mislukking"
+      ],
+      "correct_answer": "A",
+      "topic": "Resultaatsverbintenis – kenmerken",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens artikel 3.50 BW de kern van het eigendomsrecht?",
+      "options": [
+        "Het verleent de eigenaar het recht om het goed te gebruiken, het genot ervan te hebben en erover te beschikken",
+        "Het geeft de eigenaar enkel een morele aanspraak op respect voor zijn bezit",
+        "Het beperkt de eigenaar tot het louter bewaren van het goed zonder gebruik",
+        "Het verleent enkel het recht op verkoop van het goed aan derden"
+      ],
+      "correct_answer": "A",
+      "topic": "Eigendomsrecht – inhoud",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in de cursus bedoeld met positief recht?",
+      "options": [
+        "Het huidig vigerend recht, in tegenstelling tot toekomstig of verhoopt recht",
+        "Het geheel van natuurrechtelijke beginselen die tijdloos gelden",
+        "Het geheel van morele normen die door religies worden voorgeschreven",
+        "Het geheel van politieke wensen die nog niet wettelijk zijn vastgelegd"
+      ],
+      "correct_answer": "A",
+      "topic": "Positief recht – begrip",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat drukt het beginsel lex specialis derogat generali uit?",
+      "options": [
+        "Dat een bijzondere rechtsregel voorrang heeft op een algemene rechtsregel in hetzelfde domein",
+        "Dat een latere algemene wet altijd voorrang heeft op een vroegere bijzondere wet",
+        "Dat een morele norm steeds voorgaat op een geschreven rechtsregel",
+        "Dat een hogere norm altijd voorrang heeft op een lagere, ongeacht de specialiteit"
+      ],
+      "correct_answer": "A",
+      "topic": "Gemeen recht versus bijzonder recht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de cursus het doel van moratoire interesten?",
+      "options": [
+        "Schadevergoeding wegens laattijdige betaling van een geldschuld door de schuldenaar",
+        "Vergoeding voor de waardevermindering van een geleverd goed door de verkoper",
+        "Boete die louter tot doel heeft de schuldenaar strafrechtelijk te bestraffen",
+        "Premie voor de schuldenaar die tijdig aan zijn verplichtingen heeft voldaan"
+      ],
+      "correct_answer": "A",
+      "topic": "Moratoire interesten – functie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in de cursus verstaan onder een natuurlijke verbintenis volgens artikel 5.2 BW?",
+      "options": [
+        "Een dwingende morele plicht erkend door het recht, waarvan de uitvoering niet kan worden afgedwongen",
+        "Een volledig afdwingbare verbintenis die enkel tussen ondernemingen geldt",
+        "Een louter feitelijke verplichting zonder enige juridische betekenis",
+        "Een verbintenis die enkel in het internationaal publiekrecht voorkomt"
+      ],
+      "correct_answer": "A",
+      "topic": "Natuurlijke verbintenis – begrip",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het belangrijkste onderscheid tussen rechtsherstel en schadeherstel in de cursus?",
+      "options": [
+        "Rechtsherstel beoogt uitvoering in natura of stopzetting, schadeherstel beoogt vergoeding van schade",
+        "Rechtsherstel is altijd strafrechtelijk, schadeherstel is altijd privaatrechtelijk",
+        "Rechtsherstel gebeurt buitengerechtelijk, schadeherstel steeds via vonnis",
+        "Rechtsherstel geldt enkel voor de overheid, schadeherstel enkel voor burgers"
+      ],
+      "correct_answer": "A",
+      "topic": "Rechtsherstel versus schadeherstel",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving past bij schuldig verzuim volgens artikel 299 Sw.?",
+      "options": [
+        "Het opzettelijk nalaten hulp te verlenen aan iemand in groot gevaar nadat men die toestand heeft vastgesteld of beschreven kreeg",
+        "Het per ongeluk veroorzaken van schade aan een persoon die zich in een gevaarlijke situatie bevindt",
+        "Het weigeren om een contractuele verplichting na te komen ten aanzien van een schuldeiser",
+        "Het onopzettelijk niet naleven van administratieve voorschriften van de overheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Schuldig verzuim – definitie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens artikel 97 Sw. het onderscheidende kenmerk van moord ten opzichte van doodslag?",
+      "options": [
+        "Moord is doodslag gepleegd met voorbedachtheid van de dader",
+        "Moord is doodslag gepleegd onder invloed van een onweerstaanbare dwang",
+        "Moord is doodslag gepleegd zonder enig opzet of schuld",
+        "Moord is doodslag gepleegd door een openbaar ambtenaar"
+      ],
+      "correct_answer": "A",
+      "topic": "Moord – wettelijke definitie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}

@@ -1,3 +1,220 @@
 {
-  "modules": []
+  "modules": [
+    {
+      "id": "mod_1767002757253",
+      "title": "rechten 2",
+      "folder_id": "folder_1767002749796",
+      "original_filename": "Presentation2.pptx",
+      "stored_filename": "1767002757248-Presentation2.pptx",
+      "stored_path": "/data/uploads/1767002757248-Presentation2.pptx",
+      "uploaded_at": "2025-12-29T10:05:57.253Z"
+    },
+    {
+      "id": "mod_1767002757261",
+      "title": "rechten 5",
+      "folder_id": "folder_1767002749796",
+      "original_filename": "Presentation5.pptx",
+      "stored_filename": "1767002757259-Presentation5.pptx",
+      "stored_path": "/data/uploads/1767002757259-Presentation5.pptx",
+      "uploaded_at": "2025-12-29T10:05:57.261Z"
+    },
+    {
+      "id": "mod_1767002757270",
+      "title": "rechten 4",
+      "folder_id": "folder_1767002749796",
+      "original_filename": "Presentation4.pptx",
+      "stored_filename": "1767002757267-Presentation4.pptx",
+      "stored_path": "/data/uploads/1767002757267-Presentation4.pptx",
+      "uploaded_at": "2025-12-29T10:05:57.270Z"
+    },
+    {
+      "id": "mod_1767002757282",
+      "title": "rechten 3",
+      "folder_id": "folder_1767002749796",
+      "original_filename": "Presentation3.pptx",
+      "stored_filename": "1767002757280-Presentation3.pptx",
+      "stored_path": "/data/uploads/1767002757280-Presentation3.pptx",
+      "uploaded_at": "2025-12-29T10:05:57.282Z"
+    },
+    {
+      "id": "mod_1767002757291",
+      "title": "rechten 1",
+      "folder_id": "folder_1767002749796",
+      "original_filename": "Presentation1.pptx",
+      "stored_filename": "1767002757289-Presentation1.pptx",
+      "stored_path": "/data/uploads/1767002757289-Presentation1.pptx",
+      "uploaded_at": "2025-12-29T10:05:57.291Z"
+    },
+    {
+      "id": "mod_1767012821110",
+      "title": "filosofie 1",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp1.pptx",
+      "stored_filename": "1767012821082-pp1.pptx",
+      "stored_path": "/data/uploads/1767012821082-pp1.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.110Z"
+    },
+    {
+      "id": "mod_1767012821150",
+      "title": "filosofie 2",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp2.pptx",
+      "stored_filename": "1767012821115-pp2.pptx",
+      "stored_path": "/data/uploads/1767012821115-pp2.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.150Z"
+    },
+    {
+      "id": "mod_1767012821189",
+      "title": "filosofie 3",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp2.pptx",
+      "stored_filename": "1767012821154-pp2.pptx",
+      "stored_path": "/data/uploads/1767012821154-pp2.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.189Z"
+    },
+    {
+      "id": "mod_1767012821218",
+      "title": "filosofie 4",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp4.pptx",
+      "stored_filename": "1767012821193-pp4.pptx",
+      "stored_path": "/data/uploads/1767012821193-pp4.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.218Z"
+    },
+    {
+      "id": "mod_1767012821260",
+      "title": "filosofie 5",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp5.pptx",
+      "stored_filename": "1767012821222-pp5.pptx",
+      "stored_path": "/data/uploads/1767012821222-pp5.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.260Z"
+    },
+    {
+      "id": "mod_1767012821293",
+      "title": "filosofie 6",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp6.pptx",
+      "stored_filename": "1767012821265-pp6.pptx",
+      "stored_path": "/data/uploads/1767012821265-pp6.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.293Z"
+    },
+    {
+      "id": "mod_1767012821303",
+      "title": "filosofie 7",
+      "folder_id": "folder_1767012232348",
+      "original_filename": "pp7.pptx",
+      "stored_filename": "1767012821297-pp7.pptx",
+      "stored_path": "/data/uploads/1767012821297-pp7.pptx",
+      "uploaded_at": "2025-12-29T12:53:41.303Z"
+    },
+    {
+      "id": "mod_1767022280134",
+      "title": "GPuR 1",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 1 (1).pptx",
+      "stored_filename": "1767022280014-GPuR_1_(1).pptx",
+      "stored_path": "/data/uploads/1767022280014-GPuR_1_(1).pptx",
+      "uploaded_at": "2025-12-29T15:31:20.134Z"
+    },
+    {
+      "id": "mod_1767022280217",
+      "title": "GPuR 2",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 2(1).pptx",
+      "stored_filename": "1767022280140-GPuR_2(1).pptx",
+      "stored_path": "/data/uploads/1767022280140-GPuR_2(1).pptx",
+      "uploaded_at": "2025-12-29T15:31:20.217Z"
+    },
+    {
+      "id": "mod_1767022280230",
+      "title": "GPuR 3",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 3(1).pptx",
+      "stored_filename": "1767022280224-GPuR_3(1).pptx",
+      "stored_path": "/data/uploads/1767022280224-GPuR_3(1).pptx",
+      "uploaded_at": "2025-12-29T15:31:20.230Z"
+    },
+    {
+      "id": "mod_1767022280266",
+      "title": "GPuR 4",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 4.pptx",
+      "stored_filename": "1767022280235-GPuR_4.pptx",
+      "stored_path": "/data/uploads/1767022280235-GPuR_4.pptx",
+      "uploaded_at": "2025-12-29T15:31:20.266Z"
+    },
+    {
+      "id": "mod_1767022280287",
+      "title": "GPuR 5",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 5(1).pptx",
+      "stored_filename": "1767022280271-GPuR_5(1).pptx",
+      "stored_path": "/data/uploads/1767022280271-GPuR_5(1).pptx",
+      "uploaded_at": "2025-12-29T15:31:20.287Z"
+    },
+    {
+      "id": "mod_1767022280304",
+      "title": "GPuR 6",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 6(1).pptx",
+      "stored_filename": "1767022280293-GPuR_6(1).pptx",
+      "stored_path": "/data/uploads/1767022280293-GPuR_6(1).pptx",
+      "uploaded_at": "2025-12-29T15:31:20.304Z"
+    },
+    {
+      "id": "mod_1767022280373",
+      "title": "GPuR 7",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 7 .pptx",
+      "stored_filename": "1767022280309-GPuR_7_.pptx",
+      "stored_path": "/data/uploads/1767022280309-GPuR_7_.pptx",
+      "uploaded_at": "2025-12-29T15:31:20.373Z"
+    },
+    {
+      "id": "mod_1767022280428",
+      "title": "GPuR 8",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 8.pptx",
+      "stored_filename": "1767022280379-GPuR_8.pptx",
+      "stored_path": "/data/uploads/1767022280379-GPuR_8.pptx",
+      "uploaded_at": "2025-12-29T15:31:20.429Z"
+    },
+    {
+      "id": "mod_1767022280464",
+      "title": "GPuR 9",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 9.pptx",
+      "stored_filename": "1767022280433-GPuR_9.pptx",
+      "stored_path": "/data/uploads/1767022280433-GPuR_9.pptx",
+      "uploaded_at": "2025-12-29T15:31:20.464Z"
+    },
+    {
+      "id": "mod_1767022280490",
+      "title": "GPuR 10",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 10(1).pptx",
+      "stored_filename": "1767022280469-GPuR_10(1).pptx",
+      "stored_path": "/data/uploads/1767022280469-GPuR_10(1).pptx",
+      "uploaded_at": "2025-12-29T15:31:20.490Z"
+    },
+    {
+      "id": "mod_1767022280519",
+      "title": "GPuR 11",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 11.pptx",
+      "stored_filename": "1767022280495-GPuR_11.pptx",
+      "stored_path": "/data/uploads/1767022280495-GPuR_11.pptx",
+      "uploaded_at": "2025-12-29T15:31:20.519Z"
+    },
+    {
+      "id": "mod_1767022280537",
+      "title": "GPuR 12",
+      "folder_id": "folder_1767002746070",
+      "original_filename": "GPuR 12.pptx",
+      "stored_filename": "1767022280524-GPuR_12.pptx",
+      "stored_path": "/data/uploads/1767022280524-GPuR_12.pptx",
+      "uploaded_at": "2025-12-29T15:31:20.537Z"
+    }
+  ]
 }

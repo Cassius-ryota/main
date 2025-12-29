@@ -1,0 +1,282 @@
+{
+  "created_at": "2025-12-29T13:36:03.518Z",
+  "last_updated": "2025-12-29T13:36:03.518Z",
+  "module_id": "mod_1767012821150",
+  "module_title": "filosofie 2",
+  "total_count": 21,
+  "questions": [
+    {
+      "question": "Wat wordt in de slides aangeduid als een belangrijke grens aan het modern vooruitgangsgeloof in de wetenschap?",
+      "options": [
+        "De Russische revolutie en de twee wereldoorlogen tonen de breuk met vooruitgang",
+        "De middeleeuwse scholastiek en de kruistochten tonen de breuk met vooruitgang",
+        "De ontdekking van Amerika en de reformatie tonen de breuk met vooruitgang",
+        "De romantiek en de barok in de kunst tonen de breuk met vooruitgang"
+      ],
+      "correct_answer": "A",
+      "topic": "Einde van de moderniteit en vooruitgangsgeloof",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke drie ontwikkelingsstadia onderscheidt Auguste Comte in zijn positivistische 'loi des trois états'?",
+      "options": [
+        "Theologisch, metafysisch en wetenschappelijk stadium als opeenvolgende fasen",
+        "Mythisch, rationeel en postmodern stadium als opeenvolgende fasen",
+        "Religieus, economisch en politiek stadium als opeenvolgende fasen",
+        "Filosofisch, empirisch en technologisch stadium als opeenvolgende fasen"
+      ],
+      "correct_answer": "A",
+      "topic": "Positivisme en loi des trois états",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wie worden in de slides aangeduid als de 'meesters van het wantrouwen' die bijdragen aan de onttroning van het subject?",
+      "options": [
+        "Marx, Nietzsche, Freud en impliciet Darwin als kritische denkers",
+        "Kant, Hegel, Husserl en Heidegger als kritische denkers",
+        "Plato, Aristoteles, Augustinus en Aquinas als kritische denkers",
+        "Descartes, Locke, Hume en Berkeley als kritische denkers"
+      ],
+      "correct_answer": "A",
+      "topic": "Onttroning van het subject en meesters van het wantrouwen",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat illustreert het Forer-effect zoals aangehaald in de leerstof?",
+      "options": [
+        "De neiging om vage persoonsbeschrijvingen als zeer treffend te ervaren",
+        "De neiging om willekeurige cijfers als betekenisvolle patronen te ervaren",
+        "De neiging om morele regels als absoluut en universeel te ervaren",
+        "De neiging om wetenschappelijke theorieën als louter fictief te ervaren"
+      ],
+      "correct_answer": "A",
+      "topic": "Forer-effect en psychologische beïnvloeding",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Nietzsche de dubbele bron van het door hem bekritiseerde nihilisme en decadente rationaliteit?",
+      "options": [
+        "Het platonisme en de joods-christelijke traditie als gezamenlijke oorsprong",
+        "Het cartesianisme en de positivistische traditie als gezamenlijke oorsprong",
+        "De romantiek en de industrialisering als gezamenlijke oorsprong",
+        "De empirische wetenschap en de techniek als gezamenlijke oorsprong"
+      ],
+      "correct_answer": "A",
+      "topic": "Nietzsche en oorsprong van nihilisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Nietzsche met 'Umwertung aller Werte' als remedie?",
+      "options": [
+        "Een herwaardering en omkering van bestaande morele waarden en idealen",
+        "Een volledige afschaffing van alle morele waarden en idealen",
+        "Een terugkeer naar middeleeuwse religieuze waarden en idealen",
+        "Een technocratische vervanging van morele waarden door wetten"
+      ],
+      "correct_answer": "A",
+      "topic": "Nietzsche en Umwertung aller Werte",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke drie gedaanteverwisselingen van de geest beschrijft Nietzsche in 'Also sprach Zarathustra'?",
+      "options": [
+        "Kameel, leeuw en kind als opeenvolgende geestesvormen",
+        "Dier, mens en engel als opeenvolgende geestesvormen",
+        "Lichaam, ziel en geest als opeenvolgende geestesvormen",
+        "Slaaf, heer en priester als opeenvolgende geestesvormen"
+      ],
+      "correct_answer": "A",
+      "topic": "Nietzsche en Zarathustra's gedaanteverwisselingen",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is Husserls vertrekpunt voor zijn fenomenologie volgens de slides?",
+      "options": [
+        "De dagelijkse leefwereld als fundament en niet louter theoretisch denken",
+        "De natuurwetenschap als fundament en niet de dagelijkse leefwereld",
+        "De theologische openbaring als fundament en niet de rede alleen",
+        "De politieke praxis als fundament en niet de individuele ervaring"
+      ],
+      "correct_answer": "A",
+      "topic": "Husserl en vertrekpunt in de Lebenswelt",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het doel van Husserls fenomenologische methode met de epochè en reductie?",
+      "options": [
+        "Het bereiken van apodictische zekerheid over de structuur van ervaring",
+        "Het volledig ontkennen van de realiteit van de buitenwereld en dingen",
+        "Het vervangen van filosofie door empirische psychologie en biologie",
+        "Het aantonen dat alle kennis louter taalspel en conventie is"
+      ],
+      "correct_answer": "A",
+      "topic": "Husserl en fenomenologische methode",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in Husserls fenomenologie aangeduid met 'intentionaliteit'?",
+      "options": [
+        "Het altijd gericht-zijn van bewustzijn op iets anders dan zichzelf",
+        "Het morele voornemen dat voorafgaat aan elke menselijke handeling",
+        "Het causale verband tussen hersenprocessen en mentale toestanden",
+        "Het politieke streven van het subject naar vrijheid en autonomie"
+      ],
+      "correct_answer": "A",
+      "topic": "Husserl en intentionaliteit van bewustzijn",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Husserl de verhouding tussen wetenschap en Lebenswelt?",
+      "options": [
+        "De wetenschap abstraheert van de leefwereld en kan haar niet vervangen",
+        "De wetenschap vernietigt de leefwereld en maakt haar volledig overbodig",
+        "De wetenschap is identiek aan de leefwereld en valt er volledig mee samen",
+        "De wetenschap is puur subjectief en behoort niet tot de leefwereld"
+      ],
+      "correct_answer": "A",
+      "topic": "Husserl en relatie wetenschap–Lebenswelt",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welk kernbegrip gebruikt Heidegger voor de mens in zijn existentiële fenomenologie?",
+      "options": [
+        "Dasein als het in-de-wereld-zijn en kunnen-zijn van de mens",
+        "Substantia als het blijvende onderliggende zijn van de mens",
+        "Cogito als het denkende bewustzijn dat zichzelf zeker weet",
+        "Animal rationale als het redelijke dier in de natuur"
+      ],
+      "correct_answer": "A",
+      "topic": "Heidegger en begrip Dasein",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'Sorge' in Heideggers analyse van Dasein?",
+      "options": [
+        "Een zorgend omgaan met zichzelf, anderen en de dingen in de wereld",
+        "Een angstige houding tegenover de dood en de eigen eindigheid",
+        "Een puur theoretische interesse in objecten en hun eigenschappen",
+        "Een religieuze bekommernis om zielenheil en verlossing"
+      ],
+      "correct_answer": "A",
+      "topic": "Heidegger en Sorge als existentie-structuur",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe onderscheidt Heidegger 'Zuhandenes' van 'Vorhandenes'?",
+      "options": [
+        "Zuhandenes is als bruikbaar tuig ervaren, vorhandenes als louter object",
+        "Zuhandenes is als natuurwet ervaren, vorhandenes als mythisch symbool",
+        "Zuhandenes is als idee ervaren, vorhandenes als zintuiglijke schijn",
+        "Zuhandenes is als taalspel ervaren, vorhandenes als logisch axioma"
+      ],
+      "correct_answer": "A",
+      "topic": "Heidegger en onderscheid Zuhandenes–Vorhandenes",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'Sein zum Tode' in Heideggers analyse van authenticiteit?",
+      "options": [
+        "Een existentiële houding waarin men de eigen eindigheid onder ogen ziet",
+        "Een religieuze verwachting van leven na de dood en onsterfelijkheid",
+        "Een wetenschappelijke verklaring van sterven als biologisch proces",
+        "Een morele plicht om de dood van anderen te voorkomen en bestrijden"
+      ],
+      "correct_answer": "A",
+      "topic": "Heidegger en Sein zum Tode",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe definieert Heidegger waarheid in tegenstelling tot de klassieke opvatting?",
+      "options": [
+        "Als onverborgenheid (alètheia) van zijn in plaats van louter correctheid",
+        "Als subjectieve mening in plaats van objectieve overeenstemming",
+        "Als nuttigheid voor het leven in plaats van theoretische juistheid",
+        "Als goddelijke openbaring in plaats van menselijke redelijkheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Heidegger en waarheid als onverborgenheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat staat bij Hannah Arendt centraal in de 'vita activa'?",
+      "options": [
+        "Arbeiden, werken en handelen als drie fundamentele menselijke activiteiten",
+        "Contempleren, geloven en gehoorzamen als drie fundamentele activiteiten",
+        "Voelen, denken en willen als drie fundamentele psychische activiteiten",
+        "Produceren, consumeren en sparen als drie fundamentele economische activiteiten"
+      ],
+      "correct_answer": "A",
+      "topic": "Arendt en vita activa",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat verstaat Arendt onder 'nataliteit' volgens de aangehaalde passage?",
+      "options": [
+        "Het vermogen tot een nieuw begin dat in elke geboorte en handeling ligt",
+        "De biologische noodzaak om als soort te overleven en voort te planten",
+        "De religieuze verwachting van een wedergeboorte in een hiernamaals",
+        "De politieke eis om burgers bij verkiezingen te laten participeren"
+      ],
+      "correct_answer": "A",
+      "topic": "Arendt en begrip nataliteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe onderscheidt Arendt 'arbeiden' van 'werken' in de vita activa?",
+      "options": [
+        "Arbeiden is cyclisch uit noodzaak, werken is productief met een eindproduct",
+        "Arbeiden is vrij en creatief, werken is noodzakelijk en repetitief",
+        "Arbeiden is publiek politiek, werken is louter privaat en huiselijk",
+        "Arbeiden is taalgebonden praxis, werken is zwijgende contemplatie"
+      ],
+      "correct_answer": "A",
+      "topic": "Arendt en onderscheid arbeiden–werken",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Arendt met de 'banaliteit van het kwaad' in verband met Eichmann?",
+      "options": [
+        "Dat groot kwaad kan voortkomen uit gewone bureaucratische gehoorzaamheid",
+        "Dat kwaad altijd het gevolg is van uitzonderlijke demonische persoonlijkheden",
+        "Dat kwaad slechts een filosofisch concept is zonder reële gevolgen",
+        "Dat kwaad volledig verklaard kan worden door individuele krankzinnigheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Arendt en banaliteit van het kwaad",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent Sartres stelling dat 'l’existence précède l’essence'?",
+      "options": [
+        "Dat de mens eerst bestaat en zichzelf definieert, niet vooraf vastligt",
+        "Dat de menselijke natuur als essentie voorafgaat aan elk bestaan",
+        "Dat God de essentie van de mens schept vóór zijn bestaan",
+        "Dat de natuurwetten de essentie van alle zijn vooraf bepalen"
+      ],
+      "correct_answer": "A",
+      "topic": "Sartre en bestaan vóór essentie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}

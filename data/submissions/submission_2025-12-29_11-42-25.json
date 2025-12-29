@@ -1,0 +1,257 @@
+{
+  "submitted_at": "2025-12-29T11:42:25.125Z",
+  "module_ids": [
+    "mod_1767002757270"
+  ],
+  "total_questions": 10,
+  "mcq_count": 10,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 50,
+  "open_avg_score": null,
+  "overall_score": 50,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Welke van de volgende opsommingen bevat uitsluitend bronnen van internationaal recht zoals vermeld in art. 38 van het Statuut van het Internationaal Gerechtshof?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "Internationale verdragen, internationaal gewoonterecht, algemene rechtsbeginselen, rechtspraak en rechtsleer",
+        "Nationale grondwetten, internationale verdragen, algemene rechtsbeginselen, rechtspraak en rechtsleer",
+        "Europese richtlijnen, nationale wetten, internationaal gewoonterecht, rechtspraak en rechtsleer",
+        "Koninklijke besluiten, internationale verdragen, nationale decreten, algemene rechtsbeginselen en rechtspraak"
+      ],
+      "userAnswerText": "Europese richtlijnen, nationale wetten, internationaal gewoonterecht, rechtspraak en rechtsleer",
+      "correctAnswerText": "Internationale verdragen, internationaal gewoonterecht, algemene rechtsbeginselen, rechtspraak en rechtsleer",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is volgens het leerstuk van het monisme een vereiste opdat een verdragsbepaling in de interne rechtsorde kan worden toegepast?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "Het verdrag moet internationaal in werking zijn getreden en door de bevoegde parlementen zijn geratificeerd",
+        "Het verdrag moet uitsluitend door de uitvoerende macht zijn ondertekend en bekendgemaakt in het Staatsblad",
+        "Het verdrag moet door alle lidstaten van de Europese Unie zijn goedgekeurd en omgezet in richtlijnen",
+        "Het verdrag moet door het Grondwettelijk Hof vooraf getoetst zijn en door de Koning bekrachtigd worden"
+      ],
+      "userAnswerText": "Het verdrag moet door het Grondwettelijk Hof vooraf getoetst zijn en door de Koning bekrachtigd worden",
+      "correctAnswerText": "Het verdrag moet internationaal in werking zijn getreden en door de bevoegde parlementen zijn geratificeerd",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Welk onderscheid wordt gemaakt tussen verschillende soorten verdragen op basis van het aantal verdragspartijen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Bilaterale verdragen hebben twee partijen, multilaterale verdragen hebben drie of meer partijen",
+        "Bilaterale verdragen hebben één partij, multilaterale verdragen hebben twee of meer partijen",
+        "Bilaterale verdragen zijn altijd open, multilaterale verdragen zijn altijd gesloten voor toetreding",
+        "Bilaterale verdragen zijn altijd plechtig, multilaterale verdragen zijn altijd in eenvoudige vorm"
+      ],
+      "userAnswerText": "Bilaterale verdragen hebben twee partijen, multilaterale verdragen hebben drie of meer partijen",
+      "correctAnswerText": "Bilaterale verdragen hebben twee partijen, multilaterale verdragen hebben drie of meer partijen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is kenmerkend voor een internationale norm met rechtstreekse werking (direct effect) in de interne rechtsorde?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "De bepaling is voldoende duidelijk, volledig en onvoorwaardelijk en beoogt rechten toe te kennen",
+        "De bepaling vereist steeds een omzettingswet en laat ruime beleidsvrijheid aan de wetgever",
+        "De bepaling is enkel bindend voor staten en kan nooit door particulieren worden ingeroepen",
+        "De bepaling geldt alleen na advies van de Raad van State en publicatie in het Publicatieblad"
+      ],
+      "userAnswerText": "De bepaling vereist steeds een omzettingswet en laat ruime beleidsvrijheid aan de wetgever",
+      "correctAnswerText": "De bepaling is voldoende duidelijk, volledig en onvoorwaardelijk en beoogt rechten toe te kennen",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Welke stelling over Europese verordeningen is volgens art. 288 VWEU correct?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Zij zijn verbindend in al hun onderdelen en rechtstreeks toepasselijk in elke lidstaat",
+        "Zij zijn enkel verbindend ten aanzien van de lidstaat waarvoor zij bestemd zijn",
+        "Zij leggen enkel een te bereiken resultaat op en vereisen steeds omzetting",
+        "Zij zijn niet bindend maar geven enkel aanbevelingen aan de lidstaten"
+      ],
+      "userAnswerText": "Zij zijn verbindend in al hun onderdelen en rechtstreeks toepasselijk in elke lidstaat",
+      "correctAnswerText": "Zij zijn verbindend in al hun onderdelen en rechtstreeks toepasselijk in elke lidstaat",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Welke regel drukt het beginsel lex specialis derogat generali correct uit?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Een bijzondere wet gaat voor op een algemene wet wanneer beide met elkaar in conflict komen",
+        "Een latere wet gaat voor op een vroegere wet ongeacht hun inhoudelijke werkingssfeer",
+        "Een hogere norm gaat altijd voor op een lagere norm ongeacht hun toepassingsgebied",
+        "Een internationale norm gaat steeds voor op elke nationale norm zonder uitzondering"
+      ],
+      "userAnswerText": "Een bijzondere wet gaat voor op een algemene wet wanneer beide met elkaar in conflict komen",
+      "correctAnswerText": "Een bijzondere wet gaat voor op een algemene wet wanneer beide met elkaar in conflict komen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Welke van de volgende normen staat volgens de vermelde hiërarchie het hoogst in de Belgische rechtsorde?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Internationaal verdrag met rechtstreekse werking binnen de nationale rechtsorde",
+        "Federale formele wet die door het parlement is aangenomen en bekrachtigd",
+        "Decreet of ordonnantie vastgesteld door een deelparlement of gewest",
+        "Koninklijk besluit uitgevaardigd door de federale uitvoerende overheid"
+      ],
+      "userAnswerText": "Internationaal verdrag met rechtstreekse werking binnen de nationale rechtsorde",
+      "correctAnswerText": "Internationaal verdrag met rechtstreekse werking binnen de nationale rechtsorde",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat wordt in het Belgische recht verstaan onder de 'exceptie van onwettigheid' van art. 159 Grondwet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "De gewone rechter weigert in een concreet geschil een onwettige lagere norm toe te passen",
+        "De Raad van State vernietigt een onwettige wet met terugwerkende kracht voor iedereen",
+        "Het Grondwettelijk Hof vernietigt een decreet wegens strijd met bevoegdheidsregels",
+        "De uitvoerende macht kan een wet buiten toepassing laten bij dringende noodzakelijkheid"
+      ],
+      "userAnswerText": "De Raad van State vernietigt een onwettige wet met terugwerkende kracht voor iedereen",
+      "correctAnswerText": "De gewone rechter weigert in een concreet geschil een onwettige lagere norm toe te passen",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Welke combinatie van toetsingsobject en rechter is correct voor het annulatieberoep bij de Raad van State?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "De Raad van State toetst besluiten en verordeningen lager dan wet of decreet binnen zestig dagen",
+        "De Raad van State toetst wetten en decreten aan de Grondwet zonder tijdsbeperking",
+        "De Raad van State toetst internationale verdragen met rechtstreekse werking op rechtmatigheid",
+        "De Raad van State toetst uitsluitend gemeentelijke verordeningen aan provinciale besluiten"
+      ],
+      "userAnswerText": "De Raad van State toetst wetten en decreten aan de Grondwet zonder tijdsbeperking",
+      "correctAnswerText": "De Raad van State toetst besluiten en verordeningen lager dan wet of decreet binnen zestig dagen",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke taak heeft het Grondwettelijk Hof volgens de leerstof bij de toetsing van wetten, decreten en ordonnanties?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het toetst onder meer aan bevoegdheidsverdelende regels en aan de artikelen 10 en 11 Grondwet",
+        "Het toetst uitsluitend aan internationale verdragen en aan het Europees mensenrechtenrecht",
+        "Het beoordeelt alleen de vormvereisten en nooit de inhoud van de aangevochten norm",
+        "Het kan enkel adviezen geven maar geen vernietiging of niet-toepasselijkheid uitspreken"
+      ],
+      "userAnswerText": "Het toetst onder meer aan bevoegdheidsverdelende regels en aan de artikelen 10 en 11 Grondwet",
+      "correctAnswerText": "Het toetst onder meer aan bevoegdheidsverdelende regels en aan de artikelen 10 en 11 Grondwet",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Welke van de volgende opsommingen bevat uitsluitend bronnen van internationaal recht zoals vermeld in art. 38 van het Statuut van het Internationaal Gerechtshof?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is volgens het leerstuk van het monisme een vereiste opdat een verdragsbepaling in de interne rechtsorde kan worden toegepast?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welk onderscheid wordt gemaakt tussen verschillende soorten verdragen op basis van het aantal verdragspartijen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is kenmerkend voor een internationale norm met rechtstreekse werking (direct effect) in de interne rechtsorde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke stelling over Europese verordeningen is volgens art. 288 VWEU correct?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke regel drukt het beginsel lex specialis derogat generali correct uit?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende normen staat volgens de vermelde hiërarchie het hoogst in de Belgische rechtsorde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt in het Belgische recht verstaan onder de 'exceptie van onwettigheid' van art. 159 Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke combinatie van toetsingsobject en rechter is correct voor het annulatieberoep bij de Raad van State?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke taak heeft het Grondwettelijk Hof volgens de leerstof bij de toetsing van wetten, decreten en ordonnanties?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757270",
+      "score": 100,
+      "correct": true
+    }
+  ]
+}

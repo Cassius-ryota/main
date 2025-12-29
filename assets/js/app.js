@@ -1,4 +1,222 @@
 document.addEventListener("DOMContentLoaded", () => {
+    // ========== DARK MODE TOGGLE ==========
+    const themeToggle = document.getElementById("theme-toggle");
+    
+    if (themeToggle) {
+        const themeIcon = themeToggle.querySelector(".theme-icon");
+        
+        // Check for saved theme preference or default to light mode
+        const savedTheme = localStorage.getItem("theme") || "light";
+        if (savedTheme === "dark") {
+            document.body.classList.add("dark-mode");
+            if (themeIcon) themeIcon.textContent = "☀️";
+        }
+        
+        // Toggle theme
+        themeToggle.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+            const isDark = document.body.classList.contains("dark-mode");
+            
+            // Update icon
+            if (themeIcon) themeIcon.textContent = isDark ? "☀️" : "🌙";
+            
+            // Save preference
+            localStorage.setItem("theme", isDark ? "dark" : "light");
+        });
+    }
+
+    // ========== NAVIGATION SYSTEM ==========
+    const navLinks = document.querySelectorAll(".nav-link");
+    const pages = document.querySelectorAll(".page-content");
+
+    // Navigation function
+    window.navigateToPage = function(pageName) {
+        // Update active page
+        pages.forEach(page => {
+            if (page.id === `page-${pageName}`) {
+                page.classList.add("active");
+            } else {
+                page.classList.remove("active");
+            }
+        });
+
+        // Update active nav link
+        navLinks.forEach(link => {
+            if (link.dataset.page === pageName) {
+                link.classList.add("active");
+            } else {
+                link.classList.remove("active");
+            }
+        });
+
+        // Load data if navigating to profile
+        if (pageName === "profile") {
+            loadAnalyticsDashboard();
+        }
+    };
+
+    // Attach navigation to nav links
+    navLinks.forEach(link => {
+        link.addEventListener("click", (e) => {
+            e.preventDefault();
+            const pageName = link.dataset.page;
+            navigateToPage(pageName);
+        });
+    });
+
+    // ========== ANALYTICS DASHBOARD ==========
+    let dashboardFoldersCache = []; // Cache folders for dashboard filter
+    let dashboardModulesCache = []; // Cache modules for dashboard
+
+    async function loadAnalyticsDashboard(folderId = "all") {
+        try {
+            // Fetch folders for the filter dropdown (only once or on refresh)
+            if (dashboardFoldersCache.length === 0) {
+                const foldersResponse = await fetch("http://localhost:4000/api/folders");
+                const foldersData = await foldersResponse.json();
+                dashboardFoldersCache = foldersData.folders || [];
+                populateDashboardFolderFilter(dashboardFoldersCache);
+            }
+
+            // Fetch all submissions
+            const submissionsResponse = await fetch("http://localhost:4000/api/submissions");
+            const submissionsData = await submissionsResponse.json();
+            let submissions = submissionsData.submissions || [];
+
+            // Fetch analytics (with folder filter)
+            const analyticsUrl = folderId === "all" 
+                ? "http://localhost:4000/api/analytics"
+                : `http://localhost:4000/api/analytics?folderId=${folderId}`;
+            const analyticsResponse = await fetch(analyticsUrl);
+            const analyticsData = await analyticsResponse.json();
+            const analytics = analyticsData.analytics || [];
+
+            // Fetch modules for names
+            if (dashboardModulesCache.length === 0) {
+                const modulesResponse = await fetch("http://localhost:4000/api/modules");
+                const modulesData = await modulesResponse.json();
+                dashboardModulesCache = modulesData.modules || [];
+            }
+
+            // Create module lookup and filter by folder if needed
+            const moduleMap = {};
+            const moduleIdsInFolder = [];
+            dashboardModulesCache.forEach(mod => {
+                moduleMap[mod.id] = mod.title;
+                if (folderId === "all" || mod.folder_id === folderId) {
+                    moduleIdsInFolder.push(mod.id);
+                }
+            });
+
+            // Filter submissions by modules in the selected folder
+            if (folderId !== "all") {
+                submissions = submissions.filter(sub => {
+                    if (!sub.module_ids) return false;
+                    return sub.module_ids.some(id => moduleIdsInFolder.includes(id));
+                });
+            }
+
+            // Update summary cards
+            document.getElementById("total-submissions").textContent = submissions.length;
+            document.getElementById("modules-studied").textContent = analytics.length;
+
+            // Calculate average score from filtered submissions
+            if (submissions.length > 0) {
+                const avgScore = submissions.reduce((sum, sub) => sum + (sub.overall_score || 0), 0) / submissions.length;
+                document.getElementById("average-score").textContent = Math.round(avgScore) + "%";
+            } else {
+                document.getElementById("average-score").textContent = "0%";
+            }
+
+            // Calculate total questions from filtered submissions
+            const totalQuestions = submissions.reduce((sum, sub) => sum + (sub.total_questions || 0), 0);
+            document.getElementById("total-questions").textContent = totalQuestions;
+
+            // Render module analytics cards
+            renderModuleAnalytics(analytics, moduleMap);
+
+        } catch (err) {
+            console.error("Error loading analytics dashboard:", err);
+        }
+    }
+
+    function populateDashboardFolderFilter(folders) {
+        const filterSelect = document.getElementById("dashboard-folder-filter");
+        if (!filterSelect) return;
+
+        // Keep the "All Courses" option
+        filterSelect.innerHTML = '<option value="all">All Courses</option>';
+
+        // Add folders (excluding root)
+        folders.filter(f => f.id !== "root").forEach(folder => {
+            const option = document.createElement("option");
+            option.value = folder.id;
+            option.textContent = folder.name;
+            filterSelect.appendChild(option);
+        });
+
+        // Add event listener for filter changes
+        filterSelect.addEventListener("change", () => {
+            const selectedFolderId = filterSelect.value;
+            loadAnalyticsDashboard(selectedFolderId);
+        });
+    }
+
+    function renderModuleAnalytics(analytics, moduleMap) {
+        const container = document.getElementById("module-analytics-container");
+
+        if (analytics.length === 0) {
+            container.innerHTML = '<p class="placeholder">No analytics data available yet. Complete some exams to see your performance!</p>';
+            return;
+        }
+
+        container.innerHTML = "";
+
+        analytics.forEach(moduleAnalytics => {
+            const moduleName = moduleMap[moduleAnalytics.module_id] || "Unknown Module";
+
+            const card = document.createElement("div");
+            card.className = "module-analytics-card";
+
+            card.innerHTML = `
+                <div class="module-card-header">
+                    <h3>${moduleName}</h3>
+                    <div class="module-stats">
+                        <span>Total Submissions: ${moduleAnalytics.total_submissions || 0}</span>
+                    </div>
+                </div>
+                <div class="score-grid">
+                    ${renderScoreItem("MCQ - High Level", moduleAnalytics.mcq.high, "high")}
+                    ${renderScoreItem("MCQ - Low Level", moduleAnalytics.mcq.low, "low")}
+                    ${renderScoreItem("Open - High Level", moduleAnalytics.open.high, "high")}
+                    ${renderScoreItem("Open - Low Level", moduleAnalytics.open.low, "low")}
+                </div>
+            `;
+
+            container.appendChild(card);
+        });
+    }
+
+    function renderScoreItem(label, scoreData, level) {
+        const score = scoreData.score || 0;
+        const count = scoreData.count || 0;
+
+        return `
+            <div class="score-item">
+                <div class="score-item-header">
+                    <span class="score-label">${label}</span>
+                    <span class="score-badge badge-${level}">${level}</span>
+                </div>
+                <div class="score-value">${score}%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: ${score}%"></div>
+                </div>
+                <div class="score-count">Based on ${count} question${count !== 1 ? 's' : ''}</div>
+            </div>
+        `;
+    }
+
+    // ========== EXAM BUILDER (LEARNING PAGE) ==========
     const generateBtn = document.getElementById("generate-exam-btn");
     const examContent = document.getElementById("exam-content");
     const submitBtn = document.getElementById("submit-answers-btn");
@@ -124,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // --- Initialize save-for-recall checkbox visibility based on default mode ---
     const defaultMode = document.querySelector('input[name="mode"]:checked')?.value || 'generate';
-    const saveRecallCheckboxes = document.querySelectorAll('.save-recall-checkbox');
+    const saveRecallCheckboxes = document.querySelectorAll('.save-recall-checkbox:not(.results-save-checkbox)');
     saveRecallCheckboxes.forEach(checkbox => {
         checkbox.style.display = defaultMode === 'generate' ? 'flex' : 'none';
     });
@@ -164,7 +382,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             
             // Update save-for-recall checkbox visibility based on mode
-            const saveRecallCheckboxes = document.querySelectorAll('.save-recall-checkbox');
+            const saveRecallCheckboxes = document.querySelectorAll('.save-recall-checkbox:not(.results-save-checkbox)');
             saveRecallCheckboxes.forEach(checkbox => {
                 if (radio.value === 'generate' && radio.checked) {
                     checkbox.style.display = 'flex';
@@ -1485,6 +1703,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // --- Submit Answers Button Handler ---
     // New flow: always grade first; term saving happens after grading
     submitBtn.addEventListener("click", async () => {
+        console.log("Submit button clicked");
         const questionBlocks = examContent.querySelectorAll(".question-block");
         
         if (questionBlocks.length === 0) {
@@ -1493,6 +1712,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         
         await gradeExam();
+        console.log("Grading completed, results should be displayed");
         // After grading, allow selections again
         examInProgress = false;
     });
@@ -1843,11 +2063,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const data = await response.json();
             
-            // Store submission data for potential saving
+            // Prepare detailed submission data with question metadata for analytics
+            const submissionQuestions = currentGeneratedQuestions.map((q, index) => {
+                const result = data.results[index];
+                return {
+                    question: q.question,
+                    question_type: q.question_type,
+                    cognitive_level: q.cognitive_level,
+                    module_id: q.module_id || (mode === "recall" ? null : selectedModuleId),
+                    score: result.score || (result.isCorrect ? 100 : 0),
+                    correct: result.isCorrect || (result.score >= 70)
+                };
+            });
+            
+            // Store submission data for saving when user clicks New Exam
             currentSubmissionData = {
                 results: data.results,
                 summary: data.summary,
-                moduleIds: moduleIds
+                moduleIds: moduleIds,
+                questions: submissionQuestions
             };
             
             // Display results
@@ -1862,7 +2096,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function displayResults(results, summary) {
-        let resultHTML = `
+        console.log("displayResults function called with", results.length, "results");
+        try {
+            let resultHTML = `
             <div class="results-container">
                 <h2>Submission Results</h2>
                 
@@ -1973,33 +2209,39 @@ document.addEventListener("DOMContentLoaded", () => {
 
         resultHTML += `
             <div class="results-actions">
-                <label class="save-recall-checkbox">
-                    <input type="checkbox" id="save-for-recall-checkbox" />
-                    <span>Save questions for recall</span>
-                </label>
-                <button id="new-exam-btn" type="button">New Exam</button>
+                <button id="review-terms-btn" type="button">Review Terms</button>
             </div>
         `;
         
         examContent.innerHTML = resultHTML;
+        console.log("Results HTML set, examContent updated");
+        
+        // Debug: Monitor if examContent gets changed
+        const observer = new MutationObserver((mutations) => {
+            console.warn("examContent was modified after results!", mutations);
+            console.trace("What modified examContent");
+        });
+        observer.observe(examContent, { childList: true, subtree: true });
         
         // Hide submit button after grading
         submitBtn.style.display = "none";
         
-        // Add handler for New Exam button
-        const newExamBtn = document.getElementById("new-exam-btn");
-        const saveForRecallCheckbox = document.getElementById("save-for-recall-checkbox");
-        
-        newExamBtn.addEventListener("click", async () => {
-            // Show term review modal if there are highlighted terms
-            if (highlightedTerms.length > 0) {
-                showTermReviewModalWithReset(saveForRecallCheckbox.checked);
-                return;
-            }
+        // Add handler for Review Terms button (use setTimeout to ensure DOM is ready)
+        setTimeout(() => {
+            const reviewTermsBtn = document.getElementById("review-terms-btn");
             
-            // No terms to review, proceed directly to reset
-            await handleExamReset(saveForRecallCheckbox.checked);
-        });
+            if (reviewTermsBtn) {
+                reviewTermsBtn.addEventListener("click", async () => {
+                    // Always show term review modal
+                    showTermReviewModalWithReset();
+                }, { once: true });
+            }
+        }, 100);
+        
+        } catch (err) {
+            console.error("Error in displayResults:", err);
+            alert("Error displaying results: " + err.message);
+        }
     }
 
     // Function to show term review modal with reset capability
@@ -2008,9 +2250,10 @@ document.addEventListener("DOMContentLoaded", () => {
         modal.className = 'term-review-modal';
         modal.innerHTML = `
             <div class="term-review-content">
-                <h2>Review Saved Terms</h2>
-                <p>You've highlighted ${highlightedTerms.length} term(s). Double-click any term to edit.</p>
+                <h2>Review Terms</h2>
+                <p>${highlightedTerms.length > 0 ? `You've highlighted ${highlightedTerms.length} term(s). Double-click any term to edit.` : 'No terms highlighted. You can add custom terms below.'}</p>
                 
+                ${highlightedTerms.length > 0 ? `
                 <div class="term-review-list" id="term-review-list">
                     ${highlightedTerms.map((term, index) => `
                         <div class="term-review-item" data-index="${index}">
@@ -2022,10 +2265,18 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                     `).join('')}
                 </div>
+                ` : ''}
                 
                 <div class="term-review-add">
                     <input type="text" id="custom-term-input-reset" placeholder="Add custom term..." />
                     <button id="add-custom-term-btn-reset">Add Term</button>
+                </div>
+                
+                <div class="term-review-recall-option">
+                    <label class="save-recall-checkbox">
+                        <input type="checkbox" id="do-not-save-for-recall-checkbox" />
+                        <span>Do not save for recall</span>
+                    </label>
                 </div>
                 
                 <div class="term-review-actions">
@@ -2110,6 +2361,9 @@ document.addEventListener("DOMContentLoaded", () => {
         // Handle proceed to new exam - save terms automatically
         modal.querySelector('#proceed-reset-btn').addEventListener('click', async () => {
             const proceedBtn = modal.querySelector('#proceed-reset-btn');
+            const doNotSaveCheckbox = modal.querySelector('#do-not-save-for-recall-checkbox');
+            const shouldSaveQuestions = !doNotSaveCheckbox.checked; // Inverted logic: save by default
+            
             proceedBtn.disabled = true;
             proceedBtn.textContent = 'Saving terms...';
             
@@ -2124,6 +2378,25 @@ document.addEventListener("DOMContentLoaded", () => {
     // Function to handle exam reset with optional question saving
     async function handleExamReset(shouldSaveQuestions) {
         try {
+            // Save submission to backend for analytics before resetting
+            if (currentSubmissionData) {
+                try {
+                    const saveResponse = await fetch("http://localhost:4000/api/submissions/save", {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify(currentSubmissionData)
+                    });
+                    
+                    if (!saveResponse.ok) {
+                        console.warn("Failed to save submission for analytics");
+                    }
+                } catch (saveErr) {
+                    console.error("Error saving submission:", saveErr);
+                }
+            }
+            
             // Check if user wants to save questions for recall
             if (shouldSaveQuestions && currentGeneratedQuestions && currentGeneratedQuestions.length > 0) {
                 const questionType = getSelectedRadio("questionType");
@@ -2164,6 +2437,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Function to reset exam to blank slate
     function resetExam() {
+        console.log("resetExam() called - this should only happen when clicking New Exam");
+        console.trace("resetExam call stack");
+        
         // Clear exam content
         examContent.innerHTML = '<p class="placeholder">Your questions will appear here once generated.</p>';
         

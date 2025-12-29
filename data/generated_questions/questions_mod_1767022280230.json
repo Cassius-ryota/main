@@ -1,0 +1,555 @@
+{
+  "created_at": "2025-12-29T16:04:31.959Z",
+  "last_updated": "2025-12-29T16:11:31.534Z",
+  "module_id": "mod_1767022280230",
+  "module_title": "GPuR 3",
+  "total_count": 42,
+  "questions": [
+    {
+      "question": "In welk jaar begon de persoonlijke regering van Lodewijk XIV na de dood van Mazarin?",
+      "options": [
+        "A. In 1643, onmiddellijk na zijn troonsbestijging als jonge koning",
+        "B. In 1653, na het neerslaan van de Fronde-opstanden in Frankrijk",
+        "C. In 1661, na het overlijden van kardinaal Jules Mazarin",
+        "D. In 1685, na de herroeping van het Edict van Nantes in Frankrijk"
+      ],
+      "correct_answer": "C",
+      "topic": "Lodewijk XIV – chronologie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was de Fronde in de periode 1648-1653 ten tijde van Lodewijk XIV?",
+      "options": [
+        "A. Een reeks hofballetten ter verheerlijking van de jonge vorst Lodewijk XIV",
+        "B. Een burgeroorlog en opstand van edelen en parlementen tegen de kroon",
+        "C. Een kerkelijke hervormingsbeweging binnen de Franse katholieke kerk",
+        "D. Een militaire campagne van Frankrijk tegen Spanje en de Habsburgers"
+      ],
+      "correct_answer": "B",
+      "topic": "De Fronde",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving past het best bij Max Webers idee van moderne bureaucratie?",
+      "options": [
+        "A. Een systeem waar ambten als erfelijke leengoederen worden doorgegeven",
+        "B. Een bestuur waarin functies via benoeming, expertise en professionaliteit worden ingevuld",
+        "C. Een organisatie waarin alle ambten vrij verhandelbaar zijn als particulier bezit",
+        "D. Een bestuur waarin persoonlijke trouw belangrijker is dan formele competentie"
+      ],
+      "correct_answer": "B",
+      "topic": "Max Weber – moderne bureaucratie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Max Weber een kenmerk van moderne bureaucratie in relatie tot ambten?",
+      "options": [
+        "A. Ambten worden als privé-eigendom geërfd binnen adellijke families",
+        "B. Ambten zijn vrij verkoopbaar en worden als kapitaal verhandeld",
+        "C. Ambten zijn niet verhandelbaar en gescheiden van privé-vermogen",
+        "D. Ambten worden uitsluitend door geestelijken en juristen bekleed"
+      ],
+      "correct_answer": "C",
+      "topic": "Max Weber – ambt en vermogen",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was een centraal dynastiek doel van Lodewijk XIV volgens het leermateriaal?",
+      "options": [
+        "A. Het volledig afschaffen van het feodale stelsel in heel Frankrijk",
+        "B. Het verdedigen en verhogen van de macht en reputatie van zijn dynastie",
+        "C. Het herstellen van de politieke macht van de Staten-Generaal",
+        "D. Het invoeren van volledige godsdienstvrijheid voor alle onderdanen"
+      ],
+      "correct_answer": "B",
+      "topic": "Dynastieke doelen Lodewijk XIV",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke twee grote apparaten bouwde Lodewijk XIV uit om zijn dynastieke macht te versterken?",
+      "options": [
+        "A. Een groot leger en een omvangrijk ambtelijk apparaat van de staat",
+        "B. Een sterk kerkelijk apparaat en een netwerk van stedelijke gilden",
+        "C. Een handelscompagnie en een uitgebreid koloniaal bestuurssysteem",
+        "D. Een universiteitsnetwerk en een gecentraliseerde bankinstelling"
+      ],
+      "correct_answer": "A",
+      "topic": "Leger en bureaucratie onder Lodewijk XIV",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens artikel 544 van de Code Civil (1804) de kern van het eigendomsrecht?",
+      "options": [
+        "A. Het recht om goederen te bezitten zonder enige wettelijke beperking",
+        "B. Het recht om tijdelijk vruchtgebruik te hebben van andermans goederen",
+        "C. Het recht om op de meest volstrekte wijze te genieten en te beschikken binnen de wet",
+        "D. Het recht van de staat om alle eigendom ten allen tijde te onteigenen"
+      ],
+      "correct_answer": "C",
+      "topic": "Moderne eigendom – Code Civil",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe werd bezit onder het ancien régime typisch juridisch gestructureerd?",
+      "options": [
+        "A. Als één ondeelbaar eigendomsrecht zonder interne tweedeling",
+        "B. Als een tweedeling tussen dominium utile en dominium directum",
+        "C. Als een driedeling tussen kroondomein, kerkbezit en stadsgoed",
+        "D. Als een volledig persoonlijk recht zonder feodale componenten"
+      ],
+      "correct_answer": "B",
+      "topic": "Eigendom onder het ancien régime",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende verhoudingen droeg bij aan de gelaagde eigendomsstructuur onder het ancien régime?",
+      "options": [
+        "A. Alleen contracten van moderne koop en verkoop van grond",
+        "B. Enkel tijdelijke pacht zonder feodale verplichtingen of lasten",
+        "C. Feodale belening, cijnspacht en levenslange renten op goederen",
+        "D. Uitsluitend kerkelijke tienden geheven door de plaatselijke parochie"
+      ],
+      "correct_answer": "C",
+      "topic": "Feodale verhoudingen en bezit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke positie nam de koning in ten opzichte van de rechtsmacht in het ancien régime onder Lodewijk XIV?",
+      "options": [
+        "A. Hij deelde de hoogste rechtsmacht met de paus in alle zaken",
+        "B. Hij was drager van de hoogste seculiere rechtsmacht zonder hoger gezag",
+        "C. Hij bezat enkel militaire macht en geen civiele rechtsbevoegdheid",
+        "D. Hij had uitsluitend symbolische macht zonder juridische betekenis"
+      ],
+      "correct_answer": "B",
+      "topic": "Koningschap en hoogste rechtsmacht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent dat de koning een deel van het jus in sacris claimde?",
+      "options": [
+        "A. Dat hij volledige pauselijke macht over de universele kerk opeiste",
+        "B. Dat hij een rol opeiste in geestelijke aangelegenheden en kerkzaken",
+        "C. Dat hij alle kerkelijke tienden voor de kroonconfiscatie opeiste",
+        "D. Dat hij de benoeming van alle lokale rechters aan zich trok"
+      ],
+      "correct_answer": "B",
+      "topic": "Jus in sacris en koningschap",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was een belangrijke economische hefboom van de koning binnen de standenmaatschappij?",
+      "options": [
+        "A. Het rechtstreeks beheren van alle dorpsmarkten en jaarmarkten",
+        "B. Inmenging in internationale handel, koloniale handel en luxenijverheid",
+        "C. Het verbieden van elke vorm van buitenlandse handel door onderdanen",
+        "D. Het overdragen van alle handelsrechten aan de provinciale staten"
+      ],
+      "correct_answer": "B",
+      "topic": "Economische hefbomen van het koningschap",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat regelde de Salische wet in de context van de Franse monarchie?",
+      "options": [
+        "A. De erfopvolging van kerkelijke ambten in de Franse bisdommen",
+        "B. De uitsluiting van vrouwen van de troonopvolging in Frankrijk",
+        "C. De vrije verkoopbaarheid van leengoederen door de adelstand",
+        "D. De jaarlijkse bijeenroeping van de Staten-Generaal van Frankrijk"
+      ],
+      "correct_answer": "B",
+      "topic": "Salische wet en erfopvolging",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was een gevolg van de dynastieke versnippering van de interne soevereiniteit in Frankrijk?",
+      "options": [
+        "A. De precieze reikwijdte van de koninklijke macht werd door dynastieën bepaald",
+        "B. De koning had overal in het rijk een volledig uniforme rechtsmacht",
+        "C. De Staten-Generaal kregen een permanent wetgevend monopolie",
+        "D. De paus bepaalde de grenzen van het Franse koninkrijk in detail"
+      ],
+      "correct_answer": "A",
+      "topic": "Dynastieke versnippering van soevereiniteit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met de ‘ascending theory of power’ in de Franse context?",
+      "options": [
+        "A. Dat alle macht uitsluitend van God via de koning neerdaalt",
+        "B. Dat macht stijgt vanuit de consensus van het volk en de standen",
+        "C. Dat de paus de wereldlijke macht van de koning rechtstreeks verleent",
+        "D. Dat militaire overwinningen de enige bron van legitieme macht zijn"
+      ],
+      "correct_answer": "B",
+      "topic": "Ascending theory of power",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was een belangrijk effect van het Edict van Moulins (1566) op het kroondomein?",
+      "options": [
+        "A. Het maakte het volledige kroondomein vrij verhandelbaar als privégoed",
+        "B. Het verbood de koning om ooit delen van het kroondomein te vervreemden",
+        "C. Het beperkte vervreemding tot apanages en oorlogsnoden met terugkooprecht",
+        "D. Het gaf de provinciale staten het beheer over het gehele kroondomein"
+      ],
+      "correct_answer": "C",
+      "topic": "Edict van Moulins en kroondomein",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke rol speelden de intendanten in het bestuurlijke systeem onder Lodewijk XIV?",
+      "options": [
+        "A. Zij waren erfelijke leenmannen met volledige lokale soevereiniteit",
+        "B. Zij fungeerden als controleurs naast ambtsdragers in de généralités",
+        "C. Zij waren uitsluitend verantwoordelijk voor kerkelijke rechtspraak",
+        "D. Zij werden door de provinciale staten onafhankelijk benoemd"
+      ],
+      "correct_answer": "B",
+      "topic": "Intendanten en controle",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke raad fungeerde in Frankrijk als centrum van het regeringswerk voor algemene zaken?",
+      "options": [
+        "A. De Geheime Raad, belast met uitsluitend militaire strategie",
+        "B. De Raad van Financiën, gericht op de fiscale administratie",
+        "C. De Conseil d’état, voortgekomen uit de Grote Raad voor zaken",
+        "D. De Grote Kerkraad, samengesteld uit bisschoppen en abten"
+      ],
+      "correct_answer": "C",
+      "topic": "Conseil d’état en regeringswerk",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat typeert de vorming van de ‘Colberts’ en de ‘Louvois’ in de bureaucratie onder Lodewijk XIV?",
+      "options": [
+        "A. De opkomst van onafhankelijke ambtenaren zonder familiebanden",
+        "B. De ontwikkeling van trouwe ambtelijke dynastieën binnen ministeries",
+        "C. De volledige scheiding tussen familiebelangen en staatsdienst",
+        "D. De afschaffing van langdurige ambtsbekleding door dezelfde familie"
+      ],
+      "correct_answer": "B",
+      "topic": "Ambtelijke dynastieën (Colbert, Louvois)",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke rol hadden de Parlementen in het rechtssysteem onder Lodewijk XIV?",
+      "options": [
+        "A. Zij waren louter adviserende organen zonder rechtsprekende taak",
+        "B. Zij fungeerden als hoogste feodale rechtbanken met hoger beroep",
+        "C. Zij waren uitsluitend verantwoordelijk voor militaire rechtspraak",
+        "D. Zij dienden enkel als fiscale raden voor de inning van belastingen"
+      ],
+      "correct_answer": "B",
+      "topic": "Parlementen en rechtspraak",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe oefende de koning controle uit over de lagere rechtbanken volgens het leermateriaal?",
+      "options": [
+        "A. Door directe afzetting van alle lokale rechters zonder proces",
+        "B. Door toezicht op valse vonnissen, rechtsweigering en corruptie",
+        "C. Door alle lokale rechtspraak volledig aan de Kerk over te dragen",
+        "D. Door de instelling van jaarlijkse verkiezingen van alle rechters"
+      ],
+      "correct_answer": "B",
+      "topic": "Koninklijke controle over rechtspraak",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "In welk jaar begon de persoonlijke regering van Lodewijk XIV na de dood van Mazarin?",
+      "options": [
+        "A. In 1643, onmiddellijk na zijn troonsbestijging als jonge koning",
+        "B. In 1653, na het einde van de Fronde in het Franse koninkrijk",
+        "C. In 1661, na het overlijden van kardinaal Mazarin in Frankrijk",
+        "D. In 1685, na de herroeping van het Edict van Nantes door Lodewijk"
+      ],
+      "correct_answer": "C",
+      "topic": "Lodewijk XIV en chronologie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke periode wordt aangeduid met de Fronde, de opstand tegen het koninklijk gezag van Lodewijk XIV?",
+      "options": [
+        "A. De jaren 1648 tot 1653 in het Franse koninkrijk",
+        "B. De jaren 1614 tot 1620 in de Franse monarchie",
+        "C. De jaren 1653 tot 1661 in de Franse geschiedenis",
+        "D. De jaren 1685 tot 1700 van het ancien régime"
+      ],
+      "correct_answer": "A",
+      "topic": "De Fronde",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling over de moderne bureaucratie volgens Max Weber is juist?",
+      "options": [
+        "A. Ambten worden erfelijk overgedragen binnen dezelfde familie",
+        "B. Ambten worden bekleed op basis van benoeming en expertise",
+        "C. Ambten zijn verhandelbaar samen met het privaat vermogen",
+        "D. Ambten worden verdeeld volgens de willekeur van de vorst"
+      ],
+      "correct_answer": "B",
+      "topic": "Max Weber en moderne bureaucratie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van de moderne bureaucratie in de zin van Weber?",
+      "options": [
+        "A. Vermenging van ambt en privévermogen van de ambtenaar",
+        "B. Hiërarchie en duidelijke afbakening van bevoegdheden",
+        "C. Verkoop van ambten als bron van inkomsten voor de kroon",
+        "D. Tijdelijke mandaten die door verkiezingen worden toegekend"
+      ],
+      "correct_answer": "B",
+      "topic": "Max Weber en moderne bureaucratie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welk doel stond centraal bij de dynastieke vorstenstaat onder Lodewijk XIV?",
+      "options": [
+        "A. Het vergroten van de politieke macht van de steden",
+        "B. Het verdedigen en verhogen van de dynastieke reputatie",
+        "C. Het volledig afschaffen van alle feodale verhoudingen",
+        "D. Het invoeren van een democratische volksvertegenwoordiging"
+      ],
+      "correct_answer": "B",
+      "topic": "Dynastieke doelen van de vorstenstaat",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke combinatie beschrijft het militaire en ambtelijke apparaat onder Lodewijk XIV het best?",
+      "options": [
+        "A. Een klein leger met nauwelijks centraal ambtenarenkorps",
+        "B. Een leger van circa 400.000 en circa 80.000 ambtenaren",
+        "C. Een huurlingenleger zonder vaste ambtelijke ondersteuning",
+        "D. Een leger van minder dan 100.000 zonder bureaucratie"
+      ],
+      "correct_answer": "B",
+      "topic": "Leger en ambtelijk apparaat onder Lodewijk XIV",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens art. 544 van de Code Civil (1804) de kern van het eigendomsrecht?",
+      "options": [
+        "A. Het tijdelijk gebruiksrecht zonder vrij beschikken over zaken",
+        "B. Het recht om zaken te gebruiken en te vervreemden naar believen",
+        "C. Het recht om op de meest volstrekte wijze te genieten en beschikken",
+        "D. Het recht om zaken onbeperkt te gebruiken tegen alle wetten in"
+      ],
+      "correct_answer": "C",
+      "topic": "Moderne eigendom volgens Code Civil",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe werd bezit onder het ancien régime in grote lijnen juridisch opgesplitst?",
+      "options": [
+        "A. In dominium publicum en dominium privatum van de vorst",
+        "B. In dominium utile en dominium directum over dezelfde grond",
+        "C. In eigendomsrecht en vruchtgebruik volgens Romeins recht",
+        "D. In kerkelijk bezit en wereldlijk bezit zonder verdere delen"
+      ],
+      "correct_answer": "B",
+      "topic": "Eigendom en bezit onder het ancien régime",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende verhoudingen droegen bij aan de kettingstructuur van bezit onder het ancien régime?",
+      "options": [
+        "A. Alleen koninklijke apanages en militaire leengoederen",
+        "B. Feodale belening, cijnspacht en kerkelijke tienden",
+        "C. Enkel levenslange renten zonder feodale elementen",
+        "D. Alleen stedelijke huurcontracten in de grote steden"
+      ],
+      "correct_answer": "B",
+      "topic": "Feodale verhoudingen en bezit",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke positie nam de koning in als drager van de hoogste rechtsmacht onder Lodewijk XIV?",
+      "options": [
+        "A. Hij deelde de hoogste rechtsmacht met de parlementen",
+        "B. Hij was onderworpen aan een hoger seculier gezag",
+        "C. Hij bezat hoogste rechtsmacht zonder seculier hoger gezag",
+        "D. Hij had enkel religieuze maar geen seculiere rechtsmacht"
+      ],
+      "correct_answer": "C",
+      "topic": "Koningschap en hoogste rechtsmacht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekende de feodale titel van de koning als hoogste leenheer (suzerein)?",
+      "options": [
+        "A. Dat hij enkel symbolisch hoofd van de adel was gebleven",
+        "B. Dat hij geen rechten had over het kroondomein van Frankrijk",
+        "C. Dat hij hoogste leenheer was met recht op groot kroondomein",
+        "D. Dat hij al zijn leenrechten aan de kerk had overgedragen"
+      ],
+      "correct_answer": "C",
+      "topic": "Koning als suzerein en kroondomein",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke rol speelde de koning in de economie onder het ancien régime van Lodewijk XIV?",
+      "options": [
+        "A. Hij onthield zich volledig van inmenging in de economie",
+        "B. Hij reguleerde cruciale sectoren via wetgeving en patronage",
+        "C. Hij liet alle economische beslissingen over aan de steden",
+        "D. Hij voerde uitsluitend laissez-faire beleid zonder regels"
+      ],
+      "correct_answer": "B",
+      "topic": "Economische rol van de koning",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met het jus in sacris dat de koning gedeeltelijk claimde?",
+      "options": [
+        "A. Het recht om alle kerkelijke tienden zelf te innen in Frankrijk",
+        "B. Het recht om in religieuze aangelegenheden invloed uit te oefenen",
+        "C. Het recht om pauselijke decreten rechtstreeks uit te vaardigen",
+        "D. Het recht om bisschoppen te kiezen zonder pauselijke instemming"
+      ],
+      "correct_answer": "B",
+      "topic": "Jus in sacris en koninklijke macht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke twee elementen vermengde het begrip 'kroon' in het Franse koningschap?",
+      "options": [
+        "A. De militaire en economische macht van de monarchie",
+        "B. De patrimoniale en publieke dimensie van het koningschap",
+        "C. De wereldlijke en kerkelijke macht van de Franse koning",
+        "D. De stedelijke en provinciale autonomie in het rijk"
+      ],
+      "correct_answer": "B",
+      "topic": "Begrip 'kroon' in het ancien régime",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat was een belangrijk gevolg van de Salische wet voor de Franse troonopvolging?",
+      "options": [
+        "A. Ook vrouwen konden rechtstreeks de troon erven in Frankrijk",
+        "B. Alleen mannelijke afstammelingen in rechte lijn konden erven",
+        "C. De paus kreeg beslissende invloed op de troonopvolging",
+        "D. De Staten-Generaal kozen telkens een nieuwe dynastie"
+      ],
+      "correct_answer": "B",
+      "topic": "Salische wet en erfopvolging",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bepaalde het Edict van Moulins (1566) in hoofdzaak over het kroondomein?",
+      "options": [
+        "A. Het kroondomein kon onbeperkt worden verkocht door de koning",
+        "B. Het kroondomein kon slechts in strikt omschreven gevallen worden vervreemd",
+        "C. Het kroondomein behoorde volledig tot het privévermogen van de vorst",
+        "D. Het kroondomein werd verdeeld onder de provinciale staten in Frankrijk"
+      ],
+      "correct_answer": "B",
+      "topic": "Edict van Moulins en kroondomein",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke vorm van volksinstemming wordt aangeduid met de 'ascending theory of power'?",
+      "options": [
+        "A. Macht vloeit uitsluitend van God naar de vorst zonder volk",
+        "B. Macht stijgt op vanuit de consensus van het volk of de standen",
+        "C. Macht wordt enkel via erfopvolging in de dynastie doorgegeven",
+        "D. Macht wordt door buitenlandse mogendheden opgelegd aan Frankrijk"
+      ],
+      "correct_answer": "B",
+      "topic": "Ascending theory of power",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke rol speelden de Staten-Generaal in de Franse standenmaatschappij ten tijde van Lodewijk XIV?",
+      "options": [
+        "A. Zij kwamen regelmatig bijeen als permanent parlementair orgaan",
+        "B. Zij waren sinds 1614 niet meer samengekomen als nationaal lichaam",
+        "C. Zij hadden het monopolie op alle wetgeving in het Franse rijk",
+        "D. Zij controleerden rechtstreeks het budget van het koninkrijk"
+      ],
+      "correct_answer": "B",
+      "topic": "Staten-Generaal en standenvertegenwoordiging",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke functie hadden de intendanten binnen de Franse staatsstructuur onder Lodewijk XIV?",
+      "options": [
+        "A. Zij waren verkozen vertegenwoordigers van de stedelijke burgerij",
+        "B. Zij traden op als koninklijke commissarissen naast lokale ambtsdragers",
+        "C. Zij waren uitsluitend militaire bevelhebbers in de provincies",
+        "D. Zij fungeerden als onafhankelijke rechters zonder koninklijk gezag"
+      ],
+      "correct_answer": "B",
+      "topic": "Intendanten en controleapparaat",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke raad fungeerde in Frankrijk als belangrijkste orgaan voor algemene regeringszaken?",
+      "options": [
+        "A. De Conseil d’état of Grote Raad voor algemene zaken",
+        "B. De Raad van Financiën als hoogste beslissingsorgaan",
+        "C. De Geheime Raad als enige centrale regeringsraad",
+        "D. De provinciale staten die samen de regering vormden"
+      ],
+      "correct_answer": "A",
+      "topic": "Raadsstructuren onder Lodewijk XIV",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke beschrijving past het best bij het Parlement onder Lodewijk XIV?",
+      "options": [
+        "A. Een wetgevend parlement dat de koning politiek controleerde",
+        "B. Een hoogste feodale rechtbank met bevoegdheid tot arrêts de règlement",
+        "C. Een kerkelijke rechtbank die enkel jus in sacris behandelde",
+        "D. Een gekozen volksvertegenwoordiging uit alle drie de standen"
+      ],
+      "correct_answer": "B",
+      "topic": "Parlementen en rechtspraak",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}

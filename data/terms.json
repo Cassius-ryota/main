@@ -1,3 +1,100 @@
 {
-    "terms":[]
+  "terms": [
+    {
+      "id": "term_1767003080912",
+      "term": "e",
+      "context": "Het geheel van imperatieve, door de overheid afdwing",
+      "question_id": null,
+      "module_id": "mod_1767002757291",
+      "saved_at": "2025-12-29T10:11:20.912Z"
+    },
+    {
+      "id": "term_1767003524269",
+      "term": "lacunes",
+      "context": "Recht dat lacunes in partijafspraken opvult bij stilzwijgen",
+      "question_id": null,
+      "module_id": "mod_1767002757253",
+      "saved_at": "2025-12-29T10:18:44.269Z"
+    },
+    {
+      "id": "term_1767003524273",
+      "term": "clausule",
+      "context": "Met absolute nietigheid van de rechtshandeling of clausule",
+      "question_id": null,
+      "module_id": "mod_1767002757253",
+      "saved_at": "2025-12-29T10:18:44.273Z"
+    },
+    {
+      "id": "term_1767003524277",
+      "term": "interpretatieve wet",
+      "context": "Wat is een interpretatieve wet volgens artikel 84 van de Grondwet?",
+      "question_id": null,
+      "module_id": "mod_1767002757282",
+      "saved_at": "2025-12-29T10:18:44.277Z"
+    },
+    {
+      "id": "term_1767006889849",
+      "term": "onwettigheid",
+      "context": "kan volgens art. 159 Grondwet via de exceptie van onwettigheid door de gewone rechter worden getoetst?",
+      "question_id": null,
+      "module_id": "mod_1767002757270",
+      "saved_at": "2025-12-29T11:14:49.849Z"
+    },
+    {
+      "id": "term_1767008545121",
+      "term": "geratificeerd",
+      "context": "ijn getreden en door de bevoegde parlementen zijn geratificeerd",
+      "question_id": null,
+      "module_id": "mod_1767002757270",
+      "saved_at": "2025-12-29T11:42:25.121Z"
+    },
+    {
+      "id": "term_1767008848176",
+      "term": "kwantitatieve",
+      "context": "n onder een maatregel van gelijke werking als een kwantitatieve beperking in de zin van de Dassonville-formule?",
+      "question_id": null,
+      "module_id": "mod_1767002757270",
+      "saved_at": "2025-12-29T11:47:28.176Z"
+    },
+    {
+      "id": "term_1767008848181",
+      "term": "Dassonville-formule",
+      "context": "beperking in de zin van de Dassonville-formule?",
+      "question_id": null,
+      "module_id": "mod_1767002757270",
+      "saved_at": "2025-12-29T11:47:28.181Z"
+    },
+    {
+      "id": "term_1767010181077",
+      "term": "intertemporeel recht",
+      "context": "rking van een nieuwe wet volgens het leerstuk van intertemporeel recht?",
+      "question_id": null,
+      "module_id": "mod_1767002757261",
+      "saved_at": "2025-12-29T12:09:41.077Z"
+    },
+    {
+      "id": "term_1767014096756",
+      "term": "Re",
+      "context": "Review Terms",
+      "question_id": null,
+      "module_id": "mod_1767012821110",
+      "saved_at": "2025-12-29T13:14:56.756Z"
+    },
+    {
+      "id": "term_1767024271877",
+      "term": "Wat was de Fronde",
+      "context": "Wat was de Fronde in de periode 1648-1653 ten tijde van Lodewijk XI",
+      "question_id": null,
+      "module_id": "mod_1767022280230",
+      "saved_at": "2025-12-29T16:04:31.877Z"
+    },
+    {
+      "id": "term_1767024271948",
+      "term": "C. Het beperkte vervreemding tot apanages en oorlogsnoden met terugkooprecht",
+      "context": "C. Het beperkte vervreemding tot apanages en oorlogsnoden met terugkooprecht",
+      "question_id": null,
+      "module_id": "mod_1767022280230",
+      "saved_at": "2025-12-29T16:04:31.948Z"
+    }
+  ]
 }

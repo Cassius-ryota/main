@@ -1,0 +1,399 @@
+{
+  "created_at": "2025-12-29T10:18:44.288Z",
+  "last_updated": "2025-12-29T11:29:32.213Z",
+  "module_id": "mod_1767002757282",
+  "module_title": "Presentation3",
+  "total_count": 30,
+  "questions": [
+    {
+      "question": "Wat wordt in de leerstof bedoeld met de Grondwet in materiële zin?",
+      "options": [
+        "Alleen de tekst van de Grondwet zoals aangenomen in 1831 en gecoördineerd in 1994",
+        "Alle fundamentele basiswetten zoals de Grondwet, bijzondere meerderheidswetten en mensenrechtenverdragen",
+        "Alle federale wetten die zijn aangenomen met een gewone meerderheid in beide Kamers",
+        "Alle geschreven rechtsbronnen die door het federale parlement zijn goedgekeurd sinds 1994"
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet: formele en materiële zin",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stap maakt uitdrukkelijk deel uit van de procedure tot grondwetsherziening volgens artikel 195 Grondwet?",
+      "options": [
+        "De Koning ontbindt het parlement na advies van de Raad van State en schrijft nieuwe verkiezingen uit",
+        "De federale regering wijzigt de Grondwet na bekrachtiging door de Koning zonder parlementaire tussenkomst",
+        "Het federale parlement wijzigt de Grondwet met een gewone meerderheid van de aanwezige leden",
+        "De Senaat stelt een ontwerp-Grondwet op dat daarna door de Koning eenzijdig wordt afgekondigd"
+      ],
+      "correct_answer": "A",
+      "topic": "Procedure grondwetsherziening",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het verschil tussen bekrachtiging en afkondiging van een wet in formele zin?",
+      "options": [
+        "Bekrachtiging is de bekendmaking in het Belgisch Staatsblad, afkondiging is de ondertekening door de Koning",
+        "Bekrachtiging is het akkoord van de Koning als deel van de wetgevende macht, afkondiging is zijn bevel tot uitvoering als hoofd van de uitvoerende macht",
+        "Bekrachtiging is de stemming in de Kamer, afkondiging is de stemming in de Senaat bij een bicamerale procedure",
+        "Bekrachtiging is het advies van de Raad van State, afkondiging is de goedkeuring door het Grondwettelijk Hof"
+      ],
+      "correct_answer": "B",
+      "topic": "Totstandkoming federale wet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving past het best bij een bijzondere meerderheidswet in de Belgische Grondwet?",
+      "options": [
+        "Een wet aangenomen met een gewone meerderheid in de Kamer, maar met tweederdemeerderheid in de Senaat",
+        "Een wet waarvoor in elke taalgroep een gewone meerderheid en in totaal twee derde van de uitgebrachte stemmen vereist is",
+        "Een wet die alleen door de Kamer wordt aangenomen en die enkel de institutionele organisatie van de Senaat regelt",
+        "Een wet die slechts door de Koning en de federale regering kan worden gewijzigd zonder tussenkomst van het parlement"
+      ],
+      "correct_answer": "B",
+      "topic": "Soorten formele wetten: bijzondere meerderheidswet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een interpretatieve wet volgens artikel 84 van de Grondwet?",
+      "options": [
+        "Een wet die een grondwetsbepaling wijzigt zonder de formele herzieningsprocedure te volgen",
+        "Een wet die de betekenis van een bestaande wet vastlegt en in beginsel terugwerkende kracht heeft",
+        "Een wet die de Koning machtigt om bestaande wetten tijdelijk buiten toepassing te laten",
+        "Een wet die de bevoegdheidsverdeling tussen federale overheid en deelstaten volledig hertekent"
+      ],
+      "correct_answer": "B",
+      "topic": "Soorten formele wetten: interpretatieve wet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een bijzonder machtenwet (bijzondere machtenwetten) ten opzichte van een gewoon koninklijk besluit?",
+      "options": [
+        "Een bijzonder machtenwet verleent de Koning de bevoegdheid om wetten te wijzigen binnen bepaalde grenzen",
+        "Een bijzonder machtenwet verplicht de Koning om alle uitvoeringsbesluiten aan het Grondwettelijk Hof voor te leggen",
+        "Een bijzonder machtenwet schaft tijdelijk de wetgevende macht van het federale parlement volledig af",
+        "Een bijzonder machtenwet geeft de Raad van State de bevoegdheid om rechtstreeks wetten te schorsen"
+      ],
+      "correct_answer": "A",
+      "topic": "Opdrachtwetten: bijzondere machtenwetten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving geeft correct weer wat een koninklijk besluit (KB) in juridische zin is?",
+      "options": [
+        "Een rechtshandeling waarbij het parlement algemene bestuurlijke maatregelen met kracht van wet vaststelt",
+        "Een rechtshandeling waarbij de Koning een algemene bestuurlijke maatregel of een individuele bestuurshandeling stelt",
+        "Een rechtshandeling waarbij een minister een algemene bestuurlijke maatregel of een individuele sanctie oplegt",
+        "Een rechtshandeling waarbij de Raad van State algemene normen vaststelt die bindend zijn voor de Koning"
+      ],
+      "correct_answer": "B",
+      "topic": "Koninklijke besluiten: begrip en definitie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling over provincies en gemeenten als gedecentraliseerde besturen is volgens de leerstof juist?",
+      "options": [
+        "Zij beschikken over volledige wetgevende autonomie en staan buiten elk administratief toezicht",
+        "Zij hebben zekere autonomie maar blijven ondergeschikt aan hogere overheden die administratief toezicht uitoefenen",
+        "Zij worden rechtstreeks door de Grondwet bestuurd en kennen geen eigen verordeningsbevoegdheid",
+        "Zij mogen alleen beslissingen nemen over buitenlandse betrekkingen en defensie binnen hun gebied"
+      ],
+      "correct_answer": "B",
+      "topic": "Gedecentraliseerde besturen: provincies en gemeenten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de leerstof een fundamenteel kenmerk van een federale staat zoals België?",
+      "options": [
+        "Deelstaten hebben geen eigen instellingen en worden volledig bestuurd door de federale overheid",
+        "Deelstaten hebben gewaarborgde autonomie en uitoefenen in principe drie staatsmachten binnen hun bevoegdheden",
+        "Deelstaten oefenen alleen adviserende bevoegdheden uit en hebben geen normatieve macht",
+        "Deelstaten worden door internationale verdragen rechtstreeks bestuurd zonder federale inmenging"
+      ],
+      "correct_answer": "B",
+      "topic": "Federale staat: begrip en kenmerken",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke bevoegdheid wordt in de leerstof uitdrukkelijk als materiële bevoegdheid van de gewesten vermeld?",
+      "options": [
+        "Sociale zekerheid, pensioenen en gerechtelijk recht op federaal niveau",
+        "Ruimtelijke ordening, leefmilieu en waterbeleid als plaatsgebonden aangelegenheden",
+        "Culturele aangelegenheden, onderwijs en taalbescherming als persoonsgebonden materies",
+        "Nationaliteit, vreemdelingenrecht en verkiezingen als residuaire aangelegenheden"
+      ],
+      "correct_answer": "B",
+      "topic": "Bevoegdheidsverdeling: materiële bevoegdheden gewesten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in het leerstuk onderscheiden als de Grondwet in formele zin?",
+      "options": [
+        "Alle fundamentele basiswetten zoals mensenrechtenverdragen en bijzondere meerderheidswetten",
+        "De tekst van de Grondwet zoals aangenomen in 1831 en gecoördineerd en gewijzigd nadien",
+        "Alle geschreven en ongeschreven rechtsnormen met een hogere rechtskracht dan gewone wetten",
+        "De verzameling van grondwetsbepalingen en decreten van gemeenschappen en gewesten"
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet: formele en materiële zin",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke meerderheid is vereist voor de eigenlijke grondwetsherziening door de Constituante volgens artikel 195 Gw.?",
+      "options": [
+        "Twee derde aanwezigheid en gewone meerderheid van de uitgebrachte stemmen",
+        "Gewone meerderheid aanwezigheid en gewone meerderheid van de uitgebrachte stemmen",
+        "Twee derde aanwezigheid en twee derde meerderheid van de uitgebrachte stemmen",
+        "Gewone meerderheid aanwezigheid en twee derde meerderheid van de uitgebrachte stemmen"
+      ],
+      "correct_answer": "C",
+      "topic": "Procedure grondwetsherziening",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het voornaamste kenmerk van een bijzondere meerderheidswet in de Belgische Grondwet?",
+      "options": [
+        "Zij wordt aangenomen met een gewone meerderheid in elke taalgroep van één Kamer",
+        "Zij vereist een gewone meerderheid in elke taalgroep en een totale twee derde meerderheid",
+        "Zij wordt aangenomen met unanimiteit in de verenigde Kamer en Senaat samen",
+        "Zij vereist enkel een twee derde meerderheid in de Nederlandstalige taalgroep van de Kamer"
+      ],
+      "correct_answer": "B",
+      "topic": "Bijzondere meerderheidswet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een interpretatieve wet in de zin van artikel 84 Gw.?",
+      "options": [
+        "Een wet die de Grondwet wijzigt met terugwerkende kracht op vroegere bepalingen",
+        "Een wet die de betekenis van een bestaande wet vastlegt met retroactieve werking",
+        "Een wet die de Koning machtigt om algemene uitvoeringsmaatregelen te nemen",
+        "Een wet die de bevoegdheidsverdeling tussen de deelstaten nader regelt"
+      ],
+      "correct_answer": "B",
+      "topic": "Soorten formele wetten: interpretatieve wet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerkend verschil tussen een gewoon koninklijk besluit en een bijzonder machtenbesluit krachtens een bijzondere machtenwet?",
+      "options": [
+        "Een gewoon koninklijk besluit kan wetten wijzigen, een machtenbesluit kan dat nooit",
+        "Een gewoon koninklijk besluit heeft geen wettelijke basis, een machtenbesluit wel",
+        "Een gewoon koninklijk besluit mag de wet niet wijzigen, een machtenbesluit kan dat wel",
+        "Een gewoon koninklijk besluit geldt tijdelijk, een machtenbesluit is altijd permanent"
+      ],
+      "correct_answer": "C",
+      "topic": "Koninklijke besluiten en bijzondere machtenwetten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de leerstof de juridische basis van de reglementaire uitvoeringsbevoegdheid van de Koning?",
+      "options": [
+        "Artikel 37 Gw. over het dagelijks bestuur van de staat door de Koning",
+        "Artikel 105 Gw. over de delegatie van wetgevende bevoegdheid aan de Koning",
+        "Artikel 108 Gw. over het nemen van alle uitvoeringsmaatregelen bij de wet",
+        "Artikel 195 Gw. over de procedure van grondwetsherziening door de Koning"
+      ],
+      "correct_answer": "C",
+      "topic": "Juridische basis verordeningsbevoegdheid Koning",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met administratief toezicht op gedecentraliseerde besturen zoals provincies en gemeenten?",
+      "options": [
+        "De strafrechtelijke vervolging van lokale mandatarissen door de federale rechter",
+        "Het geheel van rechtsmiddelen om naleving van wet en algemeen belang af te dwingen",
+        "De jaarlijkse financiële audit van alle lokale begrotingen door de Rekenkamer",
+        "De hiërarchische ondergeschiktheid van lokale besturen aan de federale regering"
+      ],
+      "correct_answer": "B",
+      "topic": "Gedecentraliseerde besturen en administratief toezicht",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een essentieel kenmerk van een federale staat volgens de leerstof?",
+      "options": [
+        "Deelstaten voeren enkel taken uit die de centrale overheid hen opdraagt",
+        "Deelstaten hebben geen eigen instellingen en geen eigen rechtsorde",
+        "Deelstaten beschikken over gewaarborgde autonomie binnen hun bevoegdheden",
+        "Deelstaten mogen enkel beleidsbeslissingen nemen over hun eigen belastingen"
+      ],
+      "correct_answer": "C",
+      "topic": "Begrip federale staat",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe wordt de territoriale bevoegdheid van de gewesten in België in principe bepaald?",
+      "options": [
+        "Aan de hand van de nationaliteit en woonplaats van de betrokken burgers",
+        "Aan de hand van de taalgebieden zoals vastgelegd in artikel 4 Grondwet",
+        "Aan de hand van het soort materie en de betrokken economische sector",
+        "Aan de hand van de historische provinciale indeling en oude arrondissementen"
+      ],
+      "correct_answer": "B",
+      "topic": "Territoriale bevoegdheid gewesten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke norm wordt op hetzelfde hiërarchische niveau geplaatst als de federale wet binnen haar bevoegdheidssfeer?",
+      "options": [
+        "Het koninklijk besluit dat de uitvoeringsmaatregelen van de wet vastlegt",
+        "Het decreet van een gemeenschap of gewest dat binnen haar bevoegdheid geldt",
+        "Het ministerieel besluit dat de autonome verordeningsbevoegdheid uitoefent",
+        "De gemeentelijke politieverordening die lokale belangen regelt"
+      ],
+      "correct_answer": "B",
+      "topic": "Normen van gemeenschappen en gewesten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in de leerstof bedoeld met de Grondwet in materiële zin?",
+      "options": [
+        "Enkel de gecoördineerde Grondwet van 1994 zoals gepubliceerd",
+        "Alle fundamentele basiswetten zoals Grondwet, BMH-wetten en mensenrechtenverdragen",
+        "De oorspronkelijke Grondwet van 1831 zonder latere wijzigingen",
+        "Alle formele wetten die door Kamer, Senaat en Koning zijn aangenomen"
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet: formele en materiële zin",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke quorumvereiste geldt bij een grondwetsherziening door de Constituante volgens artikel 195 Gw.?",
+      "options": [
+        "Aanwezigheid van minstens de helft en gewone meerderheid van stemmen",
+        "Aanwezigheid van 2/3 en eenparigheid van stemmen in beide Kamers",
+        "Aanwezigheid van 2/3 en 2/3 meerderheid van de uitgebrachte stemmen",
+        "Aanwezigheid van 3/4 en gewone meerderheid van de aanwezige leden"
+      ],
+      "correct_answer": "C",
+      "topic": "Procedure grondwetsherziening",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het verschil tussen bekrachtiging en afkondiging van een wet in formele zin?",
+      "options": [
+        "Bekrachtiging is de bekendmaking, afkondiging is de stemming in Kamer",
+        "Bekrachtiging is het akkoord van de Koning, afkondiging is het bevel tot uitvoering",
+        "Bekrachtiging is het advies van Raad van State, afkondiging is de ondertekening",
+        "Bekrachtiging is de inwerkingtreding, afkondiging is de publicatie in het Staatsblad"
+      ],
+      "correct_answer": "B",
+      "topic": "Totstandkoming formele wet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling over een bijzondere meerderheidswet is volgens de cursus juist?",
+      "options": [
+        "Zij vereist enkel een 2/3 meerderheid in de gezamenlijke vergadering",
+        "Zij vereist gewone meerderheid per taalgroep en 2/3 van de uitgebrachte stemmen",
+        "Zij vereist eenparigheid van stemmen in elke taalgroep van elke Kamer",
+        "Zij vereist enkel een aanwezigheidsquorum van 2/3 van de leden in elke Kamer"
+      ],
+      "correct_answer": "B",
+      "topic": "Soorten formele wetten – bijzondere meerderheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke omschrijving past het best bij een interpretatieve wet in de zin van artikel 84 Gw.?",
+      "options": [
+        "Een wet die algemene beleidsdoelen voor de toekomst formuleert",
+        "Een wet die de inhoud van een bestaande wet verklaart met terugwerkende kracht",
+        "Een wet die de Koning tijdelijke wetgevende macht verleent",
+        "Een wet die diverse, inhoudelijk niet-verwante bepalingen bundelt"
+      ],
+      "correct_answer": "B",
+      "topic": "Interpretatieve wet",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de leerstof een kenmerk van een kaderwet als opdrachtwet?",
+      "options": [
+        "Zij verleent de Koning onbeperkte autonome verordeningsbevoegdheid",
+        "Zij legt algemene beginselen vast en laat de Koning die verder uitwerken",
+        "Zij vervangt de uitvoeringsbevoegdheid van artikel 108 Gw. volledig",
+        "Zij kent de wetgevende macht rechtstreeks toe aan de ministerraad"
+      ],
+      "correct_answer": "B",
+      "topic": "Opdrachtwetten – kaderwetten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende omschrijvingen geeft het begrip koninklijk besluit (KB) het nauwkeurigst weer?",
+      "options": [
+        "Elke rechtshandeling waarbij een minister een individuele beslissing neemt",
+        "Een rechtshandeling waarbij de Koning algemene of individuele bestuurshandelingen stelt",
+        "Een wetgevende handeling aangenomen door Kamer, Senaat en Koning samen",
+        "Een rechtshandeling waarbij provincieraad een verordening met algemene draagwijdte maakt"
+      ],
+      "correct_answer": "B",
+      "topic": "Koninklijke besluiten – begrip",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de cursus een essentieel kenmerk van een federale staat?",
+      "options": [
+        "Er is één centrale overheid met volheid van bevoegdheid over heel het grondgebied",
+        "Deelstaten behouden soevereiniteit en beslissen enkel via internationale verdragen",
+        "Deelstaten hebben gewaarborgde autonomie en een eigen rechtssysteem naast de federatie",
+        "Lokale besturen hebben volledige onafhankelijkheid zonder centraal toezicht"
+      ],
+      "correct_answer": "C",
+      "topic": "Begrip federale staat",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke aangelegenheden behoren volgens het overzicht in de leerstof tot de materiële bevoegdheid van de gewesten?",
+      "options": [
+        "Onderwijsorganisatie, taalbescherming en culturele aangelegenheden",
+        "Landsverdediging, strafrecht en sociale zekerheid voor werknemers",
+        "Ruimtelijke ordening, leefmilieu, huisvesting en landbouwbeleid",
+        "Nationaliteit, vreemdelingenrecht en algemene buitenlandse politiek"
+      ],
+      "correct_answer": "C",
+      "topic": "Bevoegdheden gewesten – materiële bevoegdheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe verhouden decreten van gemeenschappen en gewesten zich tot federale wetten in de hiërarchie der normen?",
+      "options": [
+        "Zij staan lager dan federale wetten en kunnen die nooit wijzigen",
+        "Zij staan op hetzelfde niveau en kunnen binnen hun bevoegdheid wetten wijzigen",
+        "Zij staan hoger dan federale wetten en hebben altijd voorrang",
+        "Zij gelden enkel als aanbevelingen zonder bindende rechtskracht"
+      ],
+      "correct_answer": "B",
+      "topic": "Normen gemeenschappen en gewesten – decreten",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}

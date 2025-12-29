@@ -1,0 +1,257 @@
+{
+  "submitted_at": "2025-12-29T12:03:54.458Z",
+  "module_ids": [
+    "mod_1767002757261"
+  ],
+  "total_questions": 10,
+  "mcq_count": 10,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 30,
+  "open_avg_score": null,
+  "overall_score": 30,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt bedoeld met het territorialiteitsbeginsel in het internationaal privaatrecht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. De wet geldt enkel voor eigen onderdanen ongeacht hun verblijfplaats",
+        "B. De wet geldt binnen het bevoegdheidsgebied van de normgever",
+        "C. De wet geldt voor alle personen met een verblijfsvergunning",
+        "D. De wet geldt enkel voor feiten met een grensoverschrijdend karakter"
+      ],
+      "userAnswerText": "B. De wet geldt binnen het bevoegdheidsgebied van de normgever",
+      "correctAnswerText": "B. De wet geldt binnen het bevoegdheidsgebied van de normgever",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welk beginsel drukt de regel locus regit actum (art. 27, lid 2 WIPR) in de eerste plaats uit?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "A. Het recht van de plaats waar de partijen wonen is toepasselijk",
+        "B. Het recht van de plaats waar de rechter zetelt is toepasselijk",
+        "C. Het recht van de plaats waar de akte wordt gesteld is toepasselijk",
+        "D. Het recht van de plaats waar de schade zich voordoet is toepasselijk"
+      ],
+      "userAnswerText": "A. Het recht van de plaats waar de partijen wonen is toepasselijk",
+      "correctAnswerText": "C. Het recht van de plaats waar de akte wordt gesteld is toepasselijk",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is volgens art. 1.2, eerste lid BW het algemene beginsel over de terugwerkende kracht van wetten?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "A. Een nieuwe wet heeft steeds volledige terugwerkende kracht",
+        "B. Een nieuwe wet heeft in geen enkel geval werking in de tijd",
+        "C. Een nieuwe wet heeft in beginsel geen terugwerkende kracht",
+        "D. Een nieuwe wet heeft enkel terugwerkende kracht voor contracten"
+      ],
+      "userAnswerText": "A. Een nieuwe wet heeft steeds volledige terugwerkende kracht",
+      "correctAnswerText": "C. Een nieuwe wet heeft in beginsel geen terugwerkende kracht",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat wordt bedoeld met retroactiviteit van een wet?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "D",
+      "options": [
+        "A. Toepassing van de nieuwe wet op uitsluitend toekomstige feiten",
+        "B. Toepassing van de nieuwe wet op uitsluitend hangende feiten",
+        "C. Toepassing van de nieuwe wet op uitsluitend buitenlandse feiten",
+        "D. Toepassing van de nieuwe wet op reeds voltooide verleden feiten"
+      ],
+      "userAnswerText": "A. Toepassing van de nieuwe wet op uitsluitend toekomstige feiten",
+      "correctAnswerText": "D. Toepassing van de nieuwe wet op reeds voltooide verleden feiten",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat wordt bedoeld met de onmiddellijke werking van een nieuwe wet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "C",
+      "options": [
+        "A. De wet geldt enkel voor feiten vóór haar inwerkingtreding",
+        "B. De wet geldt enkel voor feiten na haar inwerkingtreding",
+        "C. De wet geldt ook voor feiten die aan het verlopen zijn",
+        "D. De wet geldt ook voor feiten die nog niet begonnen zijn"
+      ],
+      "userAnswerText": "B. De wet geldt enkel voor feiten na haar inwerkingtreding",
+      "correctAnswerText": "C. De wet geldt ook voor feiten die aan het verlopen zijn",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat wordt bedoeld met de eerbiedigende werking van een nieuwe wet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "A. De nieuwe wet geldt alleen voor toekomstige feiten en situaties",
+        "B. De nieuwe wet geldt voor alle lopende en toekomstige feiten",
+        "C. De nieuwe wet geldt ook voor alle reeds voltooide feiten",
+        "D. De nieuwe wet geldt enkel voor internationale rechtsfeiten"
+      ],
+      "userAnswerText": "B. De nieuwe wet geldt voor alle lopende en toekomstige feiten",
+      "correctAnswerText": "A. De nieuwe wet geldt alleen voor toekomstige feiten en situaties",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wanneer spreekt men van een voltooid feit bij wetten over het ontstaan van een rechtstoestand?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. Wanneer nog geen enkele voorwaarde is vervuld",
+        "B. Wanneer alle voorwaarden voor de rechtstoestand vervuld zijn",
+        "C. Wanneer de rechtstoestand door de rechter is vernietigd",
+        "D. Wanneer de rechtstoestand nog slechts gedeeltelijk bestaat"
+      ],
+      "userAnswerText": "B. Wanneer alle voorwaarden voor de rechtstoestand vervuld zijn",
+      "correctAnswerText": "B. Wanneer alle voorwaarden voor de rechtstoestand vervuld zijn",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Welke uitzondering bestaat er op het verbod van terugwerkende kracht in het strafrecht?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "A. Zwaardere strafwetten werken altijd retroactief terug",
+        "B. Mildere strafwetten moeten retroactief worden toegepast",
+        "C. Procedurele strafwetten gelden steeds met terugwerkende kracht",
+        "D. Fiscale strafwetten hebben automatisch retroactieve kracht"
+      ],
+      "userAnswerText": "C. Procedurele strafwetten gelden steeds met terugwerkende kracht",
+      "correctAnswerText": "B. Mildere strafwetten moeten retroactief worden toegepast",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is een interpretatieve wet in de zin van art. 7 Ger.W.?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. Een wet die een bestaande wet volledig vervangt",
+        "B. Een wet die een bestaande wet louter uitlegt",
+        "C. Een wet die een bestaande wet buiten werking stelt",
+        "D. Een wet die een bestaande wet tijdelijk opschort"
+      ],
+      "userAnswerText": "B. Een wet die een bestaande wet louter uitlegt",
+      "correctAnswerText": "B. Een wet die een bestaande wet louter uitlegt",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is volgens art. 1.2, derde lid BW in principe de werking van een nieuwe wet op lopende contracten?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "A. De nieuwe wet geldt steeds voor lopende contracten onmiddellijk",
+        "B. De oude wet blijft gelden voor lopende contracten in beginsel",
+        "C. De nieuwe wet schorst alle lopende contracten automatisch",
+        "D. De oude wet geldt enkel voor internationale contracten verder"
+      ],
+      "userAnswerText": "A. De nieuwe wet geldt steeds voor lopende contracten onmiddellijk",
+      "correctAnswerText": "B. De oude wet blijft gelden voor lopende contracten in beginsel",
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt bedoeld met het territorialiteitsbeginsel in het internationaal privaatrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welk beginsel drukt de regel locus regit actum (art. 27, lid 2 WIPR) in de eerste plaats uit?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is volgens art. 1.2, eerste lid BW het algemene beginsel over de terugwerkende kracht van wetten?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat wordt bedoeld met retroactiviteit van een wet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat wordt bedoeld met de onmiddellijke werking van een nieuwe wet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat wordt bedoeld met de eerbiedigende werking van een nieuwe wet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wanneer spreekt men van een voltooid feit bij wetten over het ontstaan van een rechtstoestand?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitzondering bestaat er op het verbod van terugwerkende kracht in het strafrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een interpretatieve wet in de zin van art. 7 Ger.W.?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is volgens art. 1.2, derde lid BW in principe de werking van een nieuwe wet op lopende contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    }
+  ]
+}

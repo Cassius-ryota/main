@@ -1,0 +1,521 @@
+{
+  "submitted_at": "2025-12-29T16:24:24.888Z",
+  "module_ids": [
+    "mod_1767022280217"
+  ],
+  "total_questions": 21,
+  "mcq_count": 21,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 100,
+  "open_avg_score": null,
+  "overall_score": 100,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt bedoeld met externe soevereiniteit in de context van de opkomst van de soevereine staat rond 1550?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Onafhankelijkheid van elk hoger seculier gezag in buitenlandse relaties",
+        "B. Volledige controle over alle kerkelijke aangelegenheden binnen het rijk",
+        "C. Uitsluitende bevoegdheid om privaatrecht binnen de eigen grenzen te maken",
+        "D. Monopolie van de vorst op alle vormen van lokale rechtspraak"
+      ],
+      "userAnswerText": "A. Onafhankelijkheid van elk hoger seculier gezag in buitenlandse relaties",
+      "correctAnswerText": "A. Onafhankelijkheid van elk hoger seculier gezag in buitenlandse relaties",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat wordt bedoeld met interne soevereiniteit volgens het leerstuk van de soevereine staat?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Alle rechtsmacht binnen de politieke entiteit komt uiteindelijk uit één bron",
+        "B. Alleen de paus heeft het hoogste gezag over alle gelovigen binnen het rijk",
+        "C. De steden behouden hun volledige autonomie op het vlak van rechtspraak",
+        "D. De adel bezit onafhankelijk alle militaire macht zonder centrale controle"
+      ],
+      "userAnswerText": "A. Alle rechtsmacht binnen de politieke entiteit komt uiteindelijk uit één bron",
+      "correctAnswerText": "A. Alle rechtsmacht binnen de politieke entiteit komt uiteindelijk uit één bron",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Welke omschrijving past het best bij de middeleeuwse respublica christiana?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Een gelaagde orde met versnipperde rechtsmacht van lokale besturen tot keizer en paus",
+        "B. Een gecentraliseerde staat met één vorst die alle wereldlijke en kerkelijke macht bezit",
+        "C. Een losse confederatie van steden die enkel via verdragen met elkaar verbonden zijn",
+        "D. Een volledig seculiere rechtsorde waarin de kerk geen enkele rol meer speelt"
+      ],
+      "userAnswerText": "A. Een gelaagde orde met versnipperde rechtsmacht van lokale besturen tot keizer en paus",
+      "correctAnswerText": "A. Een gelaagde orde met versnipperde rechtsmacht van lokale besturen tot keizer en paus",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat was een belangrijk kenmerk van de feodaliteit in de middeleeuwen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Verzakelijking van lenen, waardoor deze erfelijk en verhandelbaar werden",
+        "B. Volledige afschaffing van persoonlijke banden tussen heer en vazal",
+        "C. Concentratie van alle rechtspraak in één centrale koninklijke rechtbank",
+        "D. Strikte scheiding tussen patrimoniale rechten en overheidsgezag"
+      ],
+      "userAnswerText": "A. Verzakelijking van lenen, waardoor deze erfelijk en verhandelbaar werden",
+      "correctAnswerText": "A. Verzakelijking van lenen, waardoor deze erfelijk en verhandelbaar werden",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat wordt in de cursus aangeduid met 'heerlijkheid'?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Een geheel van domaniale en bestuurlijke rechten dat een heer over een gebied bezit",
+        "B. Een puur kerkelijk rechtsgebied onder rechtstreeks gezag van de bisschop",
+        "C. Een tijdelijke militaire functie die geen patrimoniale waarde heeft",
+        "D. Een stedelijke instelling die uitsluitend door vrije burgers wordt bestuurd"
+      ],
+      "userAnswerText": "A. Een geheel van domaniale en bestuurlijke rechten dat een heer over een gebied bezit",
+      "correctAnswerText": "A. Een geheel van domaniale en bestuurlijke rechten dat een heer over een gebied bezit",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is het beginsel van judicium parium in de middeleeuwse standenmaatschappij?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Het oordeel moet geveld worden door gelijken van de beklaagde",
+        "B. Elke beklaagde heeft recht op hoger beroep bij de paus",
+        "C. Alleen de koning mag rechtspreken in strafzaken tegen edelen",
+        "D. De rechter moet altijd handelen volgens het geschreven Romeins recht"
+      ],
+      "userAnswerText": "A. Het oordeel moet geveld worden door gelijken van de beklaagde",
+      "correctAnswerText": "A. Het oordeel moet geveld worden door gelijken van de beklaagde",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Welke omschrijving past het best bij de Gregoriaanse Revolutie onder paus Gregorius VII?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Versterking van de onafhankelijkheid van de Kerk en uitbouw van pauselijk gezag",
+        "B. Afschaffing van het canoniek recht ten voordele van het Romeins recht",
+        "C. Overdracht van alle kerkelijke macht aan de keizer van het Heilig Roomse Rijk",
+        "D. Invoering van nationale kerken onder rechtstreeks gezag van de koningen"
+      ],
+      "userAnswerText": "A. Versterking van de onafhankelijkheid van de Kerk en uitbouw van pauselijk gezag",
+      "correctAnswerText": "A. Versterking van de onafhankelijkheid van de Kerk en uitbouw van pauselijk gezag",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Welke verzamelnaam wordt gebruikt voor de klassieke bronnen van het canonieke recht sinds de 12de–13de eeuw?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Corpus Juris Canonici als systematische verzameling van kerkelijk recht",
+        "B. Corpus Juris Civilis als codificatie van alle wereldlijke regels",
+        "C. Libri poenitentiales als praktische handleiding voor biechtvaders",
+        "D. Liber extra en Novellae als aanvullingen op het Romeins privaatrecht"
+      ],
+      "userAnswerText": "A. Corpus Juris Canonici als systematische verzameling van kerkelijk recht",
+      "correctAnswerText": "A. Corpus Juris Canonici als systematische verzameling van kerkelijk recht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Welke vier delen maken deel uit van het Corpus Juris Civilis van keizer Justinianus?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Institutiones, Digesta, Codex en Novellae in één keizerlijke codificatie",
+        "B. Institutiones, Decretum, Liber extra en Liber sextus in één verzameling",
+        "C. Novellae, Decretum, Libri poenitentiales en Codex als basiswerken",
+        "D. Digesta, Libri poenitentiales, Decretales en Institutiones samen"
+      ],
+      "userAnswerText": "A. Institutiones, Digesta, Codex en Novellae in één keizerlijke codificatie",
+      "correctAnswerText": "A. Institutiones, Digesta, Codex en Novellae in één keizerlijke codificatie",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke stelling over de tweedeling van rechtsordes in de middeleeuwen is juist?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Er bestond een seculiere orde (jus civile) naast een kerkelijke orde (jus canonicum)",
+        "B. Alleen het seculiere recht had rechtsmacht in het externe forum van de kerk",
+        "C. Het canonieke recht regelde uitsluitend privaatrechtelijke verhoudingen",
+        "D. De kerk had geen enkele invloed op de wereldlijke rechtspleging"
+      ],
+      "userAnswerText": "A. Er bestond een seculiere orde (jus civile) naast een kerkelijke orde (jus canonicum)",
+      "correctAnswerText": "A. Er bestond een seculiere orde (jus civile) naast een kerkelijke orde (jus canonicum)",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat illustreert de decretale Novit ille (1204) over de rechtsmacht van de paus?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. De paus claimt bevoegdheid om doodzonden met kerkelijke straffen te bestraffen",
+        "B. De paus erkent dat hij geen enkele rol heeft in geschillen tussen vorsten",
+        "C. De paus beperkt zijn macht strikt tot interne, zuiver spirituele zaken",
+        "D. De paus draagt alle wereldlijke macht over aan de keizer van het rijk"
+      ],
+      "userAnswerText": "A. De paus claimt bevoegdheid om doodzonden met kerkelijke straffen te bestraffen",
+      "correctAnswerText": "A. De paus claimt bevoegdheid om doodzonden met kerkelijke straffen te bestraffen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat drukt de formule 'rex imperator in regno suo' in de bulle Per venerabilem (1202) uit?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. De koning is in zijn eigen rijk keizerlijk soeverein en erkent geen hoger gezag",
+        "B. De koning is onderworpen aan de keizer in alle wereldlijke aangelegenheden",
+        "C. De koning mag slechts handelen binnen de grenzen van het canoniek recht",
+        "D. De koning deelt zijn gezag altijd met de stedelijke en feodale heren"
+      ],
+      "userAnswerText": "A. De koning is in zijn eigen rijk keizerlijk soeverein en erkent geen hoger gezag",
+      "correctAnswerText": "A. De koning is in zijn eigen rijk keizerlijk soeverein en erkent geen hoger gezag",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Welke uitdrukking gebruikt Bartolus van Sassoferrato om soevereiniteit van vorsten te typeren?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Superiorem non recognoscens, geen hoger gezag erkennend binnen hun gebied",
+        "B. Peccatum non dimittur, tenzij het gestolene wordt teruggegeven aan de kerk",
+        "C. Caput mundi Christiani, als aanduiding voor de pauselijke wereldmacht",
+        "D. Jus in sacris, ter aanduiding van puur kerkelijke rechtsbevoegdheid"
+      ],
+      "userAnswerText": "A. Superiorem non recognoscens, geen hoger gezag erkennend binnen hun gebied",
+      "correctAnswerText": "A. Superiorem non recognoscens, geen hoger gezag erkennend binnen hun gebied",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Welke formule vat de Vrede van Augsburg (1555) kernachtig samen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. 'Cujus regio, ejus religio' als principe voor religieuze eenheid per vorstendom",
+        "B. 'Rex imperator in regno suo' als erkenning van keizerlijke suprematie",
+        "C. 'Peccatum non dimittur, nisi restituatur ablatum' als strafrechtelijke regel",
+        "D. 'Superiorem non recognoscens' als basis voor pauselijke wereldmacht"
+      ],
+      "userAnswerText": "A. 'Cujus regio, ejus religio' als principe voor religieuze eenheid per vorstendom",
+      "correctAnswerText": "A. 'Cujus regio, ejus religio' als principe voor religieuze eenheid per vorstendom",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Welke twee monopolieprocessen verbindt Norbert Elias met de opkomst van de moderne staat?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Monopolie op geweld en monopolie op belastingheffing door een centraal gezag",
+        "B. Monopolie op handel en monopolie op kerkelijke benoemingen door kooplieden",
+        "C. Monopolie op rechtspraak en monopolie op theologische leer door universiteiten",
+        "D. Monopolie op koloniale expansie en monopolie op dominium door de paus"
+      ],
+      "userAnswerText": "A. Monopolie op geweld en monopolie op belastingheffing door een centraal gezag",
+      "correctAnswerText": "A. Monopolie op geweld en monopolie op belastingheffing door een centraal gezag",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Welke twee begrippen worden in de cursus onderscheiden binnen het begrip dominium in de vroegmoderne tijd?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Imperium als publiekrechtelijke rechtsmacht en dominium als patrimoniale macht",
+        "B. Jus civile als kerkelijk gezag en jus canonicum als wereldlijk gezag",
+        "C. Recuperatio als veroveringsrecht en dilatatio als handelsrecht",
+        "D. Intern forum als seculiere sfeer en extern forum als spirituele sfeer"
+      ],
+      "userAnswerText": "A. Imperium als publiekrechtelijke rechtsmacht en dominium als patrimoniale macht",
+      "correctAnswerText": "A. Imperium als publiekrechtelijke rechtsmacht en dominium als patrimoniale macht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Wat stelt kardinaal Hostiensis over het dominium van ongelovigen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Ongelovigen kunnen legitiem heerschappij, bezit en rechtsmacht uitoefenen",
+        "B. Ongelovigen verliezen automatisch alle eigendom bij komst van Christus",
+        "C. Ongelovigen mogen nooit over christelijke onderdanen rechtspreken",
+        "D. Ongelovigen hebben alleen feitelijke, maar geen juridische eigendomsrechten"
+      ],
+      "userAnswerText": "A. Ongelovigen kunnen legitiem heerschappij, bezit en rechtsmacht uitoefenen",
+      "correctAnswerText": "A. Ongelovigen kunnen legitiem heerschappij, bezit en rechtsmacht uitoefenen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Wat is volgens paus Innocentius IV de basis om ongelovigen te straffen als zij predikers weren?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Zij zondigen tegen hun doel als redelijke schepselen om God te loven",
+        "B. Zij schenden het exclusieve handelsmonopolie van de christelijke vorsten",
+        "C. Zij tasten de territoriale integriteit van het Heilig Roomse Rijk aan",
+        "D. Zij maken inbreuk op het patrimoniale dominium van de pauselijke staat"
+      ],
+      "userAnswerText": "A. Zij zondigen tegen hun doel als redelijke schepselen om God te loven",
+      "correctAnswerText": "A. Zij zondigen tegen hun doel als redelijke schepselen om God te loven",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Welke bedoeling hadden de pauselijke bullen zoals Inter Caetera (1493) in de context van de Nieuwe Wereld?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Pauselijke verdeling van nieuwe gebieden en toekenning van rechten en rechtsmacht",
+        "B. Volledige afschaffing van Spaanse veroveringen in Amerika ten gunste van Portugal",
+        "C. Erkenning van de universele wereldlijke heerschappij van de paus als keizer",
+        "D. Overdracht van alle koloniale rechten aan de steden en handelscompagnieën"
+      ],
+      "userAnswerText": "A. Pauselijke verdeling van nieuwe gebieden en toekenning van rechten en rechtsmacht",
+      "correctAnswerText": "A. Pauselijke verdeling van nieuwe gebieden en toekenning van rechten en rechtsmacht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Welke stelling verdedigt Francisco de Vitoria over de wereldlijke macht van de paus?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. De paus is niet de civiele heerser over de hele wereld in eigenlijke zin",
+        "B. De paus bezit volledige wereldlijke heerschappij over alle ongelovigen",
+        "C. De paus mag ongelovigen direct straffen voor schendingen van natuurrecht",
+        "D. De paus heeft geen enkele bevoegdheid in wereldlijke aangelegenheden ooit"
+      ],
+      "userAnswerText": "A. De paus is niet de civiele heerser over de hele wereld in eigenlijke zin",
+      "correctAnswerText": "A. De paus is niet de civiele heerser over de hele wereld in eigenlijke zin",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Welk recht erkent Vitoria op basis van het jus gentium voor de Spanjaarden in de Nieuwe Wereld?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Recht om vreedzaam handel te drijven en te reizen zolang men geen schade berokkent",
+        "B. Recht om ongelovigen te dwingen zich onmiddellijk tot het christendom te bekeren",
+        "C. Recht om zonder beperking alle gronden in beslag te nemen als kroonbezit",
+        "D. Recht om elke vorm van lokale rechtsmacht volledig af te schaffen"
+      ],
+      "userAnswerText": "A. Recht om vreedzaam handel te drijven en te reizen zolang men geen schade berokkent",
+      "correctAnswerText": "A. Recht om vreedzaam handel te drijven en te reizen zolang men geen schade berokkent",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt bedoeld met externe soevereiniteit in de context van de opkomst van de soevereine staat rond 1550?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met interne soevereiniteit volgens het leerstuk van de soevereine staat?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke omschrijving past het best bij de middeleeuwse respublica christiana?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat was een belangrijk kenmerk van de feodaliteit in de middeleeuwen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt in de cursus aangeduid met 'heerlijkheid'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het beginsel van judicium parium in de middeleeuwse standenmaatschappij?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke omschrijving past het best bij de Gregoriaanse Revolutie onder paus Gregorius VII?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke verzamelnaam wordt gebruikt voor de klassieke bronnen van het canonieke recht sinds de 12de–13de eeuw?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke vier delen maken deel uit van het Corpus Juris Civilis van keizer Justinianus?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke stelling over de tweedeling van rechtsordes in de middeleeuwen is juist?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat illustreert de decretale Novit ille (1204) over de rechtsmacht van de paus?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat drukt de formule 'rex imperator in regno suo' in de bulle Per venerabilem (1202) uit?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitdrukking gebruikt Bartolus van Sassoferrato om soevereiniteit van vorsten te typeren?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke formule vat de Vrede van Augsburg (1555) kernachtig samen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke twee monopolieprocessen verbindt Norbert Elias met de opkomst van de moderne staat?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke twee begrippen worden in de cursus onderscheiden binnen het begrip dominium in de vroegmoderne tijd?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat stelt kardinaal Hostiensis over het dominium van ongelovigen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is volgens paus Innocentius IV de basis om ongelovigen te straffen als zij predikers weren?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke bedoeling hadden de pauselijke bullen zoals Inter Caetera (1493) in de context van de Nieuwe Wereld?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke stelling verdedigt Francisco de Vitoria over de wereldlijke macht van de paus?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welk recht erkent Vitoria op basis van het jus gentium voor de Spanjaarden in de Nieuwe Wereld?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767022280217",
+      "score": 100,
+      "correct": true
+    }
+  ]
+}

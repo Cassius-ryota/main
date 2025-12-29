@@ -1,0 +1,399 @@
+{
+  "created_at": "2025-12-29T13:14:56.768Z",
+  "last_updated": "2025-12-29T13:30:44.552Z",
+  "module_id": "mod_1767012821110",
+  "module_title": "pp1",
+  "total_count": 30,
+  "questions": [
+    {
+      "question": "Wat wordt in de leerstof bedoeld met ‘moderniteit’ als algemene context voor de besproken filosofen?",
+      "options": [
+        "Een periode gekenmerkt door godsdienstoorlogen en de opkomst van nieuwe wetenschap",
+        "Een periode gekenmerkt door middeleeuwse scholastiek en feodale verhoudingen",
+        "Een periode gekenmerkt door de terugkeer naar antieke mythologie en religie",
+        "Een periode gekenmerkt door louter artistieke vernieuwing zonder maatschappelijke verandering"
+      ],
+      "correct_answer": "A",
+      "topic": "Moderniteit – context",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de gegeven definitie het kernidee van het rationalisme?",
+      "options": [
+        "Zekerheid over de werkelijkheid wordt verworven door de rede en niet door de zintuigen",
+        "Zekerheid over de werkelijkheid wordt verworven door de zintuigen en niet door de rede",
+        "Zekerheid over de werkelijkheid kan nooit worden verworven door rede of zintuigen",
+        "Zekerheid over de werkelijkheid wordt enkel verworven door religieuze openbaring"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofisch woordenboek – rationalisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling vat Lockes positie over aangeboren ideeën het best samen?",
+      "options": [
+        "De geest is een onbeschreven blad zonder aangeboren ideeën bij de geboorte",
+        "De geest bevat volledige morele principes als aangeboren bij de geboorte",
+        "De geest bezit aangeboren wiskundige waarheden los van ervaring",
+        "De geest herinnert zich aangeboren kennis uit een voorafgaand leven"
+      ],
+      "correct_answer": "A",
+      "topic": "Locke – geen aangeboren ideeën",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Hume met de uitdrukking ‘relations of ideas’ in zijn vork van Hume?",
+      "options": [
+        "Proposities die a priori en noodzakelijk waar zijn en waarvan de ontkenning een contradictie inhoudt",
+        "Proposities die a posteriori en louter waarschijnlijk zijn en op inductie berusten",
+        "Proposities die volledig afhangen van zintuiglijke indrukken en toevallig zijn",
+        "Proposities die alleen via religieuze openbaring en traditie kunnen worden gekend"
+      ],
+      "correct_answer": "A",
+      "topic": "Hume – vork: relations of ideas",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe definieert de leerstof in het woordenboek het empirisme?",
+      "options": [
+        "Zekerheid over de werkelijkheid wordt verworven door zintuiglijke waarneming en niet door rede",
+        "Zekerheid over de werkelijkheid wordt verworven door zuivere rede en niet door zintuigen",
+        "Zekerheid over de werkelijkheid wordt verworven door goddelijke inspiratie alleen",
+        "Zekerheid over de werkelijkheid wordt verworven door aangeboren ideeën in de ziel"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofisch woordenboek – empirisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de leerstof de eerste zekere waarheid in Descartes’ methode van universele twijfel?",
+      "options": [
+        "Het cogito, het besef ‘ik denk, dus ik ben’ als onbetwijfelbare zekerheid",
+        "Het bestaan van een almachtige en volmaakte God als onbetwijfelbare zekerheid",
+        "Het bestaan van een uitgebreide buitenwereld als onbetwijfelbare zekerheid",
+        "Het bestaan van aangeboren ideeën in de menselijke geest als zekerheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Descartes – cogito als eerste zekerheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitspraak over Humes begrip van causaliteit komt overeen met de leerstof?",
+      "options": [
+        "Causaliteit berust op gewoonte en gewoontevorming, niet op zuivere rede",
+        "Causaliteit is een aangeboren idee dat losstaat van ervaring en gewoonte",
+        "Causaliteit is een logisch axioma dat a priori absoluut noodzakelijk is",
+        "Causaliteit is een zintuiglijke kwaliteit die direct wordt waargenomen"
+      ],
+      "correct_answer": "A",
+      "topic": "Hume – causaliteit en gewoonte",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe omschrijft de leerstof scepticisme in het filosofisch woordenboek?",
+      "options": [
+        "Het opschorten van definitieve oordelen omdat niets met zekerheid kan worden gezegd",
+        "Het absolute vertrouwen in de zintuigen als enige bron van zekere kennis",
+        "Het onvoorwaardelijke vertrouwen in de rede als bron van alle waarheid",
+        "Het geloof dat kennis uitsluitend uit religieuze traditie en gezag voortkomt"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofisch woordenboek – scepticisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Kant het centrale uitgangspunt van de Verlichting in ‘Was ist Aufklärung?’",
+      "options": [
+        "Het uittreden uit zelfverschuldigde onmondigheid door eigen verstand te gebruiken",
+        "Het terugkeren naar kerkelijk gezag als hoogste norm voor alle kennis",
+        "Het opschorten van elk gebruik van rede ten gunste van traditie",
+        "Het vervangen van wetenschap door louter praktische nuttigheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Kant – Verlichting en onmondigheid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Kant met de ‘Copernicaanse revolutie’ in de kennisleer volgens de leerstof?",
+      "options": [
+        "Dat objecten zich naar onze kennis moeten richten in plaats van omgekeerd",
+        "Dat onze kennis zich volledig naar de objecten moet richten zoals ze zijn",
+        "Dat kennis enkel mogelijk is door passieve opname van indrukken",
+        "Dat kennis onbereikbaar is omdat objecten radicaal onkenbaar blijven"
+      ],
+      "correct_answer": "A",
+      "topic": "Kant – Copernicaanse wending",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke combinatie typeert volgens de leerstof Kants synthetische a priori uitspraken?",
+      "options": [
+        "Ze zijn noodzakelijk en a priori, maar voegen inhoud toe aan de kennis",
+        "Ze zijn noodzakelijk en a priori, maar louter analytisch en inhoudsloos",
+        "Ze zijn toevallig en a posteriori, maar voegen geen nieuwe inhoud toe",
+        "Ze zijn louter waarschijnlijk en a posteriori, gebaseerd op inductie"
+      ],
+      "correct_answer": "A",
+      "topic": "Kant – synthetisch a priori",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de leerstof het kernidee van Hegels absoluut idealisme?",
+      "options": [
+        "Niets is werkelijk zonder dat het in het denken aanwezig en denkbaar is",
+        "Niets is werkelijk behalve wat zich direct in de zintuigen aandient",
+        "Niets is werkelijk omdat alle werkelijkheid louter illusie en schijn is",
+        "Niets is werkelijk behalve het individuele gevoel en de onmiddellijke wil"
+      ],
+      "correct_answer": "A",
+      "topic": "Hegel – absoluut idealisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe vat de leerstof Marx’ historisch materialisme bondig samen?",
+      "options": [
+        "De ideologische bovenbouw weerspiegelt de economische onderbouw van de samenleving",
+        "De economische onderbouw wordt volledig bepaald door religieuze bovenbouw",
+        "De geschiedenis wordt uitsluitend bepaald door ideeën los van materie",
+        "De klassenstrijd is louter een moreel conflict en geen historisch proces"
+      ],
+      "correct_answer": "A",
+      "topic": "Marx – historisch materialisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Marx volgens de leerstof met ‘vervreemde arbeid’?",
+      "options": [
+        "Het product van de arbeid staat tegenover de arbeider als een vreemd en machtig wezen",
+        "De arbeider identificeert zich volledig met zijn product als vrije zelfontplooiing",
+        "De arbeid verliest elk object en blijft een louter innerlijke gedachte",
+        "Het product van de arbeid blijft altijd volledig in bezit van de arbeider"
+      ],
+      "correct_answer": "A",
+      "topic": "Marx – vervreemde arbeid",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke beroemde stelling van Marx over de taak van de filosofie wordt in de leerstof aangehaald?",
+      "options": [
+        "Filosofen hebben de wereld slechts geïnterpreteerd, het komt erop aan haar te veranderen",
+        "Filosofen moeten zich beperken tot beschrijving en nooit ingrijpen in de wereld",
+        "Filosofen kunnen de wereld niet begrijpen omdat zij radicaal onkenbaar is",
+        "Filosofen moeten de wereld enkel contempleren en moreel beoordelen"
+      ],
+      "correct_answer": "A",
+      "topic": "Marx – filosofie en praktijk",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling over aangeboren ideeën wordt door John Locke verdedigd?",
+      "options": [
+        "A. De geest bevat vanaf de geboorte volledige morele principes en duidelijke ideeën",
+        "B. De geest is bij de geboorte een onbeschreven blad zonder aangeboren ideeën",
+        "C. De geest bezit enkel aangeboren ideeën over God en natuurwetten",
+        "D. De geest heeft aangeboren begrippen maar geen aangeboren oordelen"
+      ],
+      "correct_answer": "B",
+      "topic": "Locke – empirisme en aangeboren ideeën",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Hume het belangrijkste kenmerk van ‘relations of ideas’ in zijn vork van Hume?",
+      "options": [
+        "A. Ze zijn gebaseerd op ervaring en hun tegendeel blijft altijd mogelijk",
+        "B. Ze zijn afhankelijk van bestaande dingen en worden inductief vastgesteld",
+        "C. Ze zijn a priori kenbaar en hun ontkenning leidt tot een contradictie",
+        "D. Ze zijn slechts waarschijnlijk en nooit met zekerheid vast te stellen"
+      ],
+      "correct_answer": "C",
+      "topic": "Hume – relations of ideas vs. matters of fact",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Kant met zijn ‘Copernicaanse wending’ in de kenleer?",
+      "options": [
+        "A. Dat alle kennis volledig afhankelijk is van de dingen op zichzelf buiten ons",
+        "B. Dat de objecten zich moeten richten naar de structuur van onze kennis",
+        "C. Dat de rede zich volledig moet onderwerpen aan de zintuiglijke indrukken",
+        "D. Dat metafysica als wetenschap volledig moet worden afgeschaft"
+      ],
+      "correct_answer": "B",
+      "topic": "Kant – Copernicaanse revolutie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe typeert het filosofisch woordenboek ‘empirisme’ in relatie tot kennis van de werkelijkheid?",
+      "options": [
+        "A. Zekerheid over de werkelijkheid wordt verworven door aangeboren ideeën van de rede",
+        "B. Zekerheid over de werkelijkheid wordt verworven door logische wiskundige deductie",
+        "C. Zekerheid over de werkelijkheid wordt verworven door zintuiglijke waarneming",
+        "D. Zekerheid over de werkelijkheid wordt verworven door goddelijke openbaring"
+      ],
+      "correct_answer": "C",
+      "topic": "Empirisme – definitie",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Marx de kern van het historisch materialisme?",
+      "options": [
+        "A. Dat religieuze ideeën de economische structuren van de samenleving bepalen",
+        "B. Dat de ideologische bovenbouw de productiekrachten rechtstreeks voortbrengt",
+        "C. Dat de economische onderbouw het bewustzijn en de ideologische bovenbouw vormt",
+        "D. Dat individuele morele keuzes de loop van de geschiedenis volledig bepalen"
+      ],
+      "correct_answer": "C",
+      "topic": "Marx – historisch materialisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitspraak vat Hegels absoluut idealisme het best samen?",
+      "options": [
+        "A. Het redelijke is werkelijk en het werkelijke is volledig onafhankelijk van denken",
+        "B. Het redelijke is werkelijk en het werkelijke is in wezen door de rede denkbaar",
+        "C. Het redelijke is onwerkelijk en alleen het zintuiglijke is werkelijk bestaand",
+        "D. Het redelijke is tijdelijk en het werkelijke is een star en onveranderlijk gegeven"
+      ],
+      "correct_answer": "B",
+      "topic": "Hegel – absoluut idealisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat verstaat Kant onder een ‘synthetisch a priori’-oordeel in zijn kennistheorie?",
+      "options": [
+        "A. Een oordeel dat niets toevoegt en enkel via ervaring kan worden vastgesteld",
+        "B. Een oordeel dat begrippen analyseert en volledig a posteriori wordt gekend",
+        "C. Een oordeel dat nieuwe inhoud toevoegt en toch noodzakelijk en a priori is",
+        "D. Een oordeel dat louter waarschijnlijk is en berust op inductieve gewoonten"
+      ],
+      "correct_answer": "C",
+      "topic": "Kant – synthetisch a priori",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in het filosofisch woordenboek aangeduid met ‘rationalisme’?",
+      "options": [
+        "De opvatting dat zekerheid over de werkelijkheid buiten ons via de rede wordt verworven",
+        "De opvatting dat zekerheid over de werkelijkheid buiten ons via de zintuigen wordt verworven",
+        "De opvatting dat elk definitief oordeel over zijn en denken moet worden opgeschort",
+        "De opvatting dat morele kennis belangrijker is dan wetenschappelijke kennis"
+      ],
+      "correct_answer": "A",
+      "topic": "Rationalisme vs. empirisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke stelling over aangeboren ideeën verdedigt John Locke volgens het leermateriaal?",
+      "options": [
+        "Hij verwerpt aangeboren ideeën en ziet de geest als een onbeschreven blad",
+        "Hij verdedigt aangeboren ideeën als fundament van alle zekere kennis",
+        "Hij stelt dat slechts morele ideeën aangeboren zijn bij alle mensen",
+        "Hij beweert dat alleen het idee van God als aangeboren kan worden beschouwd"
+      ],
+      "correct_answer": "A",
+      "topic": "Locke – empirisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Hume kenmerkend voor ‘relations of ideas’ in zijn vork van Hume?",
+      "options": [
+        "Ze zijn a priori en hun ontkenning leidt tot een contradictie",
+        "Ze zijn a posteriori en hun ontkenning blijft altijd mogelijk",
+        "Ze zijn gebaseerd op gewoonte en inductieve generalisaties",
+        "Ze zijn afhankelijk van het bestaan van dingen in de wereld"
+      ],
+      "correct_answer": "A",
+      "topic": "Hume – fork (relations of ideas)",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke centrale vraag stelt Kant volgens het leermateriaal in zijn kennistheorie?",
+      "options": [
+        "Hoe zijn synthetische a priori uitspraken binnen de wetenschap mogelijk",
+        "Hoe kan de mens moreel handelen onafhankelijk van de rede",
+        "Hoe toont de ervaring het bestaan van God en de ziel aan",
+        "Hoe kan men door louter gevoel absolute zekerheid verkrijgen"
+      ],
+      "correct_answer": "A",
+      "topic": "Kant – synthetisch a priori",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn volgens Kant de a priori-vormen van de waarneming in de transcendentale esthetiek?",
+      "options": [
+        "Tijd en ruimte als vormen waarin alle zintuiglijke gegevens verschijnen",
+        "Oorzaak en gevolg als structuren van alle mogelijke oordelen",
+        "Substantie en accident als dragers van alle eigenschappen",
+        "Mogelijkheid en noodzaak als modaliteiten van alle uitspraken"
+      ],
+      "correct_answer": "A",
+      "topic": "Kant – transcendentale esthetiek",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bedoelt Hegel met ‘absoluut idealisme’ volgens het leermateriaal?",
+      "options": [
+        "Dat niets werkelijk is zonder dat het in het denken aanwezig is",
+        "Dat de werkelijkheid volledig losstaat van elk menselijk denken",
+        "Dat alleen zintuiglijke indrukken een echte werkelijkheid hebben",
+        "Dat ideeën slechts afspiegelingen zijn van materiële verhoudingen"
+      ],
+      "correct_answer": "A",
+      "topic": "Hegel – absoluut idealisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe wordt in het leermateriaal ‘historisch materialisme’ bij Marx beschreven?",
+      "options": [
+        "Als de visie dat de economische onderbouw het bewustzijn en de bovenbouw bepaalt",
+        "Als de visie dat religieuze ideeën de economische verhoudingen bepalen",
+        "Als de visie dat morele idealen de loop van de geschiedenis sturen",
+        "Als de visie dat individuele helden de beslissende motor van geschiedenis zijn"
+      ],
+      "correct_answer": "A",
+      "topic": "Marx – historisch materialisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt in het filosofisch woordenboek aangeduid met ‘scepticisme’?",
+      "options": [
+        "Het opschorten van elk definitief oordeel over de relatie tussen zijn en denken",
+        "Het vertrouwen dat de rede volledige zekerheid over de werkelijkheid biedt",
+        "De overtuiging dat de zintuigen onfeilbare toegang tot de waarheid geven",
+        "Het standpunt dat alleen wiskundige kennis werkelijk betekenisvol is"
+      ],
+      "correct_answer": "A",
+      "topic": "Scepticisme",
+      "cognitive_level": "low",
+      "question_type": "mcq"
+    }
+  ]
+}

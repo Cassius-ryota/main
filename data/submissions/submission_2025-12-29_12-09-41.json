@@ -1,0 +1,281 @@
+{
+  "submitted_at": "2025-12-29T12:09:41.083Z",
+  "module_ids": [
+    "mod_1767002757261"
+  ],
+  "total_questions": 11,
+  "mcq_count": 11,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 64,
+  "open_avg_score": null,
+  "overall_score": 64,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is volgens het territorialiteitsbeginsel de hoofdregel over de toepassing van de Belgische wet in de ruimte?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "A. De Belgische wet geldt enkel voor Belgische onderdanen in het buitenland",
+        "B. De Belgische wet geldt enkel voor Belgen en vreemdelingen in de EU",
+        "C. De Belgische wet geldt voor alle personen en verhoudingen op Belgisch grondgebied",
+        "D. De Belgische wet geldt voor alle personen ongeacht hun verblijfplaats"
+      ],
+      "userAnswerText": "C. De Belgische wet geldt voor alle personen en verhoudingen op Belgisch grondgebied",
+      "correctAnswerText": "C. De Belgische wet geldt voor alle personen en verhoudingen op Belgisch grondgebied",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welk beginsel drukt de regel uit dat een rechtshandeling in vorm geldig is wanneer zij beantwoordt aan de vormvereisten van de plaats waar zij is gesteld (art. 27, lid 2 WIPR)?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "C",
+      "options": [
+        "A. Het personaliteitsbeginsel in burgerlijk recht",
+        "B. Het territorialiteitsbeginsel van de wet",
+        "C. Het beginsel locus regit actum",
+        "D. Het universaliteitsbeginsel in strafrecht"
+      ],
+      "userAnswerText": "B. Het territorialiteitsbeginsel van de wet",
+      "correctAnswerText": "C. Het beginsel locus regit actum",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de algemene regel over de inwerkingtreding van een nieuwe wet wanneer de wetgever niets anders heeft bepaald?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. De wet treedt in werking op de dag van parlementaire goedkeuring",
+        "B. De wet treedt in werking tien dagen na publicatie in het Belgisch Staatsblad",
+        "C. De wet treedt in werking op de eerste dag van de derde maand na publicatie",
+        "D. De wet treedt in werking op een datum te bepalen door de Koning"
+      ],
+      "userAnswerText": "B. De wet treedt in werking tien dagen na publicatie in het Belgisch Staatsblad",
+      "correctAnswerText": "B. De wet treedt in werking tien dagen na publicatie in het Belgisch Staatsblad",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Hoe wordt de toepassing van een nieuwe wet op feiten die volledig in het verleden liggen, volgens de cursus genoemd?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "A. Dit wordt onmiddellijke werking van de wet genoemd",
+        "B. Dit wordt eerbiedigende werking van de wet genoemd",
+        "C. Dit wordt retroactiviteit van de wet genoemd",
+        "D. Dit wordt interpretatieve werking van de wet genoemd"
+      ],
+      "userAnswerText": "C. Dit wordt retroactiviteit van de wet genoemd",
+      "correctAnswerText": "C. Dit wordt retroactiviteit van de wet genoemd",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat betekent onmiddellijke werking van een nieuwe wet volgens het leerstuk van intertemporeel recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. De wet geldt enkel voor feiten die volledig in de toekomst liggen",
+        "B. De wet geldt ook voor lopende feiten en toekomstige gevolgen",
+        "C. De wet geldt ook voor reeds volledig voltooide feiten in het verleden",
+        "D. De wet geldt enkel voor feiten die volledig onder de oude wet vallen"
+      ],
+      "userAnswerText": "B. De wet geldt ook voor lopende feiten en toekomstige gevolgen",
+      "correctAnswerText": "B. De wet geldt ook voor lopende feiten en toekomstige gevolgen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat wordt volgens de cursus verstaan onder eerbiedigende werking van een nieuwe wet?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "A. Toepassing van de nieuwe wet op alle feiten uit het verleden",
+        "B. Toepassing van de nieuwe wet op lopende feiten en toekomstige feiten",
+        "C. Toepassing van de nieuwe wet enkel op toekomstige feiten",
+        "D. Toepassing van de nieuwe wet op alle feiten behalve strafbare feiten"
+      ],
+      "userAnswerText": "A. Toepassing van de nieuwe wet op alle feiten uit het verleden",
+      "correctAnswerText": "C. Toepassing van de nieuwe wet enkel op toekomstige feiten",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Welke van de volgende stellingen geeft het basisbeginsel van art. 1.2, eerste lid BW correct weer?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "A. Een nieuwe wet heeft in beginsel geen terugwerkende kracht",
+        "B. Een nieuwe wet heeft in beginsel steeds terugwerkende kracht",
+        "C. Een nieuwe wet geldt enkel voor reeds voltooide rechtstoestanden",
+        "D. Een nieuwe wet geldt enkel na uitdrukkelijke overgangsbepaling"
+      ],
+      "userAnswerText": "A. Een nieuwe wet heeft in beginsel geen terugwerkende kracht",
+      "correctAnswerText": "A. Een nieuwe wet heeft in beginsel geen terugwerkende kracht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Welke uitzondering op het beginsel ‘geen terugwerkende kracht’ wordt uitdrukkelijk in het strafrecht aanvaard?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. Verplichte retroactiviteit van zwaardere strafwetten",
+        "B. Verplichte retroactiviteit van mildere strafwetten",
+        "C. Verplichte retroactiviteit van alle strafwetten",
+        "D. Verplichte retroactiviteit van strafprocesrecht"
+      ],
+      "userAnswerText": "B. Verplichte retroactiviteit van mildere strafwetten",
+      "correctAnswerText": "B. Verplichte retroactiviteit van mildere strafwetten",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is kenmerkend voor een interpretatieve wet volgens de cursus?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "B",
+      "options": [
+        "A. Zij schept volledig nieuwe rechten en verplichtingen",
+        "B. Zij legt een onduidelijke wet uit en werkt inherent terug",
+        "C. Zij is altijd gunstiger dan de vroegere wetgeving",
+        "D. Zij wijzigt uitsluitend de rechterlijke organisatie"
+      ],
+      "userAnswerText": null,
+      "correctAnswerText": "B. Zij legt een onduidelijke wet uit en werkt inherent terug",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke regel geldt volgens art. 1.2, derde lid BW in principe voor de toepassing van een nieuwe wet op lopende contracten?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "A. De nieuwe wet geldt automatisch voor alle lopende contracten",
+        "B. De oude wet blijft gelden voor onder haar gesloten contracten",
+        "C. De partijen mogen vrij kiezen welke wet zij toepassen",
+        "D. De Koning bepaalt per contract welke wet toepasselijk is"
+      ],
+      "userAnswerText": "A. De nieuwe wet geldt automatisch voor alle lopende contracten",
+      "correctAnswerText": "B. De oude wet blijft gelden voor onder haar gesloten contracten",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat moet men volgens de cursus steeds eerst nagaan bij de toepassing van een nieuwe wet in de tijd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "A. Of de wet reeds door de Koning is bekrachtigd",
+        "B. Of er een overgangs- of inwerkingtredingsbepaling bestaat",
+        "C. Of de wet van dwingend of aanvullend recht is",
+        "D. Of de oude wet nog in het Staatsblad vermeld staat"
+      ],
+      "userAnswerText": "B. Of er een overgangs- of inwerkingtredingsbepaling bestaat",
+      "correctAnswerText": "B. Of er een overgangs- of inwerkingtredingsbepaling bestaat",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is volgens het territorialiteitsbeginsel de hoofdregel over de toepassing van de Belgische wet in de ruimte?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welk beginsel drukt de regel uit dat een rechtshandeling in vorm geldig is wanneer zij beantwoordt aan de vormvereisten van de plaats waar zij is gesteld (art. 27, lid 2 WIPR)?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de algemene regel over de inwerkingtreding van een nieuwe wet wanneer de wetgever niets anders heeft bepaald?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de toepassing van een nieuwe wet op feiten die volledig in het verleden liggen, volgens de cursus genoemd?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent onmiddellijke werking van een nieuwe wet volgens het leerstuk van intertemporeel recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt volgens de cursus verstaan onder eerbiedigende werking van een nieuwe wet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke van de volgende stellingen geeft het basisbeginsel van art. 1.2, eerste lid BW correct weer?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitzondering op het beginsel ‘geen terugwerkende kracht’ wordt uitdrukkelijk in het strafrecht aanvaard?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is kenmerkend voor een interpretatieve wet volgens de cursus?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke regel geldt volgens art. 1.2, derde lid BW in principe voor de toepassing van een nieuwe wet op lopende contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat moet men volgens de cursus steeds eerst nagaan bij de toepassing van een nieuwe wet in de tijd?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1767002757261",
+      "score": 100,
+      "correct": true
+    }
+  ]
+}
