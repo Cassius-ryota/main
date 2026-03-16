@@ -95,6 +95,61 @@
       "question_id": null,
       "module_id": "mod_1767022280230",
       "saved_at": "2025-12-29T16:04:31.948Z"
+    },
+    {
+      "id": "term_1772543862928",
+      "term": "subsidiariteitsbeginsel",
+      "explanation": "",
+      "example": "",
+      "folder_id": null,
+      "context": "Wat is de betekenis van het subsidiariteitsbeginsel?",
+      "question_id": null,
+      "module_id": "mod_1772543215598",
+      "saved_at": "2026-03-03T13:17:42.928Z"
+    },
+    {
+      "id": "term_1772543862942",
+      "term": "gelaagde rechtsorde",
+      "explanation": "",
+      "example": "",
+      "folder_id": null,
+      "context": "Wat wordt verstaan onder de term 'gelaagde rechtsorde'?",
+      "question_id": null,
+      "module_id": "mod_1772543215598",
+      "saved_at": "2026-03-03T13:17:42.942Z"
+    },
+    {
+      "id": "term_1772543862955",
+      "term": "confederatie",
+      "explanation": "",
+      "example": "",
+      "folder_id": null,
+      "context": "Wat is de basis van een confederatie?",
+      "question_id": null,
+      "module_id": "mod_1772543215598",
+      "saved_at": "2026-03-03T13:17:42.955Z"
+    },
+    {
+      "id": "term_1772544508154",
+      "term": "liberale grondrechtencatalogus'",
+      "explanation": "",
+      "example": "",
+      "folder_id": null,
+      "context": "Wat betekent 'liberale grondrechtencatalogus' in de Belgische Grondwet?",
+      "question_id": null,
+      "module_id": "mod_1772543220794",
+      "saved_at": "2026-03-03T13:28:28.154Z"
+    },
+    {
+      "id": "term_1772545911088",
+      "term": "subsidiariteitsbeginse",
+      "explanation": "",
+      "example": "",
+      "folder_id": null,
+      "context": "Wat zijn de implicaties van het subsidiariteitsbeginsel in een federale staat?",
+      "question_id": null,
+      "module_id": "mod_1772543215598",
+      "saved_at": "2026-03-03T13:51:51.088Z"
     }
   ]
 }

@@ -1,0 +1,450 @@
+{
+  "submitted_at": "2026-03-03T13:51:51.109Z",
+  "module_ids": [
+    "mod_1772543215598"
+  ],
+  "total_questions": 18,
+  "mcq_count": 18,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 78,
+  "open_avg_score": null,
+  "overall_score": 78,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de primaire functie van de grondwet in een democratische samenleving?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Beperking van de overheidsmacht",
+        "Garantie van individuele rechten",
+        "Democratische organisatie van de overheidsmacht",
+        "Vaststelling van economische richtlijnen"
+      ],
+      "userAnswerText": "Democratische organisatie van de overheidsmacht",
+      "correctAnswerText": "Democratische organisatie van de overheidsmacht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Hoe draagt de horizontale machtscheiding bij aan de democratie in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Door de uitvoerende macht absolute controle te geven",
+        "Door de wetgevende, uitvoerende en rechterlijke macht van elkaar te scheiden",
+        "Door de burger directe invloed op de uitvoerende macht te geven",
+        "Door politieke partijen meer macht te geven"
+      ],
+      "userAnswerText": "Door de wetgevende, uitvoerende en rechterlijke macht van elkaar te scheiden",
+      "correctAnswerText": "Door de wetgevende, uitvoerende en rechterlijke macht van elkaar te scheiden",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Welke van de volgende uitspraken over de Belgische grondwet is correct?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De grondwet is een statische tekst die nooit wijzigt.",
+        "De grondwet garandeert alleen de rechten van de meerderjarige inwoners.",
+        "De grondwet speelt een cruciale rol in de bescherming van fundamentele rechten.",
+        "De grondwet kan enkel door de koning worden gewijzigd."
+      ],
+      "userAnswerText": "De grondwet speelt een cruciale rol in de bescherming van fundamentele rechten.",
+      "correctAnswerText": "De grondwet speelt een cruciale rol in de bescherming van fundamentele rechten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat wordt bedoeld met de term 'checks and balances' in het kader van de Belgische grondwet?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De controlemechanismen die ervoor zorgen dat de machten elkaar in balans houden.",
+        "De rechten van de minderheid binnen de meerderheid.",
+        "De mogelijkheid voor burgers om wetten te schorsen.",
+        "De manier waarop verkiezingen worden georganiseerd."
+      ],
+      "userAnswerText": "De controlemechanismen die ervoor zorgen dat de machten elkaar in balans houden.",
+      "correctAnswerText": "De controlemechanismen die ervoor zorgen dat de machten elkaar in balans houden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "In hoeverre is de rechtspraak in België verantwoordelijk voor de bescherming van de grondrechten?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Alleen de wetgevende macht is verantwoordelijk voor de bescherming van grondrechten.",
+        "De rechtspraak speelt een cruciale rol door wetten te toetsen aan de grondwet.",
+        "Rechters hebben geen invloed op de bescherming van grondrechten.",
+        "De bescherming van grondrechten is enkel een taak van de uitvoerende macht."
+      ],
+      "userAnswerText": "Alleen de wetgevende macht is verantwoordelijk voor de bescherming van grondrechten.",
+      "correctAnswerText": "De rechtspraak speelt een cruciale rol door wetten te toetsen aan de grondwet.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is een belangrijk kenmerk van een federale staat zoals België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De soevereiniteit ligt volledig bij de federale overheid.",
+        "Er is een verdeling van bevoegdheden tussen federale en deelstaten.",
+        "Alle deelstaten hebben dezelfde wetgeving.",
+        "De deelstaten zijn volledig onafhankelijk van de federale overheid."
+      ],
+      "userAnswerText": "Er is een verdeling van bevoegdheden tussen federale en deelstaten.",
+      "correctAnswerText": "Er is een verdeling van bevoegdheden tussen federale en deelstaten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Waarom is de scheiding der machten belangrijk in het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "Het zorgt ervoor dat de wetgeving sneller kan worden aangenomen.",
+        "Het voorkomt machtsmisbruik door de overheid.",
+        "Het vereenvoudigt de besluitvorming binnen de overheid.",
+        "Het maakt het mogelijk dat de bevolking direct invloed heeft op de wetgeving."
+      ],
+      "userAnswerText": "Het maakt het mogelijk dat de bevolking direct invloed heeft op de wetgeving.",
+      "correctAnswerText": "Het voorkomt machtsmisbruik door de overheid.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat zijn de implicaties van het subsidiariteitsbeginsel in een federale staat?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Besluiten moeten op het hoogste niveau worden genomen.",
+        "Bevoegdheden worden zoveel mogelijk op lokaal niveau uitgeoefend.",
+        "Er is geen ruimte voor regionale autonomie.",
+        "Alle beslissingen worden altijd genomen door de federale overheid."
+      ],
+      "userAnswerText": "Bevoegdheden worden zoveel mogelijk op lokaal niveau uitgeoefend.",
+      "correctAnswerText": "Bevoegdheden worden zoveel mogelijk op lokaal niveau uitgeoefend.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Welke uitspraak weerspiegelt het idee van 'volkssoevereiniteit' het beste?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De koning heeft het recht om de grondwet te wijzigen.",
+        "De bevolking moet instemmen met de wetten die hen regeren.",
+        "De rechters bepalen wat de grondwet betekent.",
+        "Politieke partijen zijn verantwoordelijk voor de wetgeving."
+      ],
+      "userAnswerText": "De bevolking moet instemmen met de wetten die hen regeren.",
+      "correctAnswerText": "De bevolking moet instemmen met de wetten die hen regeren.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke functie heeft de grondwet in materiële zin?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het is een document dat alleen juridische regels vastlegt.",
+        "Het biedt een kader voor de werking van de overheid en de bescherming van rechten.",
+        "Het is enkel een historische tekst zonder actuele betekenis.",
+        "Het legt geen beperkingen op aan de overheid."
+      ],
+      "userAnswerText": "Het biedt een kader voor de werking van de overheid en de bescherming van rechten.",
+      "correctAnswerText": "Het biedt een kader voor de werking van de overheid en de bescherming van rechten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is de betekenis van 'procedurele democratie' in het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De nadruk ligt op verkiezingen en stemprocedures.",
+        "Het verwijst naar de bescherming van individuele rechten.",
+        "Het is een vorm van directe democratie.",
+        "Het impliceert dat de meerderheid altijd beslist."
+      ],
+      "userAnswerText": "De nadruk ligt op verkiezingen en stemprocedures.",
+      "correctAnswerText": "De nadruk ligt op verkiezingen en stemprocedures.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is volgens de Belgische grondwet de rol van de rechterlijke macht?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "De rechterlijke macht controleert de wetgevende macht.",
+        "De rechterlijke macht is verantwoordelijk voor de uitvoering van wetten.",
+        "De rechterlijke macht heeft geen invloed op de grondwet.",
+        "De rechterlijke macht bepaalt de inhoud van de wetgeving."
+      ],
+      "userAnswerText": "De rechterlijke macht bepaalt de inhoud van de wetgeving.",
+      "correctAnswerText": "De rechterlijke macht controleert de wetgevende macht.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Waarom is de 'Bill of Rights' van 1689 relevant voor het Belgisch grondwettelijk recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het was de eerste geschreven grondwet ter wereld.",
+        "Het inspireerde latere grondwettelijke documenten over rechten.",
+        "Het is het fundament van de Belgische grondwet.",
+        "Het heeft geen invloed gehad op het Belgisch recht."
+      ],
+      "userAnswerText": "Het inspireerde latere grondwettelijke documenten over rechten.",
+      "correctAnswerText": "Het inspireerde latere grondwettelijke documenten over rechten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Welke uitspraak over de Trias Politica is waar?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "Alle drie de machten zijn volledig onafhankelijk van elkaar.",
+        "De uitvoerende macht heeft de meeste macht.",
+        "De wetgevende macht mag nooit wetten wijzigen.",
+        "De rechterlijke macht mag geen invloed uitoefenen op de wetgeving."
+      ],
+      "userAnswerText": "De rechterlijke macht mag geen invloed uitoefenen op de wetgeving.",
+      "correctAnswerText": "Alle drie de machten zijn volledig onafhankelijk van elkaar.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat betekent 'gelaagde rechtsorde' in de context van het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Er zijn verschillende niveaus van wetten die elkaar aanvullen.",
+        "De grondwet is de enige relevante wet.",
+        "Alle wetten zijn gelijkwaardig aan elkaar.",
+        "Er is geen verschil tussen lokale en nationale wetten."
+      ],
+      "userAnswerText": "Er zijn verschillende niveaus van wetten die elkaar aanvullen.",
+      "correctAnswerText": "Er zijn verschillende niveaus van wetten die elkaar aanvullen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Wat is de rol van de grondwet in de context van de Europese Unie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het heeft geen invloed op de nationale wetgeving.",
+        "Het beïnvloedt de interne regelgeving van de lidstaten.",
+        "Het is een verouderd document zonder betekenis.",
+        "Het is enkel een richtlijn voor lidstaten."
+      ],
+      "userAnswerText": "Het beïnvloedt de interne regelgeving van de lidstaten.",
+      "correctAnswerText": "Het beïnvloedt de interne regelgeving van de lidstaten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Wat is de betekenis van 'collectieve vrijheid' in het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De vrijheid van individuen om hun rechten te beschermen.",
+        "De rechten en vrijheden van een groep als geheel.",
+        "De vrijheid van de overheid om wetten te maken.",
+        "De beperking van rechten door de meerderheid."
+      ],
+      "userAnswerText": "De rechten en vrijheden van een groep als geheel.",
+      "correctAnswerText": "De rechten en vrijheden van een groep als geheel.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Wat is de belangrijkste reden voor de invoering van de grondwet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Om de macht van de monarchie te versterken.",
+        "Om een democratische en rechtvaardige overheid te waarborgen.",
+        "Om economische doeleinden te bevorderen.",
+        "Om de rechtsorde te verzwakken."
+      ],
+      "userAnswerText": "Om een democratische en rechtvaardige overheid te waarborgen.",
+      "correctAnswerText": "Om een democratische en rechtvaardige overheid te waarborgen.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de primaire functie van de grondwet in een democratische samenleving?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe draagt de horizontale machtscheiding bij aan de democratie in België?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende uitspraken over de Belgische grondwet is correct?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met de term 'checks and balances' in het kader van de Belgische grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "In hoeverre is de rechtspraak in België verantwoordelijk voor de bescherming van de grondrechten?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van een federale staat zoals België?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Waarom is de scheiding der machten belangrijk in het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat zijn de implicaties van het subsidiariteitsbeginsel in een federale staat?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitspraak weerspiegelt het idee van 'volkssoevereiniteit' het beste?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke functie heeft de grondwet in materiële zin?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'procedurele democratie' in het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is volgens de Belgische grondwet de rol van de rechterlijke macht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Waarom is de 'Bill of Rights' van 1689 relevant voor het Belgisch grondwettelijk recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitspraak over de Trias Politica is waar?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat betekent 'gelaagde rechtsorde' in de context van het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de grondwet in de context van de Europese Unie?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'collectieve vrijheid' in het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de belangrijkste reden voor de invoering van de grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

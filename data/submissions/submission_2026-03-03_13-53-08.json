@@ -1,0 +1,42 @@
+{
+  "submitted_at": "2026-03-03T13:53:08.420Z",
+  "module_ids": [
+    "mod_1772543215598"
+  ],
+  "total_questions": 1,
+  "mcq_count": 0,
+  "open_count": 1,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 75,
+  "overall_score": 75,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de twee belangrijkste functies van de grondwet volgens het Belgisch recht?",
+      "type": "open",
+      "userAnswer": null,
+      "score": 75,
+      "feedback": "Je hebt de twee belangrijkste functies van de grondwet goed benoemd, maar het zou nuttig zijn om specifieker te zijn over de inhoud van deze functies. De bescherming van de fundamentele rechten en de organisatie van de staat zijn cruciale elementen die je had kunnen benadrukken.",
+      "key_points_covered": [
+        "bescherming van fundamentele rechten",
+        "organisatie van de staat"
+      ],
+      "key_points_missed": [
+        "de rol van de grondwet als hoogste rechtsnorm",
+        "de functie van de grondwet in de democratische rechtsstaat"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de twee belangrijkste functies van de grondwet volgens het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

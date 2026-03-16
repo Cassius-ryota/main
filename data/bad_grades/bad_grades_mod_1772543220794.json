@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-03-03T14:13:44.626Z",
+  "last_updated": "2026-03-03T14:13:44.626Z",
+  "module_id": "mod_1772543220794",
+  "total_count": 5,
+  "questions": [
+    {
+      "question": "Wat is de betekenis van de soevereiniteit volgens artikel 33 van de Belgische Grondwet?",
+      "type": "mcq",
+      "user_answer": "C",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:13:44.626Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Wat houdt de 'grendelgrondwet' in binnen de Belgische context?",
+      "type": "mcq",
+      "user_answer": "A",
+      "correct_answer": "C",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:13:44.626Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Welke van de volgende artikelen betreft de onafhankelijkheid van de rechterlijke macht?",
+      "type": "mcq",
+      "user_answer": "A",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:13:44.626Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Wat is het doel van artikel 288 VWEU?",
+      "type": "mcq",
+      "user_answer": "C",
+      "correct_answer": "A",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:13:44.626Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Wat zijn de belangrijkste kenmerken van de Belgische publiekrechtelijke bronnen?",
+      "type": "mcq",
+      "user_answer": "C",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:13:44.626Z",
+      "regeneration_attempts": 0
+    }
+  ]
+}

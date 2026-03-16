@@ -26,23 +26,60 @@ const openai = new OpenAI({
  */
 async function extractTextFromPPT(filePath) {
     try {
-        console.log(`Extracting text from PowerPoint file: ${filePath}`);
+        console.log(`[PPT] Extracting text from PowerPoint file: ${filePath}`);
         
         // officeParser returns a promise that resolves to the extracted text
         const extractedText = await officeParser.parseOfficeAsync(filePath);
         
         if (!extractedText || extractedText.trim().length === 0) {
-            console.warn(`No text content found in file: ${filePath}`);
+            console.warn(`[PPT] No text content found in file: ${filePath}`);
             return "No text content could be extracted from this PowerPoint file.";
         }
         
-        console.log(`Successfully extracted ${extractedText.length} characters from PowerPoint`);
+        console.log(`[PPT] Successfully extracted ${extractedText.length} characters from PowerPoint`);
         return extractedText;
         
     } catch (error) {
-        console.error("Error extracting text from PowerPoint:", error);
+        console.error("[PPT] Error extracting text from PowerPoint:", {
+            name: error.name,
+            message: error.message,
+            filePath: filePath
+        });
         throw new Error(`Failed to parse PowerPoint file: ${error.message}`);
     }
+}
+
+/**
+ * Detect the language of the content
+ * @param {string} content - Text content to analyze
+ * @returns {string} - Detected language code (en, nl, fr, es, etc.) or 'en' as default
+ */
+function detectLanguage(content) {
+    if (!content) return "en";
+    
+    const text = content.substring(0, 500); // Check first 500 chars
+    
+    // Dutch/Flemish patterns
+    if (/\b(de|het|een|aan|met|voor|zijn|hebben|maar|niet|worden|wie|wat|hoe)\b/gi.test(text)) {
+        return "nl"; // Dutch/Flemish
+    }
+    
+    // French patterns
+    if (/\b(le|la|les|un|une|de|et|ou|mais|où|qui|quoi|comment|être|avoir)\b/gi.test(text)) {
+        return "fr"; // French
+    }
+    
+    // Spanish patterns
+    if (/\b(el|la|los|las|un|una|de|y|o|pero|donde|quien|que|como|está|son)\b/gi.test(text)) {
+        return "es"; // Spanish
+    }
+    
+    // German patterns
+    if (/\b(der|die|das|ein|eine|und|oder|aber|nicht|werden|haben|sein)\b/gi.test(text)) {
+        return "de"; // German
+    }
+    
+    return "en"; // Default to English
 }
 
 /**
@@ -61,74 +98,108 @@ export async function generateQuestions(moduleContent, options = {}) {
         count = 5
     } = options;
 
+    // Detect the language of the content
+    const detectedLanguage = detectLanguage(moduleContent);
+    let languageInstruction = "";
+    
+    if (detectedLanguage === "nl") {
+        languageInstruction = "\n\n⚠️ CRITICAL: Generate all questions EXCLUSIVELY in Dutch/Flemish language. Every question, option, and explanation must be in Dutch/Flemish - NOT English. The content is in Dutch/Flemish, so questions must match.";
+    } else if (detectedLanguage === "fr") {
+        languageInstruction = "\n\n⚠️ CRITICAL: Generate all questions EXCLUSIVELY in French language. Every question, option, and explanation must be in French - NOT English. The content is in French, so questions must match.";
+    } else if (detectedLanguage === "de") {
+        languageInstruction = "\n\n⚠️ CRITICAL: Generate all questions EXCLUSIVELY in German language. Every question, option, and explanation must be in German - NOT English. The content is in German, so questions must match.";
+    } else if (detectedLanguage === "es") {
+        languageInstruction = "\n\n⚠️ CRITICAL: Generate all questions EXCLUSIVELY in Spanish language. Every question, option, and explanation must be in Spanish - NOT English. The content is in Spanish, so questions must match.";
+    } else {
+        languageInstruction = "\n\n⚠️ CRITICAL: Generate all questions EXCLUSIVELY in English language.";
+    }
+
     // Build the prompt based on question type and difficulty
-    const systemPrompt = `You are a expert educational assessment designer. Implicitly based on the taxnomy of bloom, generate exam questions (low-level or high-level) based on the provided learning material.`;
+    const systemPrompt = `You are an expert educational assessment designer and legal educator. All questions and grading must use and refer to Belgian law (Belgisch recht) where legal context, examples, or statutory interpretation is relevant. Implicitly base difficulty on Bloom's taxonomy and generate exam questions (low-level or high-level) from the provided learning material.${languageInstruction}`;
 
     let userPrompt = `Based on the following learning material, generate ${count} ${questionType} questions`;
 
     if (difficulty === "low") {
         userPrompt += ` that test recall and understanding (low-level).`;
     } else if (difficulty === "high") {
-        userPrompt += ` that requires analysis, synthesis, or evaluation (high-level).`;
+        userPrompt += ` that requires analysis, synthesis, or evaluation (high-level). For HIGH-level questions, assign Bloom levels 3-4 (apply/analyze).`;
     } else {
         userPrompt += ` with a mix of difficulty levels (low-level: recall and understanding, and high-level - analysis, synthesis, or evaluation).`;
     }
+    
+    // Add language emphasis
+    userPrompt += languageInstruction;
 
     if (questionType === "mcq") {
         userPrompt += `\n\nFor each question, do the following:
 1. Generate a question text.
-2. Create four plausible answer options labeled A, B, C, and D.
+2. Determine the correct answer letter by randomly sampling from {A,B,C,D} with hard constraints that (a) it differs from the previous two questions’ correct letters and (b) in every consecutive block of 8 questions each letter A, B, C, and D appears exactly twice, including D.
 3. Normalise the length of all options to be similar.
-5.Return the output strictly in the following JSON format:
-[
-  {
-    "question": "",
-    "options": ["", "", "", ""],
-    "correct_answer": "" (A|B|C|D),
-    "topic": "",
-    "cognitive_level": "high|low",
-    "question_type": "mcq"
-  }
-]`;
-    } else if (questionType === "open") {
-        userPrompt += `\n\nFor each question, provide:
-1. The question (exclusively and maximum 2 sentences)
-2. A topic/category label (the concept being tested)
-3. The cognitive level (high or low)
-Note: If question difficulty is on high, ensure that the answer for open question type is a maximum of 3 sentences.
+4. Return the output strictly as a JSON object:
+{
+  "questions": [
+    {
+      "question": "",
+      "options": ["", "", "", ""],
+      "correct_answer": "" (A|B|C|D),
+      "topic": "",
+      "cognitive_level": "high|low",
+      "bloom_level": 2|3|4,
+      "question_type": "mcq"
+    }
+  ]
+}`;
+        } else if (questionType === "open") {
+                userPrompt += `\n\nFor each question, provide:
+1. The question (exclusively and maximum 2 sentences).
+2. A topic/category label (the concept being tested).
+3. The cognitive level as either "high" or "low" and include a numeric "bloom_level": for LOW questions use 2 or 3; for HIGH questions use 3 or 4.
+Note: Low-level open questions must be Bloom level 2-3 and should test recall/understanding only. High-level open questions must be Bloom level 3-4 and should require application/analysis.
 
-Strictly use the JSON array:
-[
-  {
-    "question": "...",
-    "topic": "...",
-    "cognitive_level": "high|low",
-    "question_type": "open"
-  }
-]`;
+Return as a JSON object:
+{
+  "questions": [
+    {
+      "question": "...",
+      "topic": "...",
+      "cognitive_level": "high|low",
+      "bloom_level": 2|3|4,
+      "question_type": "open"
+    }
+  ]
+}`;
     } else if (questionType === "essay") {
         userPrompt += `\n\nFor each question, provide:
 1. The essay prompt of max 3 sentences.
 2. A topic/category label
 3. Suggested word count range
 
-Stricly use the JSON array:
-[
-  {
-    "question": "...",
-    "topic": "...",
-    "word_count": "100-500",
-    "cognitive_level": "high",
-    "question_type": "essay"
-  }
-]`;
+Return as a JSON object:
+{
+  "questions": [
+    {
+      "question": "...",
+      "topic": "...",
+      "word_count": "100-500",
+      "cognitive_level": "high",
+      "question_type": "essay"
     }
+  ]
+}`;
+    }
+
+    // Append a clear instruction to always prefer Belgian law context when applicable
+    userPrompt += `\n\nImportant: Where the learning material relates to legal, regulatory, or jurisdiction-specific matters, frame questions and answers according to Belgian law (Belgisch recht). If the material is general, prefer Belgian examples or indicate when the content is jurisdiction-neutral.`;
 
     userPrompt += `\n\nLearning Material:\n${moduleContent}`;
 
     try {
+        console.log("[LLM] Calling OpenAI API with model:", "gpt-4o-mini");
+        console.log("[LLM] Detected language:", detectedLanguage);
+        console.log("[LLM] Question type:", questionType, "Difficulty:", difficulty, "Count:", count);
+        
         const completion = await openai.chat.completions.create({
-            model: "gpt-5.1", // Change to desired model
+            model: "gpt-4o-mini",
             messages: [
                 { role: "system", content: systemPrompt },
                 { role: "user", content: userPrompt }
@@ -138,18 +209,27 @@ Stricly use the JSON array:
             max_completion_tokens: 5000
         });
 
+        console.log("[LLM] OpenAI API response received, parsing...");
         const responseText = completion.choices[0].message.content;
+        console.log("[LLM] Response text length:", responseText?.length);
+
         const parsedResponse = JSON.parse(responseText);
+        console.log("[LLM] JSON parsed successfully");
 
         // Handle different response formats (array or object with questions property)
         const questions = Array.isArray(parsedResponse) 
             ? parsedResponse 
             : parsedResponse.questions || [];
 
+        console.log("[LLM] Extracted questions count:", questions.length);
         return questions;
 
     } catch (error) {
-        console.error("Error generating questions with OpenAI:", error.message);
+        console.error("[LLM] Error generating questions:", {
+            name: error.name,
+            message: error.message,
+            type: error.type || 'unknown'
+        });
         throw new Error(`Failed to generate questions: ${error.message}`);
     }
 }
@@ -162,16 +242,25 @@ Stricly use the JSON array:
  */
 export async function processModuleAndGenerateQuestions(filePath, options = {}) {
     try {
+        console.log("[PROCESS] Starting module processing:", { 
+            filePath, 
+            options 
+        });
+
         // Extract text from the PowerPoint file
         const moduleContent = await extractTextFromPPT(filePath);
 
         // Generate questions using OpenAI
         const questions = await generateQuestions(moduleContent, options);
 
+        console.log("[PROCESS] Module processing complete, generated", questions.length, "questions");
         return questions;
 
     } catch (error) {
-        console.error("Error processing module:", error);
+        console.error("[PROCESS] Error processing module:", {
+            name: error.name,
+            message: error.message
+        });
         throw error;
     }
 }
@@ -186,26 +275,26 @@ export async function processModuleAndGenerateQuestions(filePath, options = {}) 
  */
 export async function gradeEssayQuestion(question, userAnswer, topic = "", wordCount = "") {
     try {
-        const prompt = `You are an expert essay grader and educator. Grade the following essay answer comprehensively.
+        const prompt = `You are an expert essay grader and educator. Grade the following essay answer comprehensively. When the essay concerns legal or regulatory topics, evaluate correctness against Belgian law (Belgisch recht) and cite applicable legal principles or statutes where relevant. If the essay is jurisdiction-neutral, note that explicitly.
 
-Essay Prompt: ${question}
-${topic ? `Topic: ${topic}` : ''}
-${wordCount ? `Expected Length: ${wordCount} words` : ''}
+    Essay Prompt: ${question}
+    ${topic ? `Topic: ${topic}` : ''}
+    ${wordCount ? `Expected Length: ${wordCount} words` : ''}
 
-Student's Essay: ${userAnswer}
+    Student's Essay: ${userAnswer}
 
-Provide your grading as JSON with:
-- score: number from 0-100 representing overall quality
-- feedback: detailed feedback (4-5 sentences) covering content quality, structure, and clarity
-- strengths: array of 2-3 specific strengths in the essay
-- areas_for_improvement: array of 2-3 specific areas that could be improved
-- content_coverage: brief assessment of how well the essay addresses the prompt
-- writing_quality: brief assessment of organization, clarity, and coherence
+    Provide your grading as JSON with:
+    - score: number from 0-100 representing overall quality
+    - feedback: detailed feedback (4-5 sentences) covering content quality, structure, and clarity
+    - strengths: array of 2-3 specific strengths in the essay
+    - areas_for_improvement: array of 2-3 specific areas that could be improved
+    - content_coverage: brief assessment of how well the essay addresses the prompt
+    - writing_quality: brief assessment of organization, clarity, and coherence
 
-Be thorough and constructive. Consider argument quality, evidence, structure, and writing clarity.`;
+    When applicable, include an additional property "legal_references" which is an array of short citations or descriptions of Belgian law principles, statutes, or case-law that support the grading judgement. Be thorough and constructive. Consider argument quality, evidence, structure, and writing clarity.`;
 
         const response = await openai.chat.completions.create({
-            model: "gpt-5.1",
+            model: "gpt-4o-mini",
             messages: [
                 {
                     role: "system",
@@ -237,29 +326,27 @@ Be thorough and constructive. Consider argument quality, evidence, structure, an
  * @param {string} topic - The topic/concept being tested (optional)
  * @returns {Promise<Object>} Grading result with score and feedback
  */
-export async function gradeOpenQuestion(question, userAnswer, topic = "") {
+export async function gradeOpenQuestion(question, userAnswer, topic = "", bloomLevelOrCognitive = null) {
     try {
-        const prompt = `You are an expert grader for exam questions. Grade the following open question answer concisely.
+        // If bloomLevelOrCognitive is a number between 1 and 3, treat as low-level and apply lenient rubric
+        let gradingInstructions = `You are an expert grader for exam questions. Grade the following open question answer concisely. When the question concerns legal topics, grade against Belgian law (Belgisch recht) and include relevant Belgian legal principles or statutory references where they inform correctness.`;
 
-Question: ${question}
-${topic ? `Topic: ${topic}` : ''}
+        if (typeof bloomLevelOrCognitive === 'number' && bloomLevelOrCognitive >= 1 && bloomLevelOrCognitive <= 3) {
+            gradingInstructions += ` This is a LOW-level question (Bloom level ${bloomLevelOrCognitive}). Use a lenient grading rubric appropriate for Bloom levels 1-3: give partial credit for answers that capture the main idea or any correct key terms, do not penalize minor omissions, and prefer higher baseline scores for partially complete answers.`;
+        } else if (String(bloomLevelOrCognitive).toLowerCase() === 'low') {
+            gradingInstructions += ` This is a LOW-level question (Bloom level 1-3). Use a lenient grading rubric appropriate for recall/understanding.`;
+        } else {
+            gradingInstructions += ` Use a normal, thorough grading rubric suitable for higher-level open questions.`;
+        }
 
-Student's Answer: ${userAnswer}
-
-Provide your grading as JSON with:
-- score: number from 0-100 representing percentage correctness
-- feedback: brief feedback (2-3 sentences) explaining what was correct/incorrect
-- key_points_covered: array of key points the student successfully addressed
-- key_points_missed: array of important points the student missed
-
-Be fair but thorough.`;
+        const prompt = `${gradingInstructions}\n\nQuestion: ${question}\n${topic ? `Topic: ${topic}` : ''}\n\nStudent's Answer: ${userAnswer}\n\nProvide your grading as JSON with:\n- score: number from 0-100 representing percentage correctness\n- feedback: brief feedback (2-3 sentences) explaining what was correct/incorrect\n- key_points_covered: array of key points the student successfully addressed\n- key_points_missed: array of important points the student missed\n\nBe fair and constructive.`;
 
         const response = await openai.chat.completions.create({
-            model: "gpt-5.1",
+            model: "gpt-4o-mini",
             messages: [
                 {
                     role: "system",
-                    content: "You are an university professor grading exams. Provide constructive, fair grading with specific feedback."
+                    content: "You are an university professor grading exams. Provide constructive, fair grading with specific feedback. Be aware of instructions about low-level leniency in the user message."
                 },
                 {
                     role: "user",

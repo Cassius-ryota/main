@@ -3,12 +3,14 @@ import cors from "cors";
 import multer from "multer";
 import path from "path";
 import fs from "fs/promises";
+import fsSync from "fs";
 import { fileURLToPath } from "url";
 import { addModule, getModules, deleteModule, getModulesByFolder, updateModule } from "./modulesRepo.js";
 import { processModuleAndGenerateQuestions, gradeOpenQuestion, gradeEssayQuestion } from "./llm.js";
 import { saveGeneratedQuestions, getSavedQuestionFiles, loadQuestions } from "./questionsRepo.js";
 import { saveSubmission, getAllSubmissions, loadSubmission, getModuleAnalytics, getAllModulesAnalytics, deleteSubmissionsByModule } from "./submissionsRepo.js";
-import { addTerm, getTerms, deleteTerm } from "./termsRepo.js";
+import { saveBadQuestions, getBadQuestionsForModule, getBadQuestion, incrementRegenerationAttempts, removeBadQuestion, getAllBadQuestions, deleteBadGradesForModule } from "./badGradesRepo.js";
+import { addTerm, getTerms, deleteTerm, getTermsByFolder, updateTerm } from "./termsRepo.js";
 import { 
     addFolder, 
     getFolders, 
@@ -47,6 +49,11 @@ app.get("/", (req, res) => {
 // ========================
 const uploadDir = path.join(__dirname, "..", "data", "uploads");
 
+// Ensure upload directory exists (synchronous to avoid top-level await)
+if (!fsSync.existsSync(uploadDir)) {
+    fsSync.mkdirSync(uploadDir, { recursive: true });
+}
+
 const storage = multer.diskStorage({
     destination: (req, file, cb) => {
         cb(null, uploadDir);
@@ -57,7 +64,24 @@ const storage = multer.diskStorage({
     }
 });
 
-const upload = multer({ storage });
+// Allowed extensions for uploads
+const allowedExts = new Set([
+    ".ppt", ".pptx", ".pptm", ".potx", ".pot", ".odp",
+    ".doc", ".docx", ".docm", ".rtf",
+    ".pdf",
+    ".xls", ".xlsx", ".xlsm", ".csv"
+]);
+
+function fileFilter(req, file, cb) {
+    const ext = path.extname(file.originalname).toLowerCase();
+    if (allowedExts.has(ext)) {
+        cb(null, true);
+    } else {
+        cb(new Error("Invalid file type: " + ext), false);
+    }
+}
+
+const upload = multer({ storage, fileFilter });
 
 // ========================
 //  ROUTES
@@ -143,7 +167,11 @@ app.delete("/api/modules/:moduleId", async (req, res) => {
         const deletedSubmissions = await deleteSubmissionsByModule(moduleId);
         console.log(`Deleted ${deletedSubmissions} submissions for module ${moduleId}`);
         
-        res.json({ success: true, module: deletedModule, deletedSubmissions });
+        // Delete all bad grades related to this module
+        const badGradesDeleted = await deleteBadGradesForModule(moduleId);
+        console.log(`Deleted bad grades for module ${moduleId}`);
+        
+        res.json({ success: true, module: deletedModule, deletedSubmissions, badGradesDeleted });
     } catch (err) {
         console.error("Error in DELETE /api/modules:", err);
         res.status(500).json({ error: "Failed to delete module" });
@@ -528,10 +556,12 @@ app.post("/api/submissions/grade", async (req, res) => {
                 });
             } else if (question.question_type === "open") {
                 // Grade open question with AI
+                const bloomOrCognitive = question.bloom_level ? Number(question.bloom_level) : (question.cognitive_level === 'low' ? 'low' : null);
                 const grading = await gradeOpenQuestion(
                     question.question,
                     answer.userAnswer || "",
-                    question.topic
+                    question.topic,
+                    bloomOrCognitive
                 );
 
                 openScores.push(grading.score);
@@ -620,6 +650,41 @@ app.post("/api/submissions/save", async (req, res) => {
             return res.status(400).json({ error: "Results and summary are required" });
         }
 
+        // Extract bad questions
+        // For MCQ: capture if wrong (isCorrect = false)
+        // For Open/Essay: capture if score < 70
+        const badQuestions = [];
+        for (const result of results) {
+            let isBad = false;
+            
+            if (result.type === "mcq") {
+                // MCQ: capture any wrong answer
+                isBad = result.isCorrect === false;
+            } else {
+                // Open/Essay: capture if score below 70%
+                isBad = result.score !== undefined && result.score < 70;
+            }
+            
+            if (isBad) {
+                // Find the original question to include more details
+                const originalQuestion = questions.find(q => q.question === result.questionText);
+                badQuestions.push({
+                    question: result.questionText,
+                    type: result.type,
+                    user_answer: result.userAnswer,
+                    correct_answer: result.correct_answer || result.correctAnswer,
+                    score: result.score,
+                    feedback: result.feedback || "",
+                    key_points_covered: result.key_points_covered || [],
+                    key_points_missed: result.key_points_missed || [],
+                    topic: originalQuestion?.topic || "unknown",
+                    cognitive_level: originalQuestion?.cognitive_level || "unknown",
+                    bloom_level: originalQuestion?.bloom_level || null,
+                    question_type: originalQuestion?.question_type || result.type
+                });
+            }
+        }
+
         // Save submission
         const submission = {
             module_ids: moduleIds || [],
@@ -631,14 +696,25 @@ app.post("/api/submissions/save", async (req, res) => {
             open_avg_score: summary.open_avg_score,
             overall_score: summary.overall_score,
             results: results,
-            questions: questions || [] // Include question metadata for analytics
+            questions: questions || [], // Include question metadata for analytics
+            bad_questions_count: badQuestions.length
         };
 
         const filename = await saveSubmission(submission);
 
+        // Save bad questions if any exist
+        let badGradesFile = null;
+        if (badQuestions.length > 0 && moduleIds && moduleIds.length > 0) {
+            // Use the first module ID for bad grades grouping
+            const primaryModuleId = moduleIds[0];
+            badGradesFile = await saveBadQuestions(badQuestions, primaryModuleId);
+        }
+
         res.json({
             success: true,
-            saved_to: filename
+            saved_to: filename,
+            bad_questions_saved: badQuestions.length,
+            bad_grades_file: badGradesFile
         });
 
     } catch (err) {
@@ -674,6 +750,270 @@ app.get("/api/submissions/:filename", async (req, res) => {
         console.error("Error in GET /api/submissions/:filename:", err);
         res.status(500).json({ 
             error: "Failed to load submission",
+            details: err.message
+        });
+    }
+});
+
+// === POST /api/submissions/migrate-mcq-to-bad-grades - Migrate past wrong MCQs to bad grades ===
+app.post("/api/submissions/migrate-mcq-to-bad-grades", async (req, res) => {
+    try {
+        console.log("[MIGRATE] Starting MCQ migration to bad grades...");
+        
+        const allSubmissions = await getAllSubmissions();
+        let totalWrongMCQs = 0;
+        let migratedCount = 0;
+        
+        for (const subFile of allSubmissions) {
+            try {
+                const submission = await loadSubmission(subFile.filename);
+                const moduleId = submission.module_ids?.[0];
+                
+                if (!moduleId) {
+                    console.log(`[MIGRATE] Skipping submission ${subFile.filename} - no module ID`);
+                    continue;
+                }
+                
+                // Find wrong MCQ answers
+                const wrongMCQs = [];
+                if (submission.results) {
+                    for (const result of submission.results) {
+                        if (result.type === "mcq" && (result.score === 0 || result.correct === false)) {
+                            const originalQuestion = submission.questions?.find(q => q.question === result.questionText);
+                            wrongMCQs.push({
+                                question: result.questionText,
+                                type: "mcq",
+                                user_answer: result.userAnswer,
+                                correct_answer: result.correct_answer || result.correctAnswer,
+                                score: result.score || 0,
+                                feedback: result.feedback || "Wrong answer. Review the correct option.",
+                                key_points_covered: result.key_points_covered || [],
+                                key_points_missed: result.key_points_missed || [],
+                                topic: originalQuestion?.topic || "unknown",
+                                cognitive_level: originalQuestion?.cognitive_level || "unknown",
+                                bloom_level: originalQuestion?.bloom_level || null,
+                                question_type: "mcq"
+                            });
+                        }
+                    }
+                }
+                
+                if (wrongMCQs.length > 0) {
+                    totalWrongMCQs += wrongMCQs.length;
+                    
+                    // Save these bad questions
+                    await saveBadQuestions(wrongMCQs, moduleId);
+                    migratedCount++;
+                    console.log(`[MIGRATE] Migrated ${wrongMCQs.length} wrong MCQs from ${subFile.filename}`);
+                }
+            } catch (err) {
+                console.error(`[MIGRATE] Error processing ${subFile.filename}:`, err.message);
+            }
+        }
+        
+        console.log(`[MIGRATE] Complete! Migrated ${totalWrongMCQs} wrong MCQs from ${migratedCount} submissions`);
+        
+        res.json({
+            success: true,
+            message: `Migration complete! Found and added ${totalWrongMCQs} wrong MCQ answers from ${migratedCount} previous submissions to bad grades.`
+        });
+        
+    } catch (err) {
+        console.error("Error in migration:", err);
+        res.status(500).json({
+            error: "Migration failed",
+            details: err.message
+        });
+    }
+});
+
+// ========================
+//  BAD GRADES ENDPOINTS
+// ========================
+
+// === GET /api/bad-grades - Get all bad questions across all modules ===
+app.get("/api/bad-grades", async (req, res) => {
+    try {
+        const allBadQuestions = await getAllBadQuestions();
+        res.json({ bad_questions: allBadQuestions });
+    } catch (err) {
+        console.error("Error in GET /api/bad-grades:", err);
+        res.status(500).json({ 
+            error: "Failed to load bad questions",
+            details: err.message
+        });
+    }
+});
+
+// === GET /api/bad-grades/:moduleId - Get bad questions for a specific module ===
+app.get("/api/bad-grades/:moduleId", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const badGrades = await getBadQuestionsForModule(moduleId);
+
+        if (!badGrades) {
+            return res.json({
+                module_id: moduleId,
+                total_count: 0,
+                questions: []
+            });
+        }
+
+        res.json(badGrades);
+    } catch (err) {
+        console.error("Error in GET /api/bad-grades/:moduleId:", err);
+        res.status(500).json({ 
+            error: "Failed to load bad questions for module",
+            details: err.message
+        });
+    }
+});
+
+// === POST /api/bad-grades/:moduleId/regenerate - Regenerate a bad question ===
+app.post("/api/bad-grades/:moduleId/regenerate", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const { questionIndex } = req.body;
+
+        console.log("[REGENERATE] Starting regeneration for:", { moduleId, questionIndex });
+
+        if (questionIndex === undefined) {
+            console.error("[REGENERATE] Missing questionIndex in request body");
+            return res.status(400).json({ 
+                error: "questionIndex is required" 
+            });
+        }
+
+        // Get the bad question details
+        console.log("[REGENERATE] Getting bad question...");
+        const badQuestion = await getBadQuestion(moduleId, questionIndex);
+        console.log("[REGENERATE] Bad question found:", { 
+            type: badQuestion.question_type,
+            cognitive: badQuestion.cognitive_level,
+            attempts: badQuestion.regeneration_attempts 
+        });
+
+        // Get the module to extract fresh content
+        console.log("[REGENERATE] Getting module...");
+        const modules = await getModules();
+        const module = modules.find(m => m.id === moduleId);
+        
+        if (!module) {
+            console.error("[REGENERATE] Module not found:", moduleId);
+            return res.status(404).json({ error: "Module not found" });
+        }
+        console.log("[REGENERATE] Module found:", { 
+            title: module.title, 
+            path: module.stored_path 
+        });
+
+        // Build the absolute path
+        const absolutePath = path.join(__dirname, "..", module.stored_path);
+        console.log("[REGENERATE] Checking file:", absolutePath);
+        const fileExists = fsSync.existsSync(absolutePath);
+        console.log("[REGENERATE] File exists:", fileExists);
+
+        if (!fileExists) {
+            console.error("[REGENERATE] PowerPoint file not found at:", absolutePath);
+            return res.status(404).json({ 
+                error: "Module PowerPoint file not found",
+                details: absolutePath 
+            });
+        }
+
+        // Generate a new replacement question
+        console.log("[REGENERATE] Calling processModuleAndGenerateQuestions with options:", {
+            questionType: badQuestion.question_type,
+            difficulty: badQuestion.cognitive_level === "high" ? "high" : "low",
+            count: 1
+        });
+
+        const newQuestions = await processModuleAndGenerateQuestions(
+            absolutePath,
+            {
+                questionType: badQuestion.question_type,
+                difficulty: badQuestion.cognitive_level === "high" ? "high" : "low",
+                count: 1
+            }
+        );
+
+        console.log("[REGENERATE] OpenAI returned:", { 
+            count: newQuestions?.length || 0,
+            firstQuestion: newQuestions?.[0]?.question?.substring(0, 100) 
+        });
+
+        if (!newQuestions || newQuestions.length === 0) {
+            console.error("[REGENERATE] No questions generated or empty array");
+            return res.status(500).json({ error: "Failed to generate replacement question" });
+        }
+
+        // Increment regeneration attempts
+        console.log("[REGENERATE] Incrementing regeneration attempts...");
+        await incrementRegenerationAttempts(moduleId, questionIndex);
+
+        const responseData = {
+            success: true,
+            new_question: newQuestions[0],
+            original_bad_question: badQuestion,
+            regeneration_attempts: (badQuestion.regeneration_attempts || 0) + 1
+        };
+
+        console.log("[REGENERATE] Sending success response with new question");
+        res.json(responseData);
+
+    } catch (err) {
+        console.error("[REGENERATE] Error occurred:", {
+            name: err.name,
+            message: err.message,
+            stack: err.stack
+        });
+        res.status(500).json({ 
+            error: "Failed to regenerate question",
+            details: err.message
+        });
+    }
+});
+
+// === DELETE /api/bad-grades/:moduleId/:questionIndex - Remove a bad question (mark as good) ===
+app.delete("/api/bad-grades/:moduleId/:questionIndex", async (req, res) => {
+    try {
+        const { moduleId, questionIndex } = req.params;
+        const success = await removeBadQuestion(moduleId, parseInt(questionIndex));
+
+        if (!success) {
+            return res.status(404).json({ error: "Bad question not found" });
+        }
+
+        res.json({
+            success: true,
+            message: "Question removed from bad grades"
+        });
+
+    } catch (err) {
+        console.error("Error in DELETE /api/bad-grades/:moduleId/:questionIndex:", err);
+        res.status(500).json({ 
+            error: "Failed to remove bad question",
+            details: err.message
+        });
+    }
+});
+
+// === DELETE /api/bad-grades/:moduleId - Delete all bad grades for a module ===
+app.delete("/api/bad-grades/:moduleId", async (req, res) => {
+    try {
+        const { moduleId } = req.params;
+        const success = await deleteBadGradesForModule(moduleId);
+
+        res.json({
+            success: true,
+            deleted: success,
+            message: success ? "Bad grades deleted" : "No bad grades found for module"
+        });
+
+    } catch (err) {
+        console.error("Error in DELETE /api/bad-grades/:moduleId:", err);
+        res.status(500).json({ 
+            error: "Failed to delete bad grades",
             details: err.message
         });
     }
@@ -793,6 +1133,75 @@ app.delete("/api/terms/:termId", async (req, res) => {
         });
     }
 });
+
+// === GET /api/terms/folder/:folderId - Get terms for a folder ===
+app.get("/api/terms/folder/:folderId", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const terms = await getTermsByFolder(folderId);
+        res.json({ terms });
+    } catch (err) {
+        console.error("Error in GET /api/terms/folder:", err);
+        res.status(500).json({ 
+            error: "Failed to load terms",
+            details: err.message
+        });
+    }
+});
+
+// === POST /api/terms/folder/:folderId - Add a term to a folder ===
+app.post("/api/terms/folder/:folderId", async (req, res) => {
+    try {
+        const { folderId } = req.params;
+        const { term, explanation, example } = req.body;
+        
+        if (!term) {
+            return res.status(400).json({ error: "Term is required" });
+        }
+        
+        const result = await addTerm({
+            term,
+            explanation: explanation || "",
+            example: example || "",
+            folder_id: folderId
+        });
+        
+        if (result.exists) {
+            return res.status(400).json({ error: "Term already exists in this folder" });
+        }
+        
+        res.json({ success: true, term: result.term });
+    } catch (err) {
+        console.error("Error in POST /api/terms/folder:", err);
+        res.status(500).json({ 
+            error: "Failed to add term",
+            details: err.message
+        });
+    }
+});
+
+// === PUT /api/terms/:termId - Update a term ===
+app.put("/api/terms/:termId", async (req, res) => {
+    try {
+        const { termId } = req.params;
+        const { term, explanation, example } = req.body;
+        
+        const updated = await updateTerm(termId, {
+            term,
+            explanation,
+            example
+        });
+        
+        res.json({ success: true, term: updated });
+    } catch (err) {
+        console.error("Error in PUT /api/terms:", err);
+        res.status(500).json({ 
+            error: "Failed to update term",
+            details: err.message
+        });
+    }
+});
+
 
 //  START SERVER
 app.listen(PORT, "0.0.0.0", () => {

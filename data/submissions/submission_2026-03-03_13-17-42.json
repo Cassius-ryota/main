@@ -1,0 +1,450 @@
+{
+  "submitted_at": "2026-03-03T13:17:42.970Z",
+  "module_ids": [
+    "mod_1772543215598"
+  ],
+  "total_questions": 18,
+  "mcq_count": 18,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 83,
+  "open_avg_score": null,
+  "overall_score": 83,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de primaire functie van de grondwet volgens de leerstof?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Beperking van de overheidsmacht",
+        "Democratische organisatie van de overheidsmacht",
+        "Verankering van grondrechten",
+        "Staatsvorming"
+      ],
+      "userAnswerText": "Democratische organisatie van de overheidsmacht",
+      "correctAnswerText": "Democratische organisatie van de overheidsmacht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat wordt verstaan onder verticale machtenscheiding?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Scheiding tussen uitvoerende, wetgevende en rechterlijke macht",
+        "Scheiding tussen federale en deelstaatoverheid",
+        "Scheiding tussen politieke en administratieve functies",
+        "Scheiding tussen democratische en autoritaire systemen"
+      ],
+      "userAnswerText": "Scheiding tussen federale en deelstaatoverheid",
+      "correctAnswerText": "Scheiding tussen federale en deelstaatoverheid",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is een kenmerk van een federale staat?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Volledige soevereiniteit van de centrale overheid",
+        "Verdeling van bevoegdheden tussen autonome deelstaten",
+        "Geen eigen rechtspersoonlijkheid",
+        "Geen hiërarchisch toezicht"
+      ],
+      "userAnswerText": "Verdeling van bevoegdheden tussen autonome deelstaten",
+      "correctAnswerText": "Verdeling van bevoegdheden tussen autonome deelstaten",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is de basis van een confederatie?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Grondwet",
+        "Verdrag",
+        "Besluit",
+        "Internationale norm"
+      ],
+      "userAnswerText": "Grondwet",
+      "correctAnswerText": "Verdrag",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is het doel van de horizontale machtenscheiding?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Voorkomen van machtsmisbruik",
+        "Verhogen van de efficiëntie",
+        "Centraliseren van de macht",
+        "Vereenvoudigen van wetgeving"
+      ],
+      "userAnswerText": "Voorkomen van machtsmisbruik",
+      "correctAnswerText": "Voorkomen van machtsmisbruik",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat wordt verstaan onder democratische organisatie van de overheidsmacht?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Het creëren van een dictatuur",
+        "Het waarborgen van de grondrechten",
+        "De organisatie van de staatsmacht door het volk",
+        "De beperking van staatsbevoegdheden"
+      ],
+      "userAnswerText": "De organisatie van de staatsmacht door het volk",
+      "correctAnswerText": "De organisatie van de staatsmacht door het volk",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Welke verklaring benadrukt dat rechten onvervreemdbaar zijn?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Magna Carta",
+        "Bill of Rights",
+        "Universele Verklaring van de Rechten van de Mens",
+        "De Franse Verklaring van de Rechten van de Mens"
+      ],
+      "userAnswerText": "Universele Verklaring van de Rechten van de Mens",
+      "correctAnswerText": "Universele Verklaring van de Rechten van de Mens",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is een belangrijk kenmerk van de representatieve democratie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Directe deelname van het volk aan besluiten",
+        "Vertegenwoordiging door gekozen personen",
+        "Geen invloed van politieke partijen",
+        "Volledige afschaffing van verkiezingen"
+      ],
+      "userAnswerText": "Vertegenwoordiging door gekozen personen",
+      "correctAnswerText": "Vertegenwoordiging door gekozen personen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de betekenis van het subsidiariteitsbeginsel?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Besluitvorming op het hoogste niveau",
+        "Besluitvorming op het laagste niveau",
+        "Centraal toezicht op alle besluiten",
+        "Uniforme wetgeving voor alle deelstaten"
+      ],
+      "userAnswerText": "Besluitvorming op het laagste niveau",
+      "correctAnswerText": "Besluitvorming op het laagste niveau",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een functie van de grondwet volgens Montesquieu?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Beperken van overheidsmacht",
+        "Versterken van de uitvoerende macht",
+        "Centraliseren van de wetgeving",
+        "Verhogen van de burgerparticipatie"
+      ],
+      "userAnswerText": "Beperken van overheidsmacht",
+      "correctAnswerText": "Beperken van overheidsmacht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat typeert een gecentraliseerde eenheidsstaat?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Soevereiniteit verdeeld over deelstaten",
+        "Interne en externe deconcentratie",
+        "Hiërarchisch toezicht door centrale overheid",
+        "Eigen rechtspersoonlijkheid van deelstaten"
+      ],
+      "userAnswerText": "Hiërarchisch toezicht door centrale overheid",
+      "correctAnswerText": "Hiërarchisch toezicht door centrale overheid",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is een voorbeeld van een belangrijk document dat rechten verankert?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De Belgische Grondwet",
+        "De Europese Grondwet",
+        "De Amerikaanse Grondwet",
+        "De Franse Grondwet"
+      ],
+      "userAnswerText": "De Belgische Grondwet",
+      "correctAnswerText": "De Belgische Grondwet",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is een van de belangrijkste taken van de rechterlijke macht?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Wetten maken",
+        "Wetten uitvoeren",
+        "Wetten interpreteren",
+        "Wetten afschaffen"
+      ],
+      "userAnswerText": "Wetten interpreteren",
+      "correctAnswerText": "Wetten interpreteren",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "In welke context wordt de term 'checks and balances' gebruikt?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Bij de organisatie van de economie",
+        "Bij de verdeling van de overheidsmacht",
+        "Bij de uitvoering van wetten",
+        "Bij de rechtspraak"
+      ],
+      "userAnswerText": "Bij de verdeling van de overheidsmacht",
+      "correctAnswerText": "Bij de verdeling van de overheidsmacht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is een kenmerk van participatieve democratie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Volledige afwezigheid van politieke partijen",
+        "Actieve betrokkenheid van burgers bij besluitvorming",
+        "Geen keuzevrijheid voor de burgers",
+        "Beperkte invloed van de bevolking"
+      ],
+      "userAnswerText": "Actieve betrokkenheid van burgers bij besluitvorming",
+      "correctAnswerText": "Actieve betrokkenheid van burgers bij besluitvorming",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Wat wordt verstaan onder de term 'gelaagde rechtsorde'?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "C",
+      "options": [
+        "Een eenheid van wetgeving",
+        "Een hiërarchie van rechtsnormen",
+        "Een systeem van federale en deelstaatwetten",
+        "Een uniforme rechtspraak"
+      ],
+      "userAnswerText": "Een hiërarchie van rechtsnormen",
+      "correctAnswerText": "Een systeem van federale en deelstaatwetten",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Wat is een belangrijk aspect van de Belgische Grondwet?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Het is een document dat alleen de rechten van burgers behandelt",
+        "Het waarborgt de scheiding der machten",
+        "Het negeert de rol van de rechterlijke macht",
+        "Het bevat geen verwijzingen naar mensenrechten"
+      ],
+      "userAnswerText": "Het is een document dat alleen de rechten van burgers behandelt",
+      "correctAnswerText": "Het waarborgt de scheiding der machten",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Wat is de rol van de wetgevende macht in België?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De uitvoering van wetten",
+        "De controle van de uitvoerende macht",
+        "Het maken en goedkeuren van wetten",
+        "Het interpreteren van wetten"
+      ],
+      "userAnswerText": "Het maken en goedkeuren van wetten",
+      "correctAnswerText": "Het maken en goedkeuren van wetten",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de primaire functie van de grondwet volgens de leerstof?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt verstaan onder verticale machtenscheiding?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een federale staat?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de basis van een confederatie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is het doel van de horizontale machtenscheiding?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt verstaan onder democratische organisatie van de overheidsmacht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke verklaring benadrukt dat rechten onvervreemdbaar zijn?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van de representatieve democratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van het subsidiariteitsbeginsel?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een functie van de grondwet volgens Montesquieu?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat typeert een gecentraliseerde eenheidsstaat?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van een belangrijk document dat rechten verankert?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een van de belangrijkste taken van de rechterlijke macht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "In welke context wordt de term 'checks and balances' gebruikt?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van participatieve democratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt verstaan onder de term 'gelaagde rechtsorde'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een belangrijk aspect van de Belgische Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van de wetgevende macht in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

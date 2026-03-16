@@ -1,0 +1,354 @@
+{
+  "submitted_at": "2026-03-03T14:33:06.321Z",
+  "module_ids": [
+    "mod_1772547744230"
+  ],
+  "total_questions": 14,
+  "mcq_count": 14,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 50,
+  "open_avg_score": null,
+  "overall_score": 50,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat betekent 'rechtstreeks toepasselijk' in de Belgische rechtsorde?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het is een regel die automatisch van toepassing is zonder verdere implementatie.",
+        "Het is een regel die enkel geldt na goedkeuring door de nationale wetgever.",
+        "Het is een regel die alleen geldt voor internationale verdragen.",
+        "Het is een regel die afhankelijk is van lokale regelgeving."
+      ],
+      "userAnswerText": "Het is een regel die automatisch van toepassing is zonder verdere implementatie.",
+      "correctAnswerText": "Het is een regel die automatisch van toepassing is zonder verdere implementatie.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is het doel van het voorrangsbeginsel binnen de Belgische rechtsorde?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Om nationale wetten boven internationale verdragen te plaatsen.",
+        "Om de hiërarchie tussen verschillende rechtsnormen te bepalen.",
+        "Om de bevoegdheid van lokale besturen te vergroten.",
+        "Om de rechtszekerheid voor burgers te waarborgen."
+      ],
+      "userAnswerText": "Om de hiërarchie tussen verschillende rechtsnormen te bepalen.",
+      "correctAnswerText": "Om de hiërarchie tussen verschillende rechtsnormen te bepalen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt dualisme in binnen het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "D",
+      "options": [
+        "De scheiding tussen nationale en internationale rechtsnormen.",
+        "De integratie van Europese rechtspraak in de nationale wetgeving.",
+        "De mogelijkheid voor lokale besturen om eigen wetten te maken.",
+        "Het principe dat internationale verdragen geen effect hebben zonder omzetting."
+      ],
+      "userAnswerText": "Het principe dat internationale verdragen geen effect hebben zonder omzetting.",
+      "correctAnswerText": "Het principe dat internationale verdragen geen effect hebben zonder omzetting.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is een gevolg van een conflict tussen nationale en internationale rechtsnormen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "De internationale norm heeft altijd voorrang.",
+        "De nationale norm blijft altijd van kracht.",
+        "De norm die als laatste is aangenomen, heeft voorrang.",
+        "Er is geen duidelijk gevolg; het hangt van de situatie af."
+      ],
+      "userAnswerText": "De norm die als laatste is aangenomen, heeft voorrang.",
+      "correctAnswerText": "De internationale norm heeft altijd voorrang.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat betekent 'justiciability' in de context van het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "De mogelijkheid om rechtsnormen voor de rechter te brengen.",
+        "De toepassing van internationale normen in de nationale rechtsorde.",
+        "De mogelijkheid voor lokale besturen om rechtszaken aan te spannen.",
+        "De effectiviteit van een wet in de praktijk."
+      ],
+      "userAnswerText": "De mogelijkheid voor lokale besturen om rechtszaken aan te spannen.",
+      "correctAnswerText": "De mogelijkheid om rechtsnormen voor de rechter te brengen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt het begrip 'federale staat' in binnen het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een staat waarin de centrale overheid de enige wetgever is.",
+        "Een staat waarin bevoegdheden verdeeld zijn tussen verschillende niveaus van overheid.",
+        "Een staat die uitsluitend gebaseerd is op internationale verdragen.",
+        "Een staat waar lokale besturen geen autonomie hebben."
+      ],
+      "userAnswerText": "Een staat waarin bevoegdheden verdeeld zijn tussen verschillende niveaus van overheid.",
+      "correctAnswerText": "Een staat waarin bevoegdheden verdeeld zijn tussen verschillende niveaus van overheid.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de rol van de rechter in het Belgisch recht bij conflicten tussen rechtsnormen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "De rechter beslist altijd in het voordeel van de nationale norm.",
+        "De rechter interpreteert en past de relevante rechtsnormen toe.",
+        "De rechter heeft geen macht om te oordelen over dergelijke conflicten.",
+        "De rechter kan enkel adviseren zonder bindende beslissingen."
+      ],
+      "userAnswerText": "De rechter beslist altijd in het voordeel van de nationale norm.",
+      "correctAnswerText": "De rechter interpreteert en past de relevante rechtsnormen toe.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat houdt het begrip 'monisme' in binnen de Belgische rechtsorde?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "De integratie van internationale normen zonder omzetting.",
+        "De scheiding tussen nationale en internationale rechtssystemen.",
+        "De ondergeschiktheid van internationale verdragen aan nationale wetten.",
+        "De onafhankelijkheid van lokale besturen."
+      ],
+      "userAnswerText": "De ondergeschiktheid van internationale verdragen aan nationale wetten.",
+      "correctAnswerText": "De integratie van internationale normen zonder omzetting.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de betekenis van 'Pacta sunt servanda' in het internationaal recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "Verdragen moeten nageleefd worden.",
+        "Verdragen zijn optioneel voor de betrokken staten.",
+        "Verdragen kunnen eenzijdig beëindigd worden.",
+        "Verdragen hebben geen juridische waarde."
+      ],
+      "userAnswerText": "Verdragen zijn optioneel voor de betrokken staten.",
+      "correctAnswerText": "Verdragen moeten nageleefd worden.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat staat er in artikel 34 van de Belgische Grondwet?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Het regelt de bevoegdheidsverdeling tussen federale en lokale overheden.",
+        "Het stelt regels voor de goedkeuring van internationale verdragen.",
+        "Het beschrijft de rechten van burgers in België.",
+        "Het regelt de werking van de rechterlijke macht."
+      ],
+      "userAnswerText": "Het regelt de bevoegdheidsverdeling tussen federale en lokale overheden.",
+      "correctAnswerText": "Het stelt regels voor de goedkeuring van internationale verdragen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is de functie van de 'Grondwettelijke Hof' in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het interpreteert internationale verdragen.",
+        "Het controleert de grondwettigheid van wetten.",
+        "Het is verantwoordelijk voor de wetgevende macht.",
+        "Het behandelt uitsluitend burgerlijke zaken."
+      ],
+      "userAnswerText": "Het controleert de grondwettigheid van wetten.",
+      "correctAnswerText": "Het controleert de grondwettigheid van wetten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat houdt 'doorwerking' van EU-recht in?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "EU-recht heeft voorrang op nationale wetgeving.",
+        "Nationale wetgeving moet in overeenstemming zijn met EU-recht.",
+        "EU-recht is enkel van toepassing op lidstaten.",
+        "Nationale wetten kunnen EU-recht negeren."
+      ],
+      "userAnswerText": "Nationale wetgeving moet in overeenstemming zijn met EU-recht.",
+      "correctAnswerText": "Nationale wetgeving moet in overeenstemming zijn met EU-recht.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt de term 'constitutioneel pluralisme' in?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "De erkenning van meerdere grondwetten binnen één staat.",
+        "De scheiding tussen de uitvoerende en wetgevende macht.",
+        "De exclusiviteit van de nationale grondwet.",
+        "De ondergeschiktheid van lokale wetten aan nationale wetten."
+      ],
+      "userAnswerText": "De ondergeschiktheid van lokale wetten aan nationale wetten.",
+      "correctAnswerText": "De erkenning van meerdere grondwetten binnen één staat.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is een kenmerk van een 'gedecentraliseerde' staat?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De centrale overheid heeft alle bevoegdheden.",
+        "Lokale besturen hebben aanzienlijke autonomie.",
+        "Er is geen hiërarchie tussen de rechtsnormen.",
+        "De wetgeving is uniform over het hele land."
+      ],
+      "userAnswerText": "Lokale besturen hebben aanzienlijke autonomie.",
+      "correctAnswerText": "Lokale besturen hebben aanzienlijke autonomie.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat betekent 'rechtstreeks toepasselijk' in de Belgische rechtsorde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van het voorrangsbeginsel binnen de Belgische rechtsorde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt dualisme in binnen het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een gevolg van een conflict tussen nationale en internationale rechtsnormen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat betekent 'justiciability' in de context van het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt het begrip 'federale staat' in binnen het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechter in het Belgisch recht bij conflicten tussen rechtsnormen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt het begrip 'monisme' in binnen de Belgische rechtsorde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de betekenis van 'Pacta sunt servanda' in het internationaal recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat staat er in artikel 34 van de Belgische Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de functie van de 'Grondwettelijke Hof' in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt 'doorwerking' van EU-recht in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'constitutioneel pluralisme' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een kenmerk van een 'gedecentraliseerde' staat?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 7
+}

@@ -1,0 +1,450 @@
+{
+  "submitted_at": "2026-03-03T14:13:44.617Z",
+  "module_ids": [
+    "mod_1772543220794"
+  ],
+  "total_questions": 18,
+  "mcq_count": 18,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 72,
+  "open_avg_score": null,
+  "overall_score": 72,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de betekenis van de soevereiniteit volgens artikel 33 van de Belgische Grondwet?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Alle machten gaan uit van de koning.",
+        "Alle machten gaan uit van de natie.",
+        "Alle machten zijn verdeeld over de deelstaten.",
+        "Alle machten zijn onderworpen aan de Europese Unie."
+      ],
+      "userAnswerText": "Alle machten zijn verdeeld over de deelstaten.",
+      "correctAnswerText": "Alle machten gaan uit van de natie.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Hoe verschilt de parlementaire monarchie in België van een absolute monarchie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De koning heeft meer macht in een parlementaire monarchie.",
+        "De koning regeert maar niet verder dan de grondwet hem toestaat.",
+        "Er zijn geen verkiezingen in een parlementaire monarchie.",
+        "De ministers zijn niet verantwoordelijk voor de koning."
+      ],
+      "userAnswerText": "De koning regeert maar niet verder dan de grondwet hem toestaat.",
+      "correctAnswerText": "De koning regeert maar niet verder dan de grondwet hem toestaat.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de rol van de rechterlijke macht volgens artikel 40 van de Grondwet?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De rechterlijke macht controleert de uitvoerende macht.",
+        "De rechterlijke macht wordt uitgeoefend door de regering.",
+        "De rechterlijke macht wordt uitgeoefend door de hoven en rechtbanken.",
+        "De rechterlijke macht heeft geen invloed op de wetgeving."
+      ],
+      "userAnswerText": "De rechterlijke macht wordt uitgeoefend door de hoven en rechtbanken.",
+      "correctAnswerText": "De rechterlijke macht wordt uitgeoefend door de hoven en rechtbanken.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de 'grendelgrondwet' in binnen de Belgische context?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "Een grondwet die niet kan worden gewijzigd zonder een referendum.",
+        "Een grondwet die een tijdelijk karakter heeft.",
+        "Een grondwet die de fundamentele rechten beschermt tegen wijzigingen.",
+        "Een grondwet die alle macht bij de koning legt."
+      ],
+      "userAnswerText": "Een grondwet die niet kan worden gewijzigd zonder een referendum.",
+      "correctAnswerText": "Een grondwet die de fundamentele rechten beschermt tegen wijzigingen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is de procedure voor de wijziging van de Belgische Grondwet volgens artikel 195?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een eenvoudige meerderheid in het parlement is voldoende.",
+        "Er zijn drie fases: preconstituante, raadpleging en constituante.",
+        "Wijzigingen kunnen enkel door de koning worden goedgekeurd.",
+        "Er is geen specifieke procedure voor wijzigingen."
+      ],
+      "userAnswerText": "Er zijn drie fases: preconstituante, raadpleging en constituante.",
+      "correctAnswerText": "Er zijn drie fases: preconstituante, raadpleging en constituante.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Welke van de volgende artikelen betreft de onafhankelijkheid van de rechterlijke macht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Artikel 105 van de Grondwet.",
+        "Artikel 40 van de Grondwet.",
+        "Artikel 33 van de Grondwet.",
+        "Artikel 88 van de Grondwet."
+      ],
+      "userAnswerText": "Artikel 105 van de Grondwet.",
+      "correctAnswerText": "Artikel 40 van de Grondwet.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Hoe wordt de democratie volgens de Belgische Grondwet gekarakteriseerd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Door directe democratie en referenda.",
+        "Door een representatief stelsel en pacificatiedemocratie.",
+        "Door een absolute monarchie.",
+        "Door de afschaffing van de verkiezingen."
+      ],
+      "userAnswerText": "Door een representatief stelsel en pacificatiedemocratie.",
+      "correctAnswerText": "Door een representatief stelsel en pacificatiedemocratie.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat zijn de kardinale vrijheden volgens de liberale grondrechtencatalogus?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Vrijheid van meningsuiting, vereniging, godsdienst en onderwijs.",
+        "Vrijheid van handel, industrie en landbouw.",
+        "Vrijheid van het rechtssysteem.",
+        "Vrijheid van immigratie en emigratie."
+      ],
+      "userAnswerText": "Vrijheid van meningsuiting, vereniging, godsdienst en onderwijs.",
+      "correctAnswerText": "Vrijheid van meningsuiting, vereniging, godsdienst en onderwijs.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat wordt bedoeld met de 'teleologische interpretatiemethode' in de context van de Grondwet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een methode die de historische context van de Grondwet benadrukt.",
+        "Een methode die de Grondwet interpreteert op basis van de bedoeling van de grondwetgever.",
+        "Een methode die enkel de letterlijke tekst van de Grondwet volgt.",
+        "Een methode die geen enkele interpretatie toelaat."
+      ],
+      "userAnswerText": "Een methode die de Grondwet interpreteert op basis van de bedoeling van de grondwetgever.",
+      "correctAnswerText": "Een methode die de Grondwet interpreteert op basis van de bedoeling van de grondwetgever.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is de impact van de staatshervormingen op de Belgische wetgeving?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De federale overheid heeft nu alle wetgevende macht.",
+        "Er is een duidelijke scheiding tussen federale en deelstaatbevoegdheden.",
+        "De deelstaten hebben geen eigen bevoegdheden.",
+        "De wetten zijn enkel geldig op federaal niveau."
+      ],
+      "userAnswerText": "Er is een duidelijke scheiding tussen federale en deelstaatbevoegdheden.",
+      "correctAnswerText": "Er is een duidelijke scheiding tussen federale en deelstaatbevoegdheden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is een belangrijk kenmerk van de Europese Unie volgens de Schumanverklaring?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een directe democratie met referenda.",
+        "Een supranationale samenwerking die op solidariteit berust.",
+        "Een federatie van onafhankelijke staten.",
+        "Een organisatie zonder wetgevende macht."
+      ],
+      "userAnswerText": "Een supranationale samenwerking die op solidariteit berust.",
+      "correctAnswerText": "Een supranationale samenwerking die op solidariteit berust.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is het doel van artikel 288 VWEU?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "Het vaststellen van de Europese wetgeving.",
+        "Het definiëren van de bevoegdheden van de lidstaten.",
+        "Het bieden van richtlijnen voor nationale wetgeving.",
+        "Het reguleren van de Europese interne markt."
+      ],
+      "userAnswerText": "Het bieden van richtlijnen voor nationale wetgeving.",
+      "correctAnswerText": "Het vaststellen van de Europese wetgeving.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt de 'supranationale' aard van de Europese Unie in?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De EU heeft geen enkele macht boven de lidstaten.",
+        "De EU kan wetten aannemen die voor alle lidstaten gelden.",
+        "De EU is enkel een samenwerkingsverband tussen staten.",
+        "De EU heeft meer macht dan nationale regeringen."
+      ],
+      "userAnswerText": "De EU kan wetten aannemen die voor alle lidstaten gelden.",
+      "correctAnswerText": "De EU kan wetten aannemen die voor alle lidstaten gelden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Welke juridische bron heeft voorrang in België?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De Grondwet.",
+        "Europese verordeningen.",
+        "Nationale wetgeving.",
+        "Internationale verdragen."
+      ],
+      "userAnswerText": "De Grondwet.",
+      "correctAnswerText": "De Grondwet.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is de functie van de Raad van State in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het opstellen van de Grondwet.",
+        "Het geven van advies over wetgeving en het beoordelen van geschillen.",
+        "Het uitvoeren van de wetten.",
+        "Het vertegenwoordigen van België in internationale zaken."
+      ],
+      "userAnswerText": "Het geven van advies over wetgeving en het beoordelen van geschillen.",
+      "correctAnswerText": "Het geven van advies over wetgeving en het beoordelen van geschillen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Wat is een van de gevolgen van de 'Ewigkeitsklausel' in andere landen?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Grondwet kan niet gewijzigd worden.",
+        "Grondwet kan enkel door een referendum gewijzigd worden.",
+        "Er zijn geen inhoudelijke grenzen aan wijzigingen.",
+        "Er is een strikte procedure voor wijzigingen."
+      ],
+      "userAnswerText": "Grondwet kan enkel door een referendum gewijzigd worden.",
+      "correctAnswerText": "Grondwet kan enkel door een referendum gewijzigd worden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Wat zijn de belangrijkste kenmerken van de Belgische publiekrechtelijke bronnen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Ze zijn uitsluitend nationaal van aard.",
+        "Ze zijn ook internationaal en Europees van aard.",
+        "Ze zijn enkel van toepassing op de federale overheid.",
+        "Ze zijn niet bindend voor de deelstaten."
+      ],
+      "userAnswerText": "Ze zijn enkel van toepassing op de federale overheid.",
+      "correctAnswerText": "Ze zijn ook internationaal en Europees van aard.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Wat is de rol van het Europees Hof voor de Rechten van de Mens?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het interpreteren van de Belgische Grondwet.",
+        "Het beschermen van mensenrechten op Europees niveau.",
+        "Het goedkeuren van nationale wetgeving.",
+        "Het beoordelen van de Belgische wetgevende macht."
+      ],
+      "userAnswerText": "Het beschermen van mensenrechten op Europees niveau.",
+      "correctAnswerText": "Het beschermen van mensenrechten op Europees niveau.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de betekenis van de soevereiniteit volgens artikel 33 van de Belgische Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Hoe verschilt de parlementaire monarchie in België van een absolute monarchie?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechterlijke macht volgens artikel 40 van de Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de 'grendelgrondwet' in binnen de Belgische context?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de procedure voor de wijziging van de Belgische Grondwet volgens artikel 195?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende artikelen betreft de onafhankelijkheid van de rechterlijke macht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Hoe wordt de democratie volgens de Belgische Grondwet gekarakteriseerd?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de kardinale vrijheden volgens de liberale grondrechtencatalogus?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met de 'teleologische interpretatiemethode' in de context van de Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de impact van de staatshervormingen op de Belgische wetgeving?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van de Europese Unie volgens de Schumanverklaring?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van artikel 288 VWEU?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt de 'supranationale' aard van de Europese Unie in?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke juridische bron heeft voorrang in België?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de functie van de Raad van State in België?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een van de gevolgen van de 'Ewigkeitsklausel' in andere landen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de belangrijkste kenmerken van de Belgische publiekrechtelijke bronnen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van het Europees Hof voor de Rechten van de Mens?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772543220794",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 5
+}

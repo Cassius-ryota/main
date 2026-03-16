@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-03T14:27:09.412Z",
+  "module_ids": [
+    "mod_1772547744230"
+  ],
+  "total_questions": 15,
+  "mcq_count": 15,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 67,
+  "open_avg_score": null,
+  "overall_score": 67,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat betekent de term 'rechtsorde' in het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "De hiërarchie van de rechtsnormen.",
+        "De organisatie van de gerechtelijke instanties.",
+        "De toepassing van internationale verdragen.",
+        "De rol van de federale overheid."
+      ],
+      "userAnswerText": "De organisatie van de gerechtelijke instanties.",
+      "correctAnswerText": "De hiërarchie van de rechtsnormen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is de betekenis van 'directe werking' in het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De mogelijkheid voor individuen om rechten uit te oefenen.",
+        "De toepassing van nationale wetgeving.",
+        "De rol van de rechter in geschillen.",
+        "De implementatie van Europese richtlijnen."
+      ],
+      "userAnswerText": "De mogelijkheid voor individuen om rechten uit te oefenen.",
+      "correctAnswerText": "De mogelijkheid voor individuen om rechten uit te oefenen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt het voorrangsbeginsel in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Internationaal recht heeft voorrang boven nationaal recht.",
+        "Nationaal recht heeft voorrang boven Europees recht.",
+        "Regionale wetten hebben voorrang boven federale wetten.",
+        "Er is geen hiërarchie tussen rechtsnormen."
+      ],
+      "userAnswerText": "Internationaal recht heeft voorrang boven nationaal recht.",
+      "correctAnswerText": "Internationaal recht heeft voorrang boven nationaal recht.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is een kenmerk van een federale staat in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Er zijn geen lokale besturen.",
+        "Er is een verdeling van bevoegdheden.",
+        "De federale overheid heeft alleen uitvoerende macht.",
+        "Er is geen ruimte voor regionale wetgeving."
+      ],
+      "userAnswerText": "Er is een verdeling van bevoegdheden.",
+      "correctAnswerText": "Er is een verdeling van bevoegdheden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is het doel van artikel 34 van de Grondwet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "De bescherming van de nationale identiteit.",
+        "De organisatie van de federale overheid.",
+        "De regulering van de lokale besturen.",
+        "De implementatie van EU-wetgeving."
+      ],
+      "userAnswerText": "De organisatie van de federale overheid.",
+      "correctAnswerText": "De bescherming van de nationale identiteit.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt het begrip 'monisme' in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De integratie van internationaal recht in het nationale recht.",
+        "De scheiding tussen nationale en internationale rechtsorden.",
+        "De onafhankelijkheid van lokale besturen.",
+        "De voorrang van Europese wetgeving."
+      ],
+      "userAnswerText": "De integratie van internationaal recht in het nationale recht.",
+      "correctAnswerText": "De integratie van internationaal recht in het nationale recht.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de rol van de rechter bij het toepassen van de rechtsnormen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De rechter past de wet toe zonder interpretatie.",
+        "De rechter heeft de bevoegdheid om wetten te vernietigen.",
+        "De rechter interpreteert de wet en past deze toe.",
+        "De rechter heeft geen invloed op de wetgeving."
+      ],
+      "userAnswerText": "De rechter interpreteert de wet en past deze toe.",
+      "correctAnswerText": "De rechter interpreteert de wet en past deze toe.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is een belangrijk kenmerk van het dualisme?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Er is een directe verbinding tussen internationale en nationale wetgeving.",
+        "Internationale verdragen moeten worden omgezet in nationale wetgeving.",
+        "De nationale overheid heeft geen invloed op internationale verdragen.",
+        "Er is een hiërarchie tussen nationale en lokale wetgeving."
+      ],
+      "userAnswerText": "Internationale verdragen moeten worden omgezet in nationale wetgeving.",
+      "correctAnswerText": "Internationale verdragen moeten worden omgezet in nationale wetgeving.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is het gevolg van een conflict tussen internationale en nationale wetgeving?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "Internationale wetgeving heeft altijd voorrang.",
+        "Nationale wetgeving heeft altijd voorrang.",
+        "Er moet een rechter worden ingeschakeld.",
+        "De wetgever kan conflicten negeren."
+      ],
+      "userAnswerText": "Er moet een rechter worden ingeschakeld.",
+      "correctAnswerText": "Internationale wetgeving heeft altijd voorrang.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat betekent 'justiciability'?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De mogelijkheid om een rechtsnorm in te roepen voor de rechter.",
+        "De noodzaak om wetten te codificeren.",
+        "De rol van de wetgever in juridische geschillen.",
+        "De toepassing van internationale verdragen."
+      ],
+      "userAnswerText": "De mogelijkheid om een rechtsnorm in te roepen voor de rechter.",
+      "correctAnswerText": "De mogelijkheid om een rechtsnorm in te roepen voor de rechter.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is een voorbeeld van een federale bevoegdheid?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "C",
+      "options": [
+        "Onderwijs.",
+        "Volksgezondheid.",
+        "Defensie.",
+        "Milieu."
+      ],
+      "userAnswerText": "Volksgezondheid.",
+      "correctAnswerText": "Defensie.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat houdt de term 'geconsolideerde wetgeving' in?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Wetgeving die door de federale overheid is goedgekeurd.",
+        "Wetgeving die alle eerdere wijzigingen omvat.",
+        "Wetgeving die alleen op lokaal niveau van toepassing is.",
+        "Wetgeving die internationale verdragen negeert."
+      ],
+      "userAnswerText": "Wetgeving die alleen op lokaal niveau van toepassing is.",
+      "correctAnswerText": "Wetgeving die alle eerdere wijzigingen omvat.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is het hoofddoel van het EU-recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Nationale soevereiniteit versterken.",
+        "Vrij verkeer van goederen en diensten faciliteren.",
+        "Bevoegdheden van lokale besturen vergroten.",
+        "Internationale samenwerking minimaliseren."
+      ],
+      "userAnswerText": "Vrij verkeer van goederen en diensten faciliteren.",
+      "correctAnswerText": "Vrij verkeer van goederen en diensten faciliteren.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat betekent 'inroepbaarheid' in de context van het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De mogelijkheid om een recht voor de rechter te brengen.",
+        "De noodzaak om wettelijke procedures te volgen.",
+        "De toepassing van europees recht.",
+        "De verantwoordelijkheden van de regering."
+      ],
+      "userAnswerText": "De mogelijkheid om een recht voor de rechter te brengen.",
+      "correctAnswerText": "De mogelijkheid om een recht voor de rechter te brengen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is de functie van de Grondwet in België?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het is de hoogste rechtsnorm.",
+        "Het regelt alleen bevoegdheden.",
+        "Het biedt geen bescherming aan burgers.",
+        "Het is ondergeschikt aan internationale verdragen."
+      ],
+      "userAnswerText": "Het is de hoogste rechtsnorm.",
+      "correctAnswerText": "Het is de hoogste rechtsnorm.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat betekent de term 'rechtsorde' in het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de betekenis van 'directe werking' in het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het voorrangsbeginsel in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een federale staat in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van artikel 34 van de Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt het begrip 'monisme' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechter bij het toepassen van de rechtsnormen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van het dualisme?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het gevolg van een conflict tussen internationale en nationale wetgeving?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat betekent 'justiciability'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van een federale bevoegdheid?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt de term 'geconsolideerde wetgeving' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is het hoofddoel van het EU-recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent 'inroepbaarheid' in de context van het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de functie van de Grondwet in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 5
+}

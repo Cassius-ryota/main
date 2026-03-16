@@ -1,0 +1,541 @@
+{
+  "created_at": "2026-03-03T13:17:42.986Z",
+  "last_updated": "2026-03-03T14:05:13.331Z",
+  "module_id": "mod_1772543215598",
+  "module_title": "Sottiaux_1",
+  "total_count": 38,
+  "questions": [
+    {
+      "question": "Wat is de primaire functie van de grondwet volgens de leerstof?",
+      "options": [
+        "Beperking van de overheidsmacht",
+        "Democratische organisatie van de overheidsmacht",
+        "Verankering van grondrechten",
+        "Staatsvorming"
+      ],
+      "correct_answer": "B",
+      "topic": "Functies van de grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt verstaan onder verticale machtenscheiding?",
+      "options": [
+        "Scheiding tussen uitvoerende, wetgevende en rechterlijke macht",
+        "Scheiding tussen federale en deelstaatoverheid",
+        "Scheiding tussen politieke en administratieve functies",
+        "Scheiding tussen democratische en autoritaire systemen"
+      ],
+      "correct_answer": "B",
+      "topic": "Machtenscheiding",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een federale staat?",
+      "options": [
+        "Volledige soevereiniteit van de centrale overheid",
+        "Verdeling van bevoegdheden tussen autonome deelstaten",
+        "Geen eigen rechtspersoonlijkheid",
+        "Geen hiërarchisch toezicht"
+      ],
+      "correct_answer": "B",
+      "topic": "Staatsvormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de basis van een confederatie?",
+      "options": [
+        "Grondwet",
+        "Verdrag",
+        "Besluit",
+        "Internationale norm"
+      ],
+      "correct_answer": "B",
+      "topic": "Staatsvormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het doel van de horizontale machtenscheiding?",
+      "options": [
+        "Voorkomen van machtsmisbruik",
+        "Verhogen van de efficiëntie",
+        "Centraliseren van de macht",
+        "Vereenvoudigen van wetgeving"
+      ],
+      "correct_answer": "A",
+      "topic": "Machtenscheiding",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt verstaan onder democratische organisatie van de overheidsmacht?",
+      "options": [
+        "Het creëren van een dictatuur",
+        "Het waarborgen van de grondrechten",
+        "De organisatie van de staatsmacht door het volk",
+        "De beperking van staatsbevoegdheden"
+      ],
+      "correct_answer": "C",
+      "topic": "Functies van de grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke verklaring benadrukt dat rechten onvervreemdbaar zijn?",
+      "options": [
+        "Magna Carta",
+        "Bill of Rights",
+        "Universele Verklaring van de Rechten van de Mens",
+        "De Franse Verklaring van de Rechten van de Mens"
+      ],
+      "correct_answer": "C",
+      "topic": "Rechten en vrijheden",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van de representatieve democratie?",
+      "options": [
+        "Directe deelname van het volk aan besluiten",
+        "Vertegenwoordiging door gekozen personen",
+        "Geen invloed van politieke partijen",
+        "Volledige afschaffing van verkiezingen"
+      ],
+      "correct_answer": "B",
+      "topic": "Democratievormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van het subsidiariteitsbeginsel?",
+      "options": [
+        "Besluitvorming op het hoogste niveau",
+        "Besluitvorming op het laagste niveau",
+        "Centraal toezicht op alle besluiten",
+        "Uniforme wetgeving voor alle deelstaten"
+      ],
+      "correct_answer": "B",
+      "topic": "Bevoegdheden",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een functie van de grondwet volgens Montesquieu?",
+      "options": [
+        "Beperken van overheidsmacht",
+        "Versterken van de uitvoerende macht",
+        "Centraliseren van de wetgeving",
+        "Verhogen van de burgerparticipatie"
+      ],
+      "correct_answer": "A",
+      "topic": "Functies van de grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat typeert een gecentraliseerde eenheidsstaat?",
+      "options": [
+        "Soevereiniteit verdeeld over deelstaten",
+        "Interne en externe deconcentratie",
+        "Hiërarchisch toezicht door centrale overheid",
+        "Eigen rechtspersoonlijkheid van deelstaten"
+      ],
+      "correct_answer": "C",
+      "topic": "Staatsvormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een voorbeeld van een belangrijk document dat rechten verankert?",
+      "options": [
+        "De Belgische Grondwet",
+        "De Europese Grondwet",
+        "De Amerikaanse Grondwet",
+        "De Franse Grondwet"
+      ],
+      "correct_answer": "A",
+      "topic": "Rechten en vrijheden",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een van de belangrijkste taken van de rechterlijke macht?",
+      "options": [
+        "Wetten maken",
+        "Wetten uitvoeren",
+        "Wetten interpreteren",
+        "Wetten afschaffen"
+      ],
+      "correct_answer": "C",
+      "topic": "Rechterlijke macht",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "In welke context wordt de term 'checks and balances' gebruikt?",
+      "options": [
+        "Bij de organisatie van de economie",
+        "Bij de verdeling van de overheidsmacht",
+        "Bij de uitvoering van wetten",
+        "Bij de rechtspraak"
+      ],
+      "correct_answer": "B",
+      "topic": "Machtenscheiding",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van participatieve democratie?",
+      "options": [
+        "Volledige afwezigheid van politieke partijen",
+        "Actieve betrokkenheid van burgers bij besluitvorming",
+        "Geen keuzevrijheid voor de burgers",
+        "Beperkte invloed van de bevolking"
+      ],
+      "correct_answer": "B",
+      "topic": "Democratievormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt verstaan onder de term 'gelaagde rechtsorde'?",
+      "options": [
+        "Een eenheid van wetgeving",
+        "Een hiërarchie van rechtsnormen",
+        "Een systeem van federale en deelstaatwetten",
+        "Een uniforme rechtspraak"
+      ],
+      "correct_answer": "C",
+      "topic": "Rechtsorde",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk aspect van de Belgische Grondwet?",
+      "options": [
+        "Het is een document dat alleen de rechten van burgers behandelt",
+        "Het waarborgt de scheiding der machten",
+        "Het negeert de rol van de rechterlijke macht",
+        "Het bevat geen verwijzingen naar mensenrechten"
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de wetgevende macht in België?",
+      "options": [
+        "De uitvoering van wetten",
+        "De controle van de uitvoerende macht",
+        "Het maken en goedkeuren van wetten",
+        "Het interpreteren van wetten"
+      ],
+      "correct_answer": "C",
+      "topic": "Wetgevende macht",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de primaire functie van de grondwet in een democratische samenleving?",
+      "options": [
+        "Beperking van de overheidsmacht",
+        "Garantie van individuele rechten",
+        "Democratische organisatie van de overheidsmacht",
+        "Vaststelling van economische richtlijnen"
+      ],
+      "correct_answer": "C",
+      "topic": "Functies van de grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe draagt de horizontale machtscheiding bij aan de democratie in België?",
+      "options": [
+        "Door de uitvoerende macht absolute controle te geven",
+        "Door de wetgevende, uitvoerende en rechterlijke macht van elkaar te scheiden",
+        "Door de burger directe invloed op de uitvoerende macht te geven",
+        "Door politieke partijen meer macht te geven"
+      ],
+      "correct_answer": "B",
+      "topic": "Machtscheiding",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende uitspraken over de Belgische grondwet is correct?",
+      "options": [
+        "De grondwet is een statische tekst die nooit wijzigt.",
+        "De grondwet garandeert alleen de rechten van de meerderjarige inwoners.",
+        "De grondwet speelt een cruciale rol in de bescherming van fundamentele rechten.",
+        "De grondwet kan enkel door de koning worden gewijzigd."
+      ],
+      "correct_answer": "C",
+      "topic": "Grondwet en rechten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met de term 'checks and balances' in het kader van de Belgische grondwet?",
+      "options": [
+        "De controlemechanismen die ervoor zorgen dat de machten elkaar in balans houden.",
+        "De rechten van de minderheid binnen de meerderheid.",
+        "De mogelijkheid voor burgers om wetten te schorsen.",
+        "De manier waarop verkiezingen worden georganiseerd."
+      ],
+      "correct_answer": "A",
+      "topic": "Checks and balances",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "In hoeverre is de rechtspraak in België verantwoordelijk voor de bescherming van de grondrechten?",
+      "options": [
+        "Alleen de wetgevende macht is verantwoordelijk voor de bescherming van grondrechten.",
+        "De rechtspraak speelt een cruciale rol door wetten te toetsen aan de grondwet.",
+        "Rechters hebben geen invloed op de bescherming van grondrechten.",
+        "De bescherming van grondrechten is enkel een taak van de uitvoerende macht."
+      ],
+      "correct_answer": "B",
+      "topic": "Rechterlijke controle",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van een federale staat zoals België?",
+      "options": [
+        "De soevereiniteit ligt volledig bij de federale overheid.",
+        "Er is een verdeling van bevoegdheden tussen federale en deelstaten.",
+        "Alle deelstaten hebben dezelfde wetgeving.",
+        "De deelstaten zijn volledig onafhankelijk van de federale overheid."
+      ],
+      "correct_answer": "B",
+      "topic": "Federale staat",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Waarom is de scheiding der machten belangrijk in het Belgisch recht?",
+      "options": [
+        "Het zorgt ervoor dat de wetgeving sneller kan worden aangenomen.",
+        "Het voorkomt machtsmisbruik door de overheid.",
+        "Het vereenvoudigt de besluitvorming binnen de overheid.",
+        "Het maakt het mogelijk dat de bevolking direct invloed heeft op de wetgeving."
+      ],
+      "correct_answer": "B",
+      "topic": "Machtscheiding",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn de implicaties van het subsidiariteitsbeginsel in een federale staat?",
+      "options": [
+        "Besluiten moeten op het hoogste niveau worden genomen.",
+        "Bevoegdheden worden zoveel mogelijk op lokaal niveau uitgeoefend.",
+        "Er is geen ruimte voor regionale autonomie.",
+        "Alle beslissingen worden altijd genomen door de federale overheid."
+      ],
+      "correct_answer": "B",
+      "topic": "Subsidiariteitsbeginsel",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitspraak weerspiegelt het idee van 'volkssoevereiniteit' het beste?",
+      "options": [
+        "De koning heeft het recht om de grondwet te wijzigen.",
+        "De bevolking moet instemmen met de wetten die hen regeren.",
+        "De rechters bepalen wat de grondwet betekent.",
+        "Politieke partijen zijn verantwoordelijk voor de wetgeving."
+      ],
+      "correct_answer": "B",
+      "topic": "Volkssoevereiniteit",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke functie heeft de grondwet in materiële zin?",
+      "options": [
+        "Het is een document dat alleen juridische regels vastlegt.",
+        "Het biedt een kader voor de werking van de overheid en de bescherming van rechten.",
+        "Het is enkel een historische tekst zonder actuele betekenis.",
+        "Het legt geen beperkingen op aan de overheid."
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet in materiële zin",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van 'procedurele democratie' in het Belgisch recht?",
+      "options": [
+        "De nadruk ligt op verkiezingen en stemprocedures.",
+        "Het verwijst naar de bescherming van individuele rechten.",
+        "Het is een vorm van directe democratie.",
+        "Het impliceert dat de meerderheid altijd beslist."
+      ],
+      "correct_answer": "A",
+      "topic": "Democratie",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens de Belgische grondwet de rol van de rechterlijke macht?",
+      "options": [
+        "De rechterlijke macht controleert de wetgevende macht.",
+        "De rechterlijke macht is verantwoordelijk voor de uitvoering van wetten.",
+        "De rechterlijke macht heeft geen invloed op de grondwet.",
+        "De rechterlijke macht bepaalt de inhoud van de wetgeving."
+      ],
+      "correct_answer": "A",
+      "topic": "Rechterlijke macht",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Waarom is de 'Bill of Rights' van 1689 relevant voor het Belgisch grondwettelijk recht?",
+      "options": [
+        "Het was de eerste geschreven grondwet ter wereld.",
+        "Het inspireerde latere grondwettelijke documenten over rechten.",
+        "Het is het fundament van de Belgische grondwet.",
+        "Het heeft geen invloed gehad op het Belgisch recht."
+      ],
+      "correct_answer": "B",
+      "topic": "Historische documenten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke uitspraak over de Trias Politica is waar?",
+      "options": [
+        "Alle drie de machten zijn volledig onafhankelijk van elkaar.",
+        "De uitvoerende macht heeft de meeste macht.",
+        "De wetgevende macht mag nooit wetten wijzigen.",
+        "De rechterlijke macht mag geen invloed uitoefenen op de wetgeving."
+      ],
+      "correct_answer": "A",
+      "topic": "Trias Politica",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'gelaagde rechtsorde' in de context van het Belgisch recht?",
+      "options": [
+        "Er zijn verschillende niveaus van wetten die elkaar aanvullen.",
+        "De grondwet is de enige relevante wet.",
+        "Alle wetten zijn gelijkwaardig aan elkaar.",
+        "Er is geen verschil tussen lokale en nationale wetten."
+      ],
+      "correct_answer": "A",
+      "topic": "Gelaagde rechtsorde",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de grondwet in de context van de Europese Unie?",
+      "options": [
+        "Het heeft geen invloed op de nationale wetgeving.",
+        "Het beïnvloedt de interne regelgeving van de lidstaten.",
+        "Het is een verouderd document zonder betekenis.",
+        "Het is enkel een richtlijn voor lidstaten."
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet en Europese Unie",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van 'collectieve vrijheid' in het Belgisch recht?",
+      "options": [
+        "De vrijheid van individuen om hun rechten te beschermen.",
+        "De rechten en vrijheden van een groep als geheel.",
+        "De vrijheid van de overheid om wetten te maken.",
+        "De beperking van rechten door de meerderheid."
+      ],
+      "correct_answer": "B",
+      "topic": "Vrijheden",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de belangrijkste reden voor de invoering van de grondwet?",
+      "options": [
+        "Om de macht van de monarchie te versterken.",
+        "Om een democratische en rechtvaardige overheid te waarborgen.",
+        "Om economische doeleinden te bevorderen.",
+        "Om de rechtsorde te verzwakken."
+      ],
+      "correct_answer": "B",
+      "topic": "Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de primaire functie van de grondwet volgens het Belgisch recht?",
+      "options": [
+        "Beperking van de overheidsmacht",
+        "Democratische organisatie van de overheidsmacht",
+        "Verankering van mensenrechten",
+        "Regeling van de rechtsorde"
+      ],
+      "correct_answer": "B",
+      "topic": "Functies van de grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt verstaan onder horizontale machtenscheiding?",
+      "options": [
+        "De verdeling van macht tussen verschillende overheidsniveaus",
+        "De scheiding tussen wetgevende, uitvoerende en rechterlijke macht",
+        "De onafhankelijkheid van de rechterlijke macht",
+        "De samenwerking tussen verschillende staten"
+      ],
+      "correct_answer": "B",
+      "topic": "Machtenscheiding",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    }
+  ]
+}

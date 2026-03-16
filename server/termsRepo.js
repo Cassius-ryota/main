@@ -26,8 +26,11 @@ async function saveDB(db) {
 export async function addTerm(term) {
     const db = await loadDB();
     
-    // Check if term already exists (case-insensitive)
-    const exists = db.terms.some(t => t.term.toLowerCase() === term.term.toLowerCase());
+    // Check if term already exists in the same folder (case-insensitive)
+    const exists = db.terms.some(t => 
+        t.term.toLowerCase() === term.term.toLowerCase() && 
+        t.folder_id === term.folder_id
+    );
     if (exists) {
         return { exists: true, term: null };
     }
@@ -35,6 +38,9 @@ export async function addTerm(term) {
     const newTerm = {
         id: "term_" + Date.now(),
         term: term.term,
+        explanation: term.explanation || "",
+        example: term.example || "",
+        folder_id: term.folder_id || null,
         context: term.context || "",
         question_id: term.question_id || null,
         module_id: term.module_id || null,
@@ -49,6 +55,29 @@ export async function addTerm(term) {
 export async function getTerms() {
     const db = await loadDB();
     return db.terms;
+}
+
+export async function getTermsByFolder(folderId) {
+    const db = await loadDB();
+    return db.terms.filter(t => t.folder_id === folderId);
+}
+
+export async function updateTerm(termId, updates) {
+    const db = await loadDB();
+    const term = db.terms.find(t => t.id === termId);
+    
+    if (!term) {
+        throw new Error("Term not found");
+    }
+    
+    // Update fields
+    if (updates.term !== undefined) term.term = updates.term;
+    if (updates.explanation !== undefined) term.explanation = updates.explanation;
+    if (updates.example !== undefined) term.example = updates.example;
+    term.updated_at = new Date().toISOString();
+    
+    await saveDB(db);
+    return term;
 }
 
 export async function deleteTerm(termId) {

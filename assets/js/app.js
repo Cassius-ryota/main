@@ -135,6 +135,9 @@ document.addEventListener("DOMContentLoaded", () => {
             // Render module analytics cards
             renderModuleAnalytics(analytics, moduleMap);
 
+            // NOTE: Bad grades now appear on Learning page instead of Profile
+            // await loadBadGradesSection(folderId, dashboardModulesCache);
+
         } catch (err) {
             console.error("Error loading analytics dashboard:", err);
         }
@@ -214,6 +217,273 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="score-count">Based on ${count} question${count !== 1 ? 's' : ''}</div>
             </div>
         `;
+    }
+
+    // ========== BAD GRADES DASHBOARD ==========
+    async function loadBadGradesSection(folderId, modules) {
+        try {
+            const response = await fetch("http://localhost:4000/api/bad-grades");
+            const data = await response.json();
+            const allBadQuestions = data.bad_questions || [];
+
+            // Build module map
+            const moduleMap = {};
+            modules.forEach(mod => {
+                moduleMap[mod.id] = mod.title;
+            });
+
+            // Filter by folder if applied
+            let badQuestions = allBadQuestions;
+            if (folderId !== "all") {
+                const moduleIdsInFolder = modules
+                    .filter(m => m.folder_id === folderId)
+                    .map(m => m.id);
+                
+                badQuestions = allBadQuestions.filter(item => 
+                    moduleIdsInFolder.includes(item.module_id)
+                );
+            }
+
+            // Populate filter dropdown
+            const filterSelect = document.getElementById("bad-grades-filter");
+            filterSelect.innerHTML = '<option value="">All Modules</option>';
+            const uniqueModules = [...new Set(badQuestions.map(q => q.module_id))];
+            uniqueModules.forEach(moduleId => {
+                const opt = document.createElement("option");
+                opt.value = moduleId;
+                opt.textContent = moduleMap[moduleId] || `Module ${moduleId}`;
+                filterSelect.appendChild(opt);
+            });
+
+            // Render bad questions
+            renderBadGradesCards(badQuestions, moduleMap);
+
+            // Setup filter listener
+            filterSelect.addEventListener("change", (e) => {
+                const selectedModule = e.target.value;
+                const filtered = selectedModule === "" 
+                    ? badQuestions 
+                    : badQuestions.filter(q => q.module_id === selectedModule);
+                renderBadGradesCards(filtered, moduleMap);
+            });
+
+        } catch (err) {
+            console.error("Error loading bad grades:", err);
+        }
+    }
+
+    function renderBadGradesCards(badQuestionsData, moduleMap) {
+        const container = document.getElementById("bad-grades-container");
+
+        // Flatten questions from all modules
+        let allQuestions = [];
+        badQuestionsData.forEach(item => {
+            item.questions.forEach((q, idx) => {
+                allQuestions.push({
+                    ...q,
+                    module_id: item.module_id,
+                    module_title: moduleMap[item.module_id] || "Unknown",
+                    questionIndex: idx
+                });
+            });
+        });
+
+        if (allQuestions.length === 0) {
+            container.innerHTML = '<p class="placeholder">No problematic questions yet. Keep studying!</p>';
+            return;
+        }
+
+        container.innerHTML = "";
+        allQuestions.forEach(q => {
+            const card = document.createElement("div");
+            card.className = "bad-grade-card";
+
+            card.innerHTML = `
+                <div class="bad-grade-card-header">
+                    <div class="bad-grade-card-title">
+                        <h3>${q.module_title}</h3>
+                        <div class="bad-grade-card-meta">
+                            <span>${q.question_type.toUpperCase()}</span>
+                            <span>${q.cognitive_level}</span>
+                            <span>Topic: ${q.topic}</span>
+                        </div>
+                    </div>
+                    <div class="bad-grade-score-badge">${q.score}/100</div>
+                </div>
+
+                <div class="bad-grade-card-body">
+                    <div class="bad-grade-card-question">
+                        ${q.question}
+                    </div>
+
+                    <div class="bad-grade-card-feedback">
+                        <strong>AI Feedback:</strong> ${q.feedback}
+                    </div>
+
+                    ${q.key_points_missed && q.key_points_missed.length > 0 ? `
+                        <div class="bad-grade-card-missed">
+                            <strong>Points to improve:</strong>
+                            <ul style="margin: 5px 0 0 20px;">
+                                ${q.key_points_missed.map(p => `<li>${p}</li>`).join('')}
+                            </ul>
+                        </div>
+                    ` : ''}
+
+                    <div class="bad-grade-card-actions">
+                        <button class="bad-grade-regenerate-btn" data-module-id="${q.module_id}" data-question-index="${q.questionIndex}">
+                            🔄 Generate Better Q
+                        </button>
+                        <button class="bad-grade-retry-btn" data-module-id="${q.module_id}">
+                            📝 Practice Again
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            container.appendChild(card);
+
+            // Add event listeners
+            card.querySelector(".bad-grade-regenerate-btn").addEventListener("click", async (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const moduleId = e.target.dataset.moduleId;
+                const questionIndex = e.target.dataset.questionIndex;
+                await regenerateQuestionFromProfile(e.target, moduleId, questionIndex);
+            });
+
+            card.querySelector(".bad-grade-retry-btn").addEventListener("click", async (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const moduleId = e.target.dataset.moduleId;
+                await retakeQuizzForModule(moduleId);
+            });
+        });
+    }
+
+    async function regenerateQuestionFromProfile(btn, moduleId, questionIndex) {
+        try {
+            console.log("[REGENERATE-FRONTEND] Starting regeneration");
+            
+            btn.disabled = true;
+            btn.textContent = "🔄 Generating...";
+
+            console.log("[REGENERATE-FRONTEND] Calling API for:", { moduleId, questionIndex });
+
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 60000); // 60 second timeout
+
+            const response = await fetch(`http://localhost:4000/api/bad-grades/${moduleId}/regenerate`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    questionIndex: parseInt(questionIndex)
+                }),
+                signal: controller.signal
+            });
+
+            clearTimeout(timeoutId);
+
+            console.log("[REGENERATE-FRONTEND] Response received:", response.status);
+
+            if (!response.ok) {
+                const errorData = await response.json();
+                throw new Error(errorData.error || `HTTP ${response.status}: ${response.statusText}`);
+            }
+
+            const data = await response.json();
+            console.log("[REGENERATE-FRONTEND] Response data:", data.success);
+
+            if (data.success && data.new_question) {
+                console.log("[REGENERATE-FRONTEND] Question generated successfully, updating DOM");
+                
+                // Get the card element
+                const card = btn.closest(".bad-grade-card");
+                if (!card) {
+                    throw new Error("Could not find parent card element");
+                }
+                console.log("[REGENERATE-FRONTEND] Found card element");
+
+                // Remove old regenerated display if exists
+                const existing = card.querySelector(".regenerated-question-display");
+                if (existing) {
+                    existing.remove();
+                    console.log("[REGENERATE-FRONTEND] Removed old regenerated display");
+                }
+                
+                // Create the new display element
+                const newQDiv = document.createElement("div");
+                newQDiv.className = "regenerated-question-display";
+                
+                // Create inner div with styling
+                const innerDiv = document.createElement("div");
+                innerDiv.style.cssText = "background: #d1fae5; border-left: 4px solid #10b981; padding: 12px; border-radius: 4px; margin-top: 12px;";
+                
+                // Add heading
+                const heading = document.createElement("p");
+                heading.style.cssText = "margin: 0 0 8px 0; color: #065f46; font-weight: 600;";
+                heading.textContent = `✨ New Question (Attempt #${data.regeneration_attempts}):`;
+                
+                // Add question
+                const questionP = document.createElement("p");
+                questionP.style.cssText = "color: #065f46; margin: 0; line-height: 1.5;";
+                questionP.textContent = data.new_question.question;
+                
+                innerDiv.appendChild(heading);
+                innerDiv.appendChild(questionP);
+                newQDiv.appendChild(innerDiv);
+                
+                console.log("[REGENERATE-FRONTEND] Created new display element");
+
+                // Insert before actions
+                const actions = card.querySelector(".bad-grade-card-actions");
+                if (actions) {
+                    actions.parentNode.insertBefore(newQDiv, actions);
+                    console.log("[REGENERATE-FRONTEND] Inserted before actions");
+                } else {
+                    card.appendChild(newQDiv);
+                    console.log("[REGENERATE-FRONTEND] Appended to card");
+                }
+
+                btn.textContent = "✓ Regenerated!";
+                console.log("[REGENERATE-FRONTEND] Regeneration complete!");
+            } else {
+                throw new Error(data.error || "Generated question was invalid");
+            }
+        } catch (err) {
+            console.error("[REGENERATE-FRONTEND] Error:", err.name, err.message);
+            
+            let errorMsg = err.message;
+            if (err.name === 'AbortError') {
+                errorMsg = "Request timeout (took longer than 60 seconds)";
+            }
+            
+            alert("Error generating question: " + errorMsg);
+            btn.disabled = false;
+            btn.textContent = "🔄 Generate Better Q";
+        }
+    }
+
+    async function retakeQuizzForModule(moduleId) {
+        // Switch to learning page and load module
+        navigateToPage("learning");
+        
+        // Wait for page to switch
+        setTimeout(() => {
+            // Find and select the module
+            const modules = document.querySelectorAll(".module-item");
+            const targetModule = Array.from(modules).find(m => m.dataset.moduleId === moduleId);
+            
+            if (targetModule) {
+                targetModule.classList.add("selected");
+                selectedModuleId = moduleId;
+                // Trigger generate mode
+                const generateRadio = document.querySelector('input[name="mode"][value="generate"]');
+                if (generateRadio) generateRadio.click();
+                window.scrollTo(0, 0);
+            }
+        }, 100);
     }
 
     // ========== EXAM BUILDER (LEARNING PAGE) ==========
@@ -479,6 +749,158 @@ document.addEventListener("DOMContentLoaded", () => {
         renderNode(folders);
     }
 
+    // ===  Terms Management Functions ===
+    const termsSection = document.getElementById("terms-section");
+    const termsListContainer = document.getElementById("terms-list");
+    const termInput = document.getElementById("term-input");
+    const explanationInput = document.getElementById("explanation-input");
+    const exampleInput = document.getElementById("example-input");
+    const addTermBtn = document.getElementById("add-term-btn");
+    
+    let currentFolderTerms = [];
+    
+    async function loadTermsForFolder(folderId) {
+        try {
+            const res = await fetch(`http://localhost:4000/api/terms/folder/${folderId}`);
+            if (!res.ok) throw new Error("Failed to load terms");
+            
+            const data = await res.json();
+            currentFolderTerms = data.terms || [];
+            
+            // Show/hide terms section
+            if (termsSection) {
+                termsSection.style.display = folderId === "root" ? "none" : "block";
+            }
+            
+            renderTermsList();
+        } catch (err) {
+            console.error("Error loading terms:", err);
+        }
+    }
+    
+    function renderTermsList() {
+        if (!termsListContainer) return;
+        
+        if (currentFolderTerms.length === 0) {
+            termsListContainer.innerHTML = '<p class="placeholder">No terms yet. Add one above!</p>';
+            return;
+        }
+        
+        termsListContainer.innerHTML = "";
+        currentFolderTerms.forEach(term => {
+            const card = document.createElement("div");
+            card.style.cssText = "background: var(--color-bg-light); padding: 15px; border-radius: 8px; border-left: 4px solid var(--color-primary);";
+            
+            card.innerHTML = `
+                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
+                    <h4 style="margin: 0; color: var(--color-primary);">${term.term}</h4>
+                    <div style="display: flex; gap: 5px;">
+                        <button class="edit-term-btn" data-term-id="${term.id}" style="padding: 4px 8px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.85em;">✏️</button>
+                        <button class="delete-term-btn" data-term-id="${term.id}" style="padding: 4px 8px; background: #ef4444; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.85em;">🗑️</button>
+                    </div>
+                </div>
+                <p style="margin: 5px 0; color: var(--color-text-secondary);"><strong>Explanation:</strong> ${term.explanation || "(no explanation)"}</p>
+                <p style="margin: 5px 0 0 0; color: var(--color-text-secondary);"><strong>Example:</strong> ${term.example || "(no example)"}</p>
+            `;
+            
+            termsListContainer.appendChild(card);
+        });
+        
+        // Add event listeners
+        document.querySelectorAll(".delete-term-btn").forEach(btn => {
+            btn.addEventListener("click", async (e) => {
+                e.preventDefault();
+                const termId = btn.dataset.termId;
+                if (confirm("Delete this term?")) {
+                    await deleteFolderTerm(termId);
+                }
+            });
+        });
+        
+        document.querySelectorAll(".edit-term-btn").forEach(btn => {
+            btn.addEventListener("click", async (e) => {
+                e.preventDefault();
+                const termId = btn.dataset.termId;
+                const term = currentFolderTerms.find(t => t.id === termId);
+                if (term) {
+                    termInput.value = term.term;
+                    explanationInput.value = term.explanation || "";
+                    exampleInput.value = term.example || "";
+                    termInput.focus();
+                    // Mark this as edit mode
+                    addTermBtn.dataset.editingId = termId;
+                    addTermBtn.textContent = "✏️ Update Term";
+                }
+            });
+        });
+    }
+    
+    async function addFolderTerm() {
+        try {
+            const term = termInput.value.trim();
+            const explanation = explanationInput.value.trim();
+            const example = exampleInput.value.trim();
+            
+            if (!term) {
+                alert("Please enter a term name");
+                return;
+            }
+            
+            if (addTermBtn.dataset.editingId) {
+                // Update existing term
+                const termId = addTermBtn.dataset.editingId;
+                const res = await fetch(`http://localhost:4000/api/terms/${termId}`, {
+                    method: "PUT",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ term, explanation, example })
+                });
+                
+                if (!res.ok) throw new Error("Failed to update term");
+                
+                delete addTermBtn.dataset.editingId;
+                addTermBtn.textContent = "➕ Add Term";
+            } else {
+                // Add new term
+                const res = await fetch(`http://localhost:4000/api/terms/folder/${currentFolderId}`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ term, explanation, example })
+                });
+                
+                if (!res.ok) {
+                    const error = await res.json();
+                    throw new Error(error.error || "Failed to add term");
+                }
+            }
+            
+            // Clear form and reload
+            termInput.value = "";
+            explanationInput.value = "";
+            exampleInput.value = "";
+            await loadTermsForFolder(currentFolderId);
+        } catch (err) {
+            console.error("Error:", err);
+            alert("Error: " + err.message);
+        }
+    }
+    
+    async function deleteFolderTerm(termId) {
+        try {
+            const res = await fetch(`http://localhost:4000/api/terms/${termId}`, { method: "DELETE" });
+            if (!res.ok) throw new Error("Failed to delete term");
+            
+            await loadTermsForFolder(currentFolderId);
+        } catch (err) {
+            console.error("Error:", err);
+            alert("Error: " + err.message);
+        }
+    }
+    
+    // Add event listener for add term button
+    if (addTermBtn) {
+        addTermBtn.addEventListener("click", addFolderTerm);
+    }
+
     // ===  eIfinder: Navigate to folder ===
     async function navigateToFolder(folderId) {
         currentFolderId = folderId;
@@ -486,7 +908,8 @@ document.addEventListener("DOMContentLoaded", () => {
         await Promise.all([
             loadModulesInFolder(folderId),
             updateBreadcrumb(folderId),
-            loadFolders() // Reload to update active state
+            loadFolders(), // Reload to update active state
+            loadTermsForFolder(folderId) // Load terms for this folder
         ]);
         updateToolbarButtons();
         updateSelectionInfo();
@@ -562,7 +985,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // ===  eIfinder: Render file grid ===
-    function renderFileGrid(subfolders, modules) {
+    async function renderFileGrid(subfolders, modules) {
         if (!fileGrid) return;
         
         fileGrid.innerHTML = "";
@@ -718,6 +1141,57 @@ document.addEventListener("DOMContentLoaded", () => {
             
             fileGrid.appendChild(item);
         });
+        
+        // Add "Bad Questions" virtual module if any exist
+        try {
+            const badGradesRes = await fetch("http://localhost:4000/api/bad-grades");
+            const badGradesData = await badGradesRes.json();
+            const allBadQuestions = badGradesData.bad_questions || [];
+            const totalBadCount = allBadQuestions.reduce((sum, item) => sum + (item.questions?.length || 0), 0);
+            
+            if (totalBadCount > 0) {
+                const badQItem = document.createElement("div");
+                badQItem.className = "file-item";
+                badQItem.dataset.moduleId = "bad-questions-virtual";
+                badQItem.dataset.type = "file";
+                
+                const icon = document.createElement("div");
+                icon.className = "file-icon";
+                icon.textContent = "📚";
+                icon.style.cssText = "font-size: 2em; display: flex; align-items: center; justify-content: center;";
+                
+                const name = document.createElement("div");
+                name.className = "file-name";
+                name.textContent = "📚 Bad Questions";
+                
+                const meta = document.createElement("div");
+                meta.className = "file-meta";
+                meta.textContent = `${totalBadCount} to improve`;
+                
+                badQItem.appendChild(icon);
+                badQItem.appendChild(name);
+                badQItem.appendChild(meta);
+                
+                if ("bad-questions-virtual" === selectedModuleId) {
+                    badQItem.classList.add("selected");
+                }
+                
+                badQItem.addEventListener("click", (e) => {
+                    if (examInProgress) return;
+                    
+                    document.querySelectorAll(".file-item").forEach(el => el.classList.remove("selected"));
+                    badQItem.classList.add("selected");
+                    selectedModuleId = "bad-questions-virtual";
+                    selectedItems = [{ type: "file", id: "bad-questions-virtual" }];
+                    updateToolbarButtons();
+                    updateSelectionInfo();
+                });
+                
+                fileGrid.appendChild(badQItem);
+            }
+        } catch (err) {
+            console.error("Error loading bad questions count:", err);
+        }
     }
 
     // ===  eIfinder: Handle file selection (recall mode) ===
@@ -1518,6 +1992,13 @@ document.addEventListener("DOMContentLoaded", () => {
         // Show difficulty only in generate mode (never show topic)
         const difficultyDisplay = mode === "generate" ? `<span class="question-difficulty">${difficultyLabel}</span>` : '';
 
+        // Add "Generate Better Q" button if it's a bad question
+        const regenerateButton = q.isBadQuestion ? `
+            <button class="regenerate-bad-q-btn" data-module-id="${q.module_id}" data-question-index="${q.questionIndex}" style="margin-top: 8px; padding: 6px 12px; background: #10b981; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.9em;">
+                🔄 Generate Better Q
+            </button>
+        ` : '';
+
         block.innerHTML = `
             <div class="question-header">
                 <span class="question-number">Question ${index}</span>
@@ -1525,9 +2006,65 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <p class="question-text">${q.question}</p>
             ${answerSection}
+            ${regenerateButton}
         `;
 
         examContent.appendChild(block);
+        
+        // Add event listener for regenerate button
+        if (q.isBadQuestion) {
+            const btn = block.querySelector(".regenerate-bad-q-btn");
+            if (btn) {
+                btn.addEventListener("click", async (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    btn.disabled = true;
+                    btn.textContent = "🔄 Generating...";
+                    
+                    try {
+                        const response = await fetch(`http://localhost:4000/api/bad-grades/${q.module_id}/regenerate`, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ questionIndex: q.questionIndex })
+                        });
+                        
+                        if (!response.ok) {
+                            const err = await response.json();
+                            throw new Error(err.error || "Failed to regenerate");
+                        }
+                        
+                        const data = await response.json();
+                        if (data.success && data.new_question) {
+                            // Replace the question in the block
+                            const questionTextEl = block.querySelector(".question-text");
+                            if (questionTextEl) {
+                                questionTextEl.textContent = data.new_question.question;
+                            }
+                            btn.textContent = "✓ Regenerated!";
+                            
+                            // Update currentGeneratedQuestions
+                            const qIndex = currentGeneratedQuestions.findIndex(
+                                qn => qn.module_id === q.module_id && qn.questionIndex === q.questionIndex
+                            );
+                            if (qIndex !== -1) {
+                                currentGeneratedQuestions[qIndex] = {
+                                    ...currentGeneratedQuestions[qIndex],
+                                    question: data.new_question.question
+                                };
+                            }
+                        } else {
+                            throw new Error("Invalid response");
+                        }
+                    } catch (err) {
+                        console.error("Error regenerating:", err);
+                        alert("Error: " + err.message);
+                        btn.disabled = false;
+                        btn.textContent = "🔄 Generate Better Q";
+                    }
+                });
+            }
+        }
     }
 
     // --- Main: Generate exam on button click ---
@@ -1548,7 +2085,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             submitBtn.disabled = true;
-            examContent.innerHTML = `<p class="placeholder">Generating questions with AI...</p>`;
+            examContent.innerHTML = `<p class="placeholder">Preparing questions...</p>`;
 
             const questionType = getSelectedRadio("questionType");
             const difficulty = getSelectedRadio("difficulty");
@@ -1556,7 +2093,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
             let questions = [];
 
-            if (mode === "generate") {
+            if (mode === "generate" && selectedModuleId === "bad-questions-virtual") {
+                // Load bad questions instead of generating
+                const badGradesRes = await fetch("http://localhost:4000/api/bad-grades");
+                const badGradesData = await badGradesRes.json();
+                const allBadQuestions = badGradesData.bad_questions || [];
+                
+                // Flatten all bad questions
+                questions = [];
+                allBadQuestions.forEach(item => {
+                    (item.questions || []).forEach((q, idx) => {
+                        questions.push({
+                            ...q,
+                            module_id: item.module_id,
+                            questionIndex: idx,
+                            isBadQuestion: true
+                        });
+                    });
+                });
+                
+                if (questions.length === 0) {
+                    examContent.innerHTML = `<p class="placeholder">No bad questions to improve. Keep up the good work!</p>`;
+                    submitBtn.disabled = false;
+                    return;
+                }
+                
+                currentGeneratedQuestions = questions;
+                currentModuleInfo = { id: "bad-questions-virtual", title: "📚 Bad Questions" };
+                
+                console.log("Loaded bad questions:", questions.length);
+                
+            } else if (mode === "generate") {
                 // Call the API to generate questions using OpenAI
                 const response = await fetch("http://localhost:4000/api/questions/generate", {
                     method: "POST",
@@ -2210,6 +2777,7 @@ document.addEventListener("DOMContentLoaded", () => {
         resultHTML += `
             <div class="results-actions">
                 <button id="review-terms-btn" type="button">Review Terms</button>
+                <button id="view-bad-grades-btn" type="button">⚠️ View Problematic Questions</button>
             </div>
         `;
         
@@ -2229,12 +2797,31 @@ document.addEventListener("DOMContentLoaded", () => {
         // Add handler for Review Terms button (use setTimeout to ensure DOM is ready)
         setTimeout(() => {
             const reviewTermsBtn = document.getElementById("review-terms-btn");
+            const badGradesBtn = document.getElementById("view-bad-grades-btn");
+            
+            console.log("Button Setup:", {
+                reviewTermsBtn: !!reviewTermsBtn,
+                badGradesBtn: !!badGradesBtn,
+                currentSubmissionData,
+                moduleIds: currentSubmissionData?.moduleIds
+            });
             
             if (reviewTermsBtn) {
                 reviewTermsBtn.addEventListener("click", async () => {
                     // Always show term review modal
                     showTermReviewModalWithReset();
                 }, { once: true });
+            }
+
+            if (badGradesBtn) {
+                badGradesBtn.addEventListener("click", async () => {
+                    // Show bad grades manager
+                    if (currentSubmissionData && currentSubmissionData.moduleIds && currentSubmissionData.moduleIds.length > 0) {
+                        await showBadGradesManager(currentSubmissionData.moduleIds[0]);
+                    } else {
+                        alert("No module ID available. Please try again.");
+                    }
+                });
             }
         }, 100);
         
@@ -2725,6 +3312,181 @@ document.addEventListener("DOMContentLoaded", () => {
         termsDateFilter.addEventListener("change", () => {
             loadAndDisplayTerms();
         });
+    }
+
+    // ========================
+    // BAD GRADES MANAGER
+    // ========================
+
+    async function showBadGradesManager(moduleId) {
+        console.log("showBadGradesManager called with moduleId:", moduleId);
+        try {
+            // Fetch bad questions for this module
+            const response = await fetch(`http://localhost:4000/api/bad-grades/${moduleId}`);
+            const badGrades = await response.json();
+
+            console.log("Bad grades response:", badGrades);
+
+            if (!badGrades.total_count || badGrades.total_count === 0) {
+                alert("✅ No problematic questions found! All questions scored 70% or above.");
+                return;
+            }
+
+            // Create modal
+            const modal = document.createElement('div');
+            modal.className = 'bad-grades-modal';
+            modal.innerHTML = `
+                <div class="bad-grades-content">
+                    <div class="bad-grades-header">
+                        <h2>⚠️ Problematic Questions (Below 70%)</h2>
+                        <p class="bad-grades-count">Total: ${badGrades.total_count} question(s) need review</p>
+                        <button class="bad-grades-close" title="Close">&times;</button>
+                    </div>
+                    
+                    <div class="bad-grades-list">
+                        ${badGrades.questions.map((q, index) => `
+                            <div class="bad-grade-item">
+                                <div class="bad-grade-header">
+                                    <h3>Question ${index + 1}</h3>
+                                    <span class="bad-grade-score">${q.score}/100</span>
+                                </div>
+                                
+                                <p class="bad-grade-question"><strong>Question:</strong></p>
+                                <p class="bad-grade-text">${q.question}</p>
+                                
+                                <p class="bad-grade-label"><strong>Your Answer:</strong></p>
+                                <p class="bad-grade-text">${q.user_answer || "No answer provided"}</p>
+                                
+                                <p class="bad-grade-label"><strong>Topic:</strong> ${q.topic}</p>
+                                <p class="bad-grade-label"><strong>Level:</strong> ${q.cognitive_level}</p>
+                                
+                                <p class="bad-grade-label"><strong>AI Feedback:</strong></p>
+                                <p class="bad-grade-feedback">${q.feedback}</p>
+                                
+                                ${q.key_points_covered && q.key_points_covered.length > 0 ? `
+                                    <p class="bad-grade-label"><strong>✓ Points You Got:</strong></p>
+                                    <ul class="bad-grade-list">
+                                        ${q.key_points_covered.map(p => `<li>${p}</li>`).join('')}
+                                    </ul>
+                                ` : ''}
+                                
+                                ${q.key_points_missed && q.key_points_missed.length > 0 ? `
+                                    <p class="bad-grade-label"><strong>✗ Points You Missed:</strong></p>
+                                    <ul class="bad-grade-list missed">
+                                        ${q.key_points_missed.map(p => `<li>${p}</li>`).join('')}
+                                    </ul>
+                                ` : ''}
+                                
+                                <button class="regenerate-btn" data-module-id="${moduleId}" data-question-index="${index}">
+                                    🔄 Generate Better Question
+                                </button>
+                                <button class="mark-fixed-btn" data-module-id="${moduleId}" data-question-index="${index}">
+                                    ✓ Mark As Fixed
+                                </button>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+
+            document.body.appendChild(modal);
+
+            // Close button
+            modal.querySelector('.bad-grades-close').addEventListener('click', () => {
+                modal.remove();
+            });
+
+            // Regenerate buttons
+            modal.querySelectorAll('.regenerate-btn').forEach(btn => {
+                btn.addEventListener('click', async (e) => {
+                    const moduleId = e.target.dataset.moduleId;
+                    const index = e.target.dataset.questionIndex;
+                    await regenerateBadQuestion(modal, moduleId, index);
+                });
+            });
+
+            // Mark as fixed buttons
+            modal.querySelectorAll('.mark-fixed-btn').forEach(btn => {
+                btn.addEventListener('click', async (e) => {
+                    const moduleId = e.target.dataset.moduleId;
+                    const index = e.target.dataset.questionIndex;
+                    await markQuestionFixed(modal, moduleId, index);
+                });
+            });
+
+        } catch (err) {
+            console.error("Error showing bad grades:", err);
+            alert("Error loading problematic questions: " + err.message);
+        }
+    }
+
+    async function regenerateBadQuestion(modal, moduleId, questionIndex) {
+        try {
+            const btn = modal.querySelector(`[data-module-id="${moduleId}"][data-question-index="${questionIndex}"].regenerate-btn`);
+            btn.disabled = true;
+            btn.textContent = "🔄 Generating...";
+
+            const response = await fetch(`http://localhost:4000/api/bad-grades/${moduleId}/regenerate`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    questionIndex: parseInt(questionIndex),
+                    moduleContent: "Generated replacement question"
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                const item = btn.closest('.bad-grade-item');
+                const newQDiv = document.createElement('div');
+                newQDiv.className = 'regenerated-question';
+                newQDiv.innerHTML = `
+                    <h4>✨ New Question (Attempt #${data.regeneration_attempts}):</h4>
+                    <p><strong>${data.new_question.question}</strong></p>
+                    <p><small>Type: ${data.new_question.question_type} | Level: ${data.new_question.cognitive_level}</small></p>
+                `;
+                item.appendChild(newQDiv);
+                btn.textContent = "✓ Regenerated!";
+            } else {
+                alert("Failed to regenerate: " + data.error);
+                btn.disabled = false;
+                btn.textContent = "🔄 Generate Better Question";
+            }
+        } catch (err) {
+            console.error("Error regenerating question:", err);
+            alert("Error: " + err.message);
+            const btn = modal.querySelector(`[data-module-id="${moduleId}"][data-question-index="${questionIndex}"].regenerate-btn`);
+            btn.disabled = false;
+            btn.textContent = "🔄 Generate Better Question";
+        }
+    }
+
+    async function markQuestionFixed(modal, moduleId, questionIndex) {
+        try {
+            const response = await fetch(`http://localhost:4000/api/bad-grades/${moduleId}/${questionIndex}`, {
+                method: 'DELETE'
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                const item = modal.querySelector(`[data-module-id="${moduleId}"][data-question-index="${questionIndex}"].regenerate-btn`).closest('.bad-grade-item');
+                item.style.opacity = '0.5';
+                item.style.textDecoration = 'line-through';
+                
+                const btn = item.querySelector('.mark-fixed-btn');
+                btn.disabled = true;
+                btn.textContent = "✓ Marked Fixed";
+
+                alert("Question marked as fixed and removed from problematic list.");
+            } else {
+                alert("Failed to mark as fixed: " + data.error);
+            }
+        } catch (err) {
+            console.error("Error marking question as fixed:", err);
+            alert("Error: " + err.message);
+        }
     }
     
     if (termsModuleFilter) {

@@ -154,6 +154,27 @@
                             <div class="file-grid" id="file-grid">
                                 <!-- Files and folders will be dynamically inserted here -->
                             </div>
+                            
+                            <!-- Terms Section -->
+                            <div id="terms-section" style="margin-top: 30px; padding: 20px; border-top: 1px solid var(--color-border); display: none;">
+                                <h3>📚 Terms & Definitions</h3>
+                                
+                                <!-- Add Term Form -->
+                                <div id="add-term-form" style="background: var(--color-bg-light); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                                    <h4 style="margin-top: 0;">Add New Term</h4>
+                                    <div style="display: grid; gap: 10px;">
+                                        <input type="text" id="term-input" placeholder="Term name" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px;">
+                                        <textarea id="explanation-input" placeholder="Explanation" rows="2" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px; font-family: inherit;"></textarea>
+                                        <textarea id="example-input" placeholder="Example" rows="2" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px; font-family: inherit;"></textarea>
+                                        <button id="add-term-btn" style="padding: 8px 16px; background: var(--color-primary); color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: 600;">➕ Add Term</button>
+                                    </div>
+                                </div>
+                                
+                                <!-- Terms List -->
+                                <div id="terms-list" style="display: grid; gap: 12px;">
+                                    <p class="placeholder">No terms yet. Add one above!</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -362,6 +383,19 @@
                 <div id="module-analytics-container">
                     <!-- Module analytics cards will be dynamically inserted here -->
                     <p class="placeholder">No analytics data available yet. Complete some exams to see your performance!</p>
+                </div>
+            </section>
+
+            <section class="bad-grades-section" style="display: none;">
+                <h2>⚠️ Questions to Improve (Scoring Below 70%)</h2>
+                <div class="bad-grades-controls">
+                    <label for="bad-grades-filter">Filter by Module:</label>
+                    <select id="bad-grades-filter">
+                        <option value="">All Modules</option>
+                    </select>
+                </div>
+                <div id="bad-grades-container">
+                    <p class="placeholder">No problematic questions yet. Keep studying!</p>
                 </div>
             </section>
         </div>

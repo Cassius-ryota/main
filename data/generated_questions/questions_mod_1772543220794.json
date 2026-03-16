@@ -1,0 +1,513 @@
+{
+  "created_at": "2026-03-03T13:28:28.193Z",
+  "last_updated": "2026-03-03T14:13:44.642Z",
+  "module_id": "mod_1772543220794",
+  "module_title": "Sottiaux_2",
+  "total_count": 36,
+  "questions": [
+    {
+      "question": "Wat is de basiswet van België?",
+      "options": [
+        "De Belgische Grondwet",
+        "Het Burgerlijk Wetboek",
+        "De Strafwet",
+        "De Handelswet"
+      ],
+      "correct_answer": "A",
+      "topic": "De Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wie heeft de rol van Koning in België volgens de Grondwet?",
+      "options": [
+        "De minister-president",
+        "De koning",
+        "De volksraad",
+        "De senaat"
+      ],
+      "correct_answer": "B",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat regelt artikel 33 van de Belgische Grondwet?",
+      "options": [
+        "Soevereiniteit en macht",
+        "De rechten van de burgers",
+        "De rol van de koning",
+        "De scheiding der machten"
+      ],
+      "correct_answer": "A",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende is een beginsel van de Belgische Grondwet?",
+      "options": [
+        "Parlementaire monarchie",
+        "Presidiale republiek",
+        "Absolute monarchie",
+        "Theocratie"
+      ],
+      "correct_answer": "A",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'liberale grondrechtencatalogus' in de Belgische Grondwet?",
+      "options": [
+        "Een lijst van rechten voor de koning",
+        "Een lijst van burgerrechten",
+        "Een lijst van economische rechten",
+        "Een lijst van politieke rechten"
+      ],
+      "correct_answer": "B",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de Raad van State in België?",
+      "options": [
+        "De wetgevende macht",
+        "De uitvoerende macht",
+        "Advies geven over wetgeving",
+        "De rechterlijke macht"
+      ],
+      "correct_answer": "C",
+      "topic": "Overige Belgische publiekrechtelijke bronnen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende is een bron van publiekrecht in België?",
+      "options": [
+        "De Belgische Grondwet",
+        "Het Burgerlijk Wetboek",
+        "De Handelswet",
+        "De Arbeidswet"
+      ],
+      "correct_answer": "A",
+      "topic": "Overige Belgische publiekrechtelijke bronnen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met 'representatief stelsel' in de context van de Belgische democratie?",
+      "options": [
+        "Directe verkiezingen",
+        "Indirecte vertegenwoordiging",
+        "Referenda",
+        "Burgerinitiatieven"
+      ],
+      "correct_answer": "B",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de Europese Unie in België?",
+      "options": [
+        "Nationale wetgeving controleren",
+        "Economische samenwerking",
+        "Rechters aanwijzen",
+        "Belastingen innen"
+      ],
+      "correct_answer": "B",
+      "topic": "Het Europese bestuursniveau",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van 'supranationaal' in de context van de Europese Unie?",
+      "options": [
+        "Boven de nationale wetgeving",
+        "Onder de nationale wetgeving",
+        "Gelijk aan nationale wetgeving",
+        "Geen juridische betekenis"
+      ],
+      "correct_answer": "A",
+      "topic": "Het Europese bestuursniveau",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een voorbeeld van een internationaal verdrag waar België deel van uitmaakt?",
+      "options": [
+        "Het Verdrag van Versailles",
+        "Het Europees Verdrag voor de Rechten van de Mens",
+        "Het VN-Handvest",
+        "De Europese Grondwet"
+      ],
+      "correct_answer": "B",
+      "topic": "Het internationale bestuursniveau",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke instantie heeft het laatste woord in de interpretatie van de Belgische Grondwet?",
+      "options": [
+        "De Koning",
+        "De Raad van State",
+        "Het Grondwettelijk Hof",
+        "De Federale Regering"
+      ],
+      "correct_answer": "C",
+      "topic": "Wijziging en interpretatie van de Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bepaalt artikel 21 van de Belgische Grondwet?",
+      "options": [
+        "De scheiding van kerk en staat",
+        "De onschendbaarheid van de koning",
+        "De vrijheid van meningsuiting",
+        "De rechten van de minderheden"
+      ],
+      "correct_answer": "A",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijke verplichting van de Belgische Grondwet met betrekking tot de rechterlijke macht?",
+      "options": [
+        "De rechterlijke macht is onafhankelijk",
+        "De rechterlijke macht is ondergeschikt aan de koning",
+        "De rechterlijke macht moet alle wetten goedkeuren",
+        "De rechterlijke macht heeft geen bevoegdheden"
+      ],
+      "correct_answer": "A",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van het Grondwettelijk Hof in België?",
+      "options": [
+        "Wetgeving controleren",
+        "Rechters benoemen",
+        "De koning adviseren",
+        "Belastingheffing bepalen"
+      ],
+      "correct_answer": "A",
+      "topic": "Wijziging en interpretatie van de Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een 'bijzondere meerderheidswet' in België?",
+      "options": [
+        "Een wet die goedgekeurd moet worden met een hogere stemverhouding",
+        "Een wet die alleen door de koning kan worden ingesteld",
+        "Een wet die door de Raad van State moet worden goedgekeurd",
+        "Een wet die alleen door de federale regering kan worden aangenomen"
+      ],
+      "correct_answer": "A",
+      "topic": "Overige Belgische publiekrechtelijke bronnen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt 'democratisch tekort' in?",
+      "options": [
+        "Gebrek aan vertegenwoordiging in de EU",
+        "Een teveel aan democratie",
+        "Een tekort aan stemmen",
+        "Een tekort aan wetten"
+      ],
+      "correct_answer": "A",
+      "topic": "Het Europese bestuursniveau",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een 'grondwettelijk gewoonterecht'?",
+      "options": [
+        "Een recht dat voortkomt uit de Grondwet",
+        "Een recht dat voortkomt uit de gewoonte",
+        "Een recht dat door de koning is vastgesteld",
+        "Een recht dat door de Raad van State is goedgekeurd"
+      ],
+      "correct_answer": "B",
+      "topic": "Overige Belgische publiekrechtelijke bronnen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van de soevereiniteit volgens artikel 33 van de Belgische Grondwet?",
+      "options": [
+        "Alle machten gaan uit van de koning.",
+        "Alle machten gaan uit van de natie.",
+        "Alle machten zijn verdeeld over de deelstaten.",
+        "Alle machten zijn onderworpen aan de Europese Unie."
+      ],
+      "correct_answer": "B",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe verschilt de parlementaire monarchie in België van een absolute monarchie?",
+      "options": [
+        "De koning heeft meer macht in een parlementaire monarchie.",
+        "De koning regeert maar niet verder dan de grondwet hem toestaat.",
+        "Er zijn geen verkiezingen in een parlementaire monarchie.",
+        "De ministers zijn niet verantwoordelijk voor de koning."
+      ],
+      "correct_answer": "B",
+      "topic": "Regeringsvormen",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de rechterlijke macht volgens artikel 40 van de Grondwet?",
+      "options": [
+        "De rechterlijke macht controleert de uitvoerende macht.",
+        "De rechterlijke macht wordt uitgeoefend door de regering.",
+        "De rechterlijke macht wordt uitgeoefend door de hoven en rechtbanken.",
+        "De rechterlijke macht heeft geen invloed op de wetgeving."
+      ],
+      "correct_answer": "C",
+      "topic": "Onafhankelijke rechterlijke macht",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt de 'grendelgrondwet' in binnen de Belgische context?",
+      "options": [
+        "Een grondwet die niet kan worden gewijzigd zonder een referendum.",
+        "Een grondwet die een tijdelijk karakter heeft.",
+        "Een grondwet die de fundamentele rechten beschermt tegen wijzigingen.",
+        "Een grondwet die alle macht bij de koning legt."
+      ],
+      "correct_answer": "C",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de procedure voor de wijziging van de Belgische Grondwet volgens artikel 195?",
+      "options": [
+        "Een eenvoudige meerderheid in het parlement is voldoende.",
+        "Er zijn drie fases: preconstituante, raadpleging en constituante.",
+        "Wijzigingen kunnen enkel door de koning worden goedgekeurd.",
+        "Er is geen specifieke procedure voor wijzigingen."
+      ],
+      "correct_answer": "B",
+      "topic": "Wijziging en interpretatie van de Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende artikelen betreft de onafhankelijkheid van de rechterlijke macht?",
+      "options": [
+        "Artikel 105 van de Grondwet.",
+        "Artikel 40 van de Grondwet.",
+        "Artikel 33 van de Grondwet.",
+        "Artikel 88 van de Grondwet."
+      ],
+      "correct_answer": "B",
+      "topic": "Onafhankelijke rechterlijke macht",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe wordt de democratie volgens de Belgische Grondwet gekarakteriseerd?",
+      "options": [
+        "Door directe democratie en referenda.",
+        "Door een representatief stelsel en pacificatiedemocratie.",
+        "Door een absolute monarchie.",
+        "Door de afschaffing van de verkiezingen."
+      ],
+      "correct_answer": "B",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn de kardinale vrijheden volgens de liberale grondrechtencatalogus?",
+      "options": [
+        "Vrijheid van meningsuiting, vereniging, godsdienst en onderwijs.",
+        "Vrijheid van handel, industrie en landbouw.",
+        "Vrijheid van het rechtssysteem.",
+        "Vrijheid van immigratie en emigratie."
+      ],
+      "correct_answer": "A",
+      "topic": "Basisbeginselen van de Belgische Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met de 'teleologische interpretatiemethode' in de context van de Grondwet?",
+      "options": [
+        "Een methode die de historische context van de Grondwet benadrukt.",
+        "Een methode die de Grondwet interpreteert op basis van de bedoeling van de grondwetgever.",
+        "Een methode die enkel de letterlijke tekst van de Grondwet volgt.",
+        "Een methode die geen enkele interpretatie toelaat."
+      ],
+      "correct_answer": "B",
+      "topic": "Wijziging en interpretatie van de Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de impact van de staatshervormingen op de Belgische wetgeving?",
+      "options": [
+        "De federale overheid heeft nu alle wetgevende macht.",
+        "Er is een duidelijke scheiding tussen federale en deelstaatbevoegdheden.",
+        "De deelstaten hebben geen eigen bevoegdheden.",
+        "De wetten zijn enkel geldig op federaal niveau."
+      ],
+      "correct_answer": "B",
+      "topic": "Wetsbegrip in de Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van de Europese Unie volgens de Schumanverklaring?",
+      "options": [
+        "Een directe democratie met referenda.",
+        "Een supranationale samenwerking die op solidariteit berust.",
+        "Een federatie van onafhankelijke staten.",
+        "Een organisatie zonder wetgevende macht."
+      ],
+      "correct_answer": "B",
+      "topic": "Het Europese bestuursniveau",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het doel van artikel 288 VWEU?",
+      "options": [
+        "Het vaststellen van de Europese wetgeving.",
+        "Het definiëren van de bevoegdheden van de lidstaten.",
+        "Het bieden van richtlijnen voor nationale wetgeving.",
+        "Het reguleren van de Europese interne markt."
+      ],
+      "correct_answer": "A",
+      "topic": "Wetgevings- en uitvoeringshandelingen",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt de 'supranationale' aard van de Europese Unie in?",
+      "options": [
+        "De EU heeft geen enkele macht boven de lidstaten.",
+        "De EU kan wetten aannemen die voor alle lidstaten gelden.",
+        "De EU is enkel een samenwerkingsverband tussen staten.",
+        "De EU heeft meer macht dan nationale regeringen."
+      ],
+      "correct_answer": "B",
+      "topic": "Basisbeginselen van de Unieverdragen",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke juridische bron heeft voorrang in België?",
+      "options": [
+        "De Grondwet.",
+        "Europese verordeningen.",
+        "Nationale wetgeving.",
+        "Internationale verdragen."
+      ],
+      "correct_answer": "A",
+      "topic": "Hiërarchie van rechtsbronnen",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de functie van de Raad van State in België?",
+      "options": [
+        "Het opstellen van de Grondwet.",
+        "Het geven van advies over wetgeving en het beoordelen van geschillen.",
+        "Het uitvoeren van de wetten.",
+        "Het vertegenwoordigen van België in internationale zaken."
+      ],
+      "correct_answer": "B",
+      "topic": "Overige Belgische publiekrechtelijke bronnen",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een van de gevolgen van de 'Ewigkeitsklausel' in andere landen?",
+      "options": [
+        "Grondwet kan niet gewijzigd worden.",
+        "Grondwet kan enkel door een referendum gewijzigd worden.",
+        "Er zijn geen inhoudelijke grenzen aan wijzigingen.",
+        "Er is een strikte procedure voor wijzigingen."
+      ],
+      "correct_answer": "B",
+      "topic": "Wijziging en interpretatie van de Grondwet",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn de belangrijkste kenmerken van de Belgische publiekrechtelijke bronnen?",
+      "options": [
+        "Ze zijn uitsluitend nationaal van aard.",
+        "Ze zijn ook internationaal en Europees van aard.",
+        "Ze zijn enkel van toepassing op de federale overheid.",
+        "Ze zijn niet bindend voor de deelstaten."
+      ],
+      "correct_answer": "B",
+      "topic": "Bronnen van publiekrecht",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van het Europees Hof voor de Rechten van de Mens?",
+      "options": [
+        "Het interpreteren van de Belgische Grondwet.",
+        "Het beschermen van mensenrechten op Europees niveau.",
+        "Het goedkeuren van nationale wetgeving.",
+        "Het beoordelen van de Belgische wetgevende macht."
+      ],
+      "correct_answer": "B",
+      "topic": "Internationaal recht",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    }
+  ]
+}

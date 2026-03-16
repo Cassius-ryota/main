@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-03-03T13:53:48.492Z",
+  "last_updated": "2026-03-03T14:05:13.315Z",
+  "module_id": "mod_1772543215598",
+  "total_count": 3,
+  "questions": [
+    {
+      "question": "Wat zijn de twee belangrijkste functies van de grondwet volgens de leerstof?",
+      "type": "open",
+      "user_answer": "Nn",
+      "score": 10,
+      "feedback": "De student heeft geen relevante informatie gegeven over de functies van de grondwet. Het is belangrijk om de belangrijkste functies, zoals de bescherming van de fundamentele rechten en de organisatie van de staat, te benoemen. Probeer in de toekomst meer aandacht te besteden aan de vraag en de leerstof.",
+      "key_points_covered": [],
+      "key_points_missed": [
+        "Bescherming van de fundamentele rechten",
+        "Regeling van de organisatie en werking van de staat"
+      ],
+      "topic": "unknown",
+      "cognitive_level": "low",
+      "bloom_level": null,
+      "question_type": "open",
+      "flagged_at": "2026-03-03T13:53:48.492Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Wat is de primaire functie van de grondwet volgens het Belgisch recht?",
+      "type": "mcq",
+      "user_answer": "D",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "low",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:05:13.315Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Wat wordt verstaan onder horizontale machtenscheiding?",
+      "type": "mcq",
+      "user_answer": "D",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "low",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-03T14:05:13.315Z",
+      "regeneration_attempts": 0
+    }
+  ]
+}
