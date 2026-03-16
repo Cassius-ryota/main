@@ -1,11 +1,16 @@
 # Genius - AI Examination Builder
 
-An intelligent web application that generates AI-powered exam questions from PowerPoint learning modules. Students can upload their course materials, organize them in folders, and generate customized exam questions based on difficulty level and question type.
+An intelligent web application that generates AI-powered exam questions from learning materials. Students can upload PowerPoint, Word, PDF, Markdown, and JSON files, organize them in folders, and generate customized exam questions based on difficulty level and question type.
 
 ## Features
 
 - **📁 File Management (eIfinder)**: Organize learning modules in a hierarchical folder structure with drag-and-drop support
-- **📤 Module Upload**: Upload PowerPoint files (.ppt/.pptx) as learning modules
+- **📤 Module Upload**: Upload learning materials in multiple formats:
+  - PowerPoint (.ppt, .pptx)
+  - Word Documents (.doc, .docx)
+  - PDF Files (.pdf)
+  - Markdown (.md)
+  - JSON (.json)
 - **🤖 AI Question Generation**: Generate exam questions using OpenAI's GPT-4 model
 - **📝 Multiple Question Types**: 
   - Multiple Choice Questions (MCQ)

@@ -1,0 +1,330 @@
+{
+  "submitted_at": "2026-03-04T16:34:49.406Z",
+  "module_ids": [
+    "mod_1772624419357"
+  ],
+  "total_questions": 13,
+  "mcq_count": 13,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 77,
+  "open_avg_score": null,
+  "overall_score": 77,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is volgens de tekst een belangrijke paradox binnen de normatieve ethiek?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De noodzaak van universele ethiek versus de onmogelijkheid ervan.",
+        "De afwezigheid van traditionele waarden in de moderne samenleving.",
+        "De volledige acceptatie van technocratie als de enige oplossing.",
+        "De enige weg naar morele ontwikkeling via individualisme."
+      ],
+      "userAnswerText": "De noodzaak van universele ethiek versus de onmogelijkheid ervan.",
+      "correctAnswerText": "De noodzaak van universele ethiek versus de onmogelijkheid ervan.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Hoe wordt de disjunctie feit-waarde beschreven in de context van de moderne ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Als een puur formeel-logisch probleem.",
+        "Als een typisch probleem van de moderniteit.",
+        "Als een onbelangrijk aspect van de ethische discussie.",
+        "Als een oplossing voor morele dilemma's."
+      ],
+      "userAnswerText": "Als een typisch probleem van de moderniteit.",
+      "correctAnswerText": "Als een typisch probleem van de moderniteit.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat impliceert de term 'technocratie' in de tekst?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een samenleving die volledig door technocraten wordt bestuurd.",
+        "Een systeem waarin technologie de doelen stelt.",
+        "Een afwijzing van alle morele waarden.",
+        "Een kritiek op traditionele ethische systemen."
+      ],
+      "userAnswerText": "Een systeem waarin technologie de doelen stelt.",
+      "correctAnswerText": "Een systeem waarin technologie de doelen stelt.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke van de volgende uitspraken beschrijft het ideaal van zelfbeschikking het beste?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het idee dat mensen hun waarden zelf kunnen kiezen.",
+        "De overtuiging dat technologie onze waarden bepaalt.",
+        "De nadruk op rationele kritiek als leidraad voor handelen.",
+        "De acceptatie van een externe morele autoriteit."
+      ],
+      "userAnswerText": "Het idee dat mensen hun waarden zelf kunnen kiezen.",
+      "correctAnswerText": "Het idee dat mensen hun waarden zelf kunnen kiezen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is een gevolg van de 'disjunctie doel-middel' in de moderne ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een herwaardering van traditionele waarden.",
+        "De erkenning dat technologie de richting van de mens bepaalt.",
+        "Een toename van morele pluraliteit en diversiteit.",
+        "De afname van individuele verantwoordelijkheden."
+      ],
+      "userAnswerText": "De erkenning dat technologie de richting van de mens bepaalt.",
+      "correctAnswerText": "De erkenning dat technologie de richting van de mens bepaalt.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "In welke context wordt de term 'moralisering van apparaten' gebruikt?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Als kritiek op technocratische systemen.",
+        "Als een manier om menselijke waarden aan technologie toe te voegen.",
+        "Als een argument tegen individualisme.",
+        "Als een beschrijving van technologische vooruitgang."
+      ],
+      "userAnswerText": "Als een manier om menselijke waarden aan technologie toe te voegen.",
+      "correctAnswerText": "Als een manier om menselijke waarden aan technologie toe te voegen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Hoe kan de legitimeringscrisis in de huidige maatschappij worden gekarakteriseerd?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Als een afname van technologische invloed.",
+        "Als de noodzaak om waarden opnieuw te definiëren.",
+        "Als een terugkeer naar traditionele ethische normen.",
+        "Als een volledige acceptatie van technologische rationaliteit."
+      ],
+      "userAnswerText": "Als een terugkeer naar traditionele ethische normen.",
+      "correctAnswerText": "Als de noodzaak om waarden opnieuw te definiëren.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is volgens de tekst een gevolg van het 'einde van de grote verhalen'?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een sterke toename van collectieve waarden.",
+        "Een groeiende acceptatie van cynisme en apathie.",
+        "Een duidelijke richting in politieke en sociale waarden.",
+        "Een hernieuwde focus op universele ethiek."
+      ],
+      "userAnswerText": "Een groeiende acceptatie van cynisme en apathie.",
+      "correctAnswerText": "Een groeiende acceptatie van cynisme en apathie.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is een kenmerk van de teleologische ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De nadruk op de intentie achter handelingen.",
+        "De beoordeling van handelingen op basis van hun gevolgen.",
+        "De ondergeschiktheid van doelen aan morele regels.",
+        "De afwezigheid van een doel in ethisch handelen."
+      ],
+      "userAnswerText": "De beoordeling van handelingen op basis van hun gevolgen.",
+      "correctAnswerText": "De beoordeling van handelingen op basis van hun gevolgen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een kernprobleem van de disjunctie feit-waarde in de moderne ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De onmogelijkheid om waarden te kiezen.",
+        "De scheiding tussen subjectieve en objectieve waarheden.",
+        "De reductie van ethiek tot formele logica.",
+        "De afwezigheid van universele morele principes."
+      ],
+      "userAnswerText": "De scheiding tussen subjectieve en objectieve waarheden.",
+      "correctAnswerText": "De scheiding tussen subjectieve en objectieve waarheden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Hoe wordt de relatie tussen technologie en ethiek in de tekst gekarakteriseerd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Technologie wordt gezien als een neutrale factor.",
+        "Technologie bepaalt de inhoud van ethische normen.",
+        "Technologie en ethiek zijn volledig gescheiden.",
+        "Technologie heeft geen invloed op morele waarden."
+      ],
+      "userAnswerText": "Technologie bepaalt de inhoud van ethische normen.",
+      "correctAnswerText": "Technologie bepaalt de inhoud van ethische normen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat kan men concluderen over de impact van individualisme op de hedendaagse ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "C",
+      "options": [
+        "Het bevordert de collectieve verantwoordelijkheid.",
+        "Het leidt tot een herwaardering van traditionele waarden.",
+        "Het creëert ruimte voor persoonlijke morele keuzes.",
+        "Het vermindert de noodzaak voor sociale normen."
+      ],
+      "userAnswerText": "Het leidt tot een herwaardering van traditionele waarden.",
+      "correctAnswerText": "Het creëert ruimte voor persoonlijke morele keuzes.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is de rol van de plichtsethiek volgens Kant in de moderne ethiek?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Het biedt een kader voor het evalueren van doelen.",
+        "Het benadrukt de noodzaak van morele intenties.",
+        "Het stelt dat de gevolgen van handelingen cruciaal zijn.",
+        "Het ontkent de waarde van menselijke autonomie."
+      ],
+      "userAnswerText": "Het stelt dat de gevolgen van handelingen cruciaal zijn.",
+      "correctAnswerText": "Het benadrukt de noodzaak van morele intenties.",
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is volgens de tekst een belangrijke paradox binnen de normatieve ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de disjunctie feit-waarde beschreven in de context van de moderne ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat impliceert de term 'technocratie' in de tekst?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende uitspraken beschrijft het ideaal van zelfbeschikking het beste?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een gevolg van de 'disjunctie doel-middel' in de moderne ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "In welke context wordt de term 'moralisering van apparaten' gebruikt?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe kan de legitimeringscrisis in de huidige maatschappij worden gekarakteriseerd?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is volgens de tekst een gevolg van het 'einde van de grote verhalen'?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van de teleologische ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kernprobleem van de disjunctie feit-waarde in de moderne ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de relatie tussen technologie en ethiek in de tekst gekarakteriseerd?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat kan men concluderen over de impact van individualisme op de hedendaagse ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van de plichtsethiek volgens Kant in de moderne ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    }
+  ],
+  "bad_questions_count": 3
+}

@@ -1,0 +1,426 @@
+{
+  "submitted_at": "2026-03-04T15:46:56.014Z",
+  "module_ids": [
+    "mod_1772624419357"
+  ],
+  "total_questions": 17,
+  "mcq_count": 17,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 59,
+  "open_avg_score": null,
+  "overall_score": 59,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de paradox van Apel?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Een universele ethiek is noodzakelijk maar onmogelijk.",
+        "Een ethiek gebaseerd op individuele verantwoordelijkheid is altijd haalbaar.",
+        "Traditionele waarden zijn altijd superieur aan moderne waarden.",
+        "De disjunctie tussen feit en waarde is niet relevant."
+      ],
+      "userAnswerText": "Een universele ethiek is noodzakelijk maar onmogelijk.",
+      "correctAnswerText": "Een universele ethiek is noodzakelijk maar onmogelijk.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat betekent de term 'technocratie' in de context van deze leerstof?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Het bestuur door technocraten.",
+        "De invloed van technologie op besluitvorming.",
+        "De afwezigheid van morele waarden in de techniek.",
+        "De opkomst van politieke systemen."
+      ],
+      "userAnswerText": "De afwezigheid van morele waarden in de techniek.",
+      "correctAnswerText": "De invloed van technologie op besluitvorming.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de disjunctie feit-waarde?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De scheiding tussen wat is en wat zou moeten zijn.",
+        "Het verschil tussen subjectieve en objectieve waarden.",
+        "De contradictie tussen individuele en collectieve waarden.",
+        "De relatie tussen doel en middel."
+      ],
+      "userAnswerText": "De scheiding tussen wat is en wat zou moeten zijn.",
+      "correctAnswerText": "De scheiding tussen wat is en wat zou moeten zijn.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de teleologische ethiek in?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De focus op de plicht en morele regels.",
+        "De vraag naar het doel van handelingen.",
+        "De nadruk op individuele intenties.",
+        "De afwezigheid van doelen in morele keuzes."
+      ],
+      "userAnswerText": "De vraag naar het doel van handelingen.",
+      "correctAnswerText": "De vraag naar het doel van handelingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is een kenmerk van de deontologische ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De nadruk op de gevolgen van handelingen.",
+        "De focus op plichten en morele regels.",
+        "De afwezigheid van morele overwegingen.",
+        "De relatieve waarde van doelen."
+      ],
+      "userAnswerText": "De focus op plichten en morele regels.",
+      "correctAnswerText": "De focus op plichten en morele regels.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat wordt bedoeld met 'doelrationaliteit'?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Rationele keuzes gebaseerd op de gevolgen.",
+        "Keuzes die voortkomen uit culturele normen.",
+        "Willekeurige beslissingen zonder doel.",
+        "De nadruk op individuele voorkeuren."
+      ],
+      "userAnswerText": "Rationele keuzes gebaseerd op de gevolgen.",
+      "correctAnswerText": "Rationele keuzes gebaseerd op de gevolgen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wie wordt vaak geassocieerd met de 'disjunctie feit-waarde'?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Immanuel Kant.",
+        "David Hume.",
+        "Max Weber.",
+        "Aristoteles."
+      ],
+      "userAnswerText": "David Hume.",
+      "correctAnswerText": "David Hume.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat betekent 'entzauberung der welt' in de context van deze leerstof?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "De bevrijding van traditionele waarden.",
+        "De rationalisering van de wereld.",
+        "De terugkeer naar religieuze waarden.",
+        "De afwijzing van moderne technieken."
+      ],
+      "userAnswerText": "De bevrijding van traditionele waarden.",
+      "correctAnswerText": "De rationalisering van de wereld.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat wordt bedoeld met 'macro-niveau' in deze context?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Individuele verantwoordelijkheden.",
+        "Planetaire verantwoordelijkheden.",
+        "Culturele verschillen.",
+        "Technologische ontwikkelingen."
+      ],
+      "userAnswerText": "Planetaire verantwoordelijkheden.",
+      "correctAnswerText": "Planetaire verantwoordelijkheden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een mogelijke reactie op de legitimeringscrisis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Collectieve verantwoordelijkheid.",
+        "Individualisme en cynisme.",
+        "Versterking van traditionele waarden.",
+        "Afname van technologische invloed."
+      ],
+      "userAnswerText": "Individualisme en cynisme.",
+      "correctAnswerText": "Individualisme en cynisme.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is een belangrijke eigenschap van de moderne tijd?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Het ontbreken van waarden.",
+        "De nadruk op rationele kritiek.",
+        "De terugkeer naar tradities.",
+        "De afwezigheid van technologische vooruitgang."
+      ],
+      "userAnswerText": "Het ontbreken van waarden.",
+      "correctAnswerText": "De nadruk op rationele kritiek.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is een gevolg van de technocratie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Afname van technische innovaties.",
+        "Technologische doelen worden zelf geïnduceerd.",
+        "Versterking van ethische normen.",
+        "Meer invloed van politiek op techniek."
+      ],
+      "userAnswerText": "Technologische doelen worden zelf geïnduceerd.",
+      "correctAnswerText": "Technologische doelen worden zelf geïnduceerd.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt de 'moralisering van apparaten' in?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "De technische vooruitgang heeft geen ethische implicaties.",
+        "De apparaten worden gezien als morele agenten.",
+        "Technologie wordt onterecht geëthiseerd.",
+        "De morele impact van technologie wordt genegeerd."
+      ],
+      "userAnswerText": "De morele impact van technologie wordt genegeerd.",
+      "correctAnswerText": "De apparaten worden gezien als morele agenten.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is een kenmerk van individualisme in de late moderniteit?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "Verlies van collectieve waarden.",
+        "Bevordering van gemeenschapszin.",
+        "Focus op gezamenlijke verantwoordelijkheden.",
+        "Versterking van sociale structuren."
+      ],
+      "userAnswerText": "Focus op gezamenlijke verantwoordelijkheden.",
+      "correctAnswerText": "Verlies van collectieve waarden.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat wordt bedoeld met 'abstracte idealen'?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Concrete doelen en waarden.",
+        "Idealen die niet in de praktijk worden gebracht.",
+        "De toepassing van traditionele waarden.",
+        "De invloed van persoonlijke ervaringen."
+      ],
+      "userAnswerText": "Concrete doelen en waarden.",
+      "correctAnswerText": "Idealen die niet in de praktijk worden gebracht.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Wat is de rol van de technologische evolutie volgens de leerstof?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het creëert nieuwe ethische dilemma's.",
+        "Het heeft geen invloed op morele waarden.",
+        "Het versterkt traditionele ethiek.",
+        "Het beperkt individuele keuzes."
+      ],
+      "userAnswerText": "Het creëert nieuwe ethische dilemma's.",
+      "correctAnswerText": "Het creëert nieuwe ethische dilemma's.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Wat houdt de 'legitimeringscrisis' in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "De afwezigheid van waarden in de moderne samenleving.",
+        "De onmogelijkheid om ethische normen te handhaven.",
+        "De toegenomen invloed van politieke structuren.",
+        "De afname van technologische innovaties."
+      ],
+      "userAnswerText": "De afwezigheid van waarden in de moderne samenleving.",
+      "correctAnswerText": "De onmogelijkheid om ethische normen te handhaven.",
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de paradox van Apel?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent de term 'technocratie' in de context van deze leerstof?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de disjunctie feit-waarde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de teleologische ethiek in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van de deontologische ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met 'doelrationaliteit'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wie wordt vaak geassocieerd met de 'disjunctie feit-waarde'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent 'entzauberung der welt' in de context van deze leerstof?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat wordt bedoeld met 'macro-niveau' in deze context?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een mogelijke reactie op de legitimeringscrisis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijke eigenschap van de moderne tijd?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een gevolg van de technocratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de 'moralisering van apparaten' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een kenmerk van individualisme in de late moderniteit?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat wordt bedoeld met 'abstracte idealen'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van de technologische evolutie volgens de leerstof?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de 'legitimeringscrisis' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    }
+  ],
+  "bad_questions_count": 7
+}

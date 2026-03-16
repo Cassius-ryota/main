@@ -1,0 +1,374 @@
+{
+  "submitted_at": "2026-03-06T20:27:17.783Z",
+  "module_ids": [
+    "mod_1772643460609"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 76,
+  "overall_score": 76,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de drie luiken van de totstandkoming van een contract volgens het Burgerlijk Wetboek?",
+      "type": "open",
+      "userAnswer": "Onderhandelingen, aanbod en aanvaarding.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the three key elements in the formation of a contract according to the Belgian Civil Code: negotiations, offer, and acceptance. However, it would have been beneficial to elaborate on each element briefly to demonstrate a deeper understanding of their significance in the contract formation process.",
+      "key_points_covered": [
+        "Onderhandelingen (Negotiations)",
+        "Aanbod (Offer)",
+        "Aanvaarding (Acceptance)"
+      ],
+      "key_points_missed": []
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Noem de vier geldigheidsvereisten voor een contract zoals vermeld in artikel 5.27 BW.",
+      "type": "open",
+      "userAnswer": "Toestemming, bekwaamheid, een bepaald voorwerp en een geoorloofde oorzaak.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the four validity requirements for a contract under Belgian law: consent, capacity, a definite object, and a lawful cause. However, it would be beneficial to elaborate on each requirement to demonstrate a deeper understanding of their implications in contract law.",
+      "key_points_covered": [
+        "Toestemming (consent)",
+        "Bekwaamheid (capacity)",
+        "Een bepaald voorwerp (a definite object)",
+        "Een geoorloofde oorzaak (a lawful cause)"
+      ],
+      "key_points_missed": []
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat wordt bedoeld met 'onderhandelingsvrijheid' volgens artikel 5.15 BW?",
+      "type": "open",
+      "userAnswer": "Dat partijen vrij zijn om te onderhandelen en eventueel de onderhandelingen stop te zetten.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that parties have the freedom to negotiate and can choose to stop negotiations. However, it could be improved by explicitly mentioning that 'onderhandelingsvrijheid' also implies that parties can determine the terms of their negotiations without external pressure, as outlined in artikel 5.15 BW.",
+      "key_points_covered": [
+        "Parties are free to negotiate",
+        "Parties can stop negotiations"
+      ],
+      "key_points_missed": [
+        "The concept of determining terms without external pressure",
+        "The legal context of 'onderhandelingsvrijheid' in Belgian law"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke rol speelt de goede trouw tijdens de precontractuele onderhandelingen?",
+      "type": "open",
+      "userAnswer": "Partijen moeten eerlijk handelen en elkaar niet misleiden tijdens onderhandelingen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the importance of honesty and the prohibition against misleading each other during precontractual negotiations, which aligns with the principle of goede trouw in Belgian law. However, you could have expanded on the implications of good faith, such as the obligation to disclose relevant information or the consequences of bad faith negotiations.",
+      "key_points_covered": [
+        "Eerlijk handelen",
+        "Elkaar niet misleiden"
+      ],
+      "key_points_missed": [
+        "Verplichting tot informatieverstrekking",
+        "Gevolgen van slechte trouw",
+        "Relevante juridische principes of artikelen uit het Belgisch recht"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat zijn de mogelijke gevolgen van het foutief afbreken van onderhandelingen volgens artikel 5.17 BW?",
+      "type": "open",
+      "userAnswer": "Schadevergoeding voor de andere partij.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that the other party may be entitled to damages as a result of the wrongful termination of negotiations. However, it would have been beneficial to elaborate on the conditions under which such damages are awarded and to mention the principle of precontractual liability as outlined in Article 5.17 BW.",
+      "key_points_covered": [
+        "Schadevergoeding voor de andere partij"
+      ],
+      "key_points_missed": [
+        "Uitleg over precontractuele aansprakelijkheid",
+        "Voorwaarden voor schadevergoeding volgens artikel 5.17 BW"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt de informatieplicht in tijdens de precontractuele onderhandelingen volgens artikel 5.16 BW?",
+      "type": "open",
+      "userAnswer": "Dat partijen belangrijke informatie moeten meedelen die relevant is voor het contract.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that parties must share important information relevant to the contract, which aligns with the principle of the information duty during precontractual negotiations. However, it would have been beneficial to mention the specific obligations outlined in artikel 5.16 BW, such as the requirement for parties to act in good faith and the potential consequences of failing to disclose relevant information.",
+      "key_points_covered": [
+        "Parties must share important information",
+        "Relevance of information to the contract"
+      ],
+      "key_points_missed": [
+        "Specific obligations under artikel 5.16 BW",
+        "Good faith requirement during negotiations",
+        "Consequences of non-disclosure"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is een 'aanbod' volgens artikel 5.18 BW?",
+      "type": "open",
+      "userAnswer": "Een voorstel om een contract te sluiten dat voldoende bepaald is.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies an 'aanbod' as a proposal to enter into a contract that is sufficiently determined, which aligns with the definition in article 5.18 BW. However, it would have been beneficial to mention that an aanbod must also be communicated to the offeree to be valid.",
+      "key_points_covered": [
+        "Voorstel om een contract te sluiten",
+        "Voldoende bepaald"
+      ],
+      "key_points_missed": [
+        "Communicatie van het aanbod aan de offeree"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Hoe kan een aanbod worden herroepen volgens artikel 5.19 BW?",
+      "type": "open",
+      "userAnswer": "Door het aanbod terug te trekken voordat het wordt aanvaard.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that an offer can be revoked before it is accepted, which is a fundamental principle under Belgian law. However, it would have been beneficial to mention that the revocation must be communicated to the offeree to be effective, as outlined in article 5.19 BW.",
+      "key_points_covered": [
+        "An offer can be revoked before acceptance."
+      ],
+      "key_points_missed": [
+        "The requirement for the revocation to be communicated to the offeree."
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is het verschil tussen aanvaarding en afwijzing van een aanbod volgens artikel 5.20 BW?",
+      "type": "open",
+      "userAnswer": "Aanvaarding betekent instemmen met het aanbod, afwijzing betekent het niet accepteren.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the basic definitions of aanvaarding (acceptance) and afwijzing (rejection) of an offer. However, it would benefit from a more detailed explanation of how these concepts are applied under article 5.20 BW, particularly regarding the conditions for valid acceptance and the implications of rejection.",
+      "key_points_covered": [
+        "Aanvaarding betekent instemmen met het aanbod.",
+        "Afwijzing betekent het niet accepteren."
+      ],
+      "key_points_missed": [
+        "Specifieke verwijzing naar artikel 5.20 BW.",
+        "Uitleg over de voorwaarden voor geldige aanvaarding.",
+        "Gevolgen van afwijzing in de context van het aanbod."
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is het tijdstip van totstandkoming van een contract volgens artikel 5.21 BW?",
+      "type": "open",
+      "userAnswer": "Wanneer de aanvaarding het aanbod bereikt.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a contract is formed when the acceptance reaches the offeror, which aligns with Article 5.21 of the Belgian Civil Code. However, it would have been beneficial to mention that this principle applies provided that the offer has not been revoked before acceptance.",
+      "key_points_covered": [
+        "Contract formation occurs upon acceptance reaching the offeror",
+        "Reference to Article 5.21 BW"
+      ],
+      "key_points_missed": [
+        "Mention of the requirement that the offer must not be revoked",
+        "Clarification on the implications of acceptance (e.g., communication method)"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat zijn de voorwaarden voor de opname van algemene voorwaarden in een contract volgens artikel 5.23 BW?",
+      "type": "open",
+      "userAnswer": "Dat de andere partij kennis heeft kunnen nemen van de voorwaarden en ze aanvaardt.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that the other party must have had the opportunity to take note of the general terms and must accept them. However, it lacks specificity regarding the requirement for the general terms to be communicated in a clear manner and the necessity for them to be included in a manner that is not misleading, as outlined in artikel 5.23 BW.",
+      "key_points_covered": [
+        "De andere partij moet kennis hebben kunnen nemen van de voorwaarden.",
+        "De andere partij moet de voorwaarden aanvaarden."
+      ],
+      "key_points_missed": [
+        "De voorwaarden moeten duidelijk en begrijpelijk zijn.",
+        "De opname van de voorwaarden moet op een niet-misleidende manier gebeuren."
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat houdt de term 'schijnvertegenwoordiging' in volgens de Belgische wet?",
+      "type": "open",
+      "userAnswer": "Dat iemand handelt alsof hij bevoegd is om een ander te vertegenwoordigen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that 'schijnvertegenwoordiging' involves someone acting as if they have the authority to represent another person. However, it would have been beneficial to mention that this concept is rooted in the principle of good faith and that the represented party may still be bound by the actions taken under such representation, as per Article 1990 of the Belgian Civil Code.",
+      "key_points_covered": [
+        "Acting as if one has authority",
+        "Representation of another person"
+      ],
+      "key_points_missed": [
+        "Connection to good faith principle",
+        "Potential binding effect on the represented party",
+        "Reference to relevant legal articles (e.g., Article 1990 of the Belgian Civil Code)"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat zijn de twee soorten vertegenwoordiging zoals gedefinieerd in artikel 1.8 BW?",
+      "type": "open",
+      "userAnswer": "Rechtstreekse vertegenwoordiging en onrechtstreekse vertegenwoordiging.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the two types of representation as 'rechtstreekse vertegenwoordiging' and 'onrechtstreekse vertegenwoordiging,' which aligns with Article 1.8 of the Belgian Civil Code. However, providing a brief explanation of each type would have strengthened your response.",
+      "key_points_covered": [
+        "rechtstreekse vertegenwoordiging",
+        "onrechtstreekse vertegenwoordiging"
+      ],
+      "key_points_missed": [
+        "Explanation of what rechtstreekse vertegenwoordiging entails",
+        "Explanation of what onrechtstreekse vertegenwoordiging entails"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Welke rechtsgevolgen heeft een onbevoegde vertegenwoordiger volgens artikel 1.8 BW?",
+      "type": "open",
+      "userAnswer": "De vertegenwoordiger kan zelf aansprakelijk worden gesteld.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that the unauthorized representative can be held liable, which is a key consequence of unauthorized representation under Belgian law. However, it would have been beneficial to mention that the principal may also be bound by the actions of the unauthorized representative, depending on the circumstances. Overall, you captured an important aspect of the topic.",
+      "key_points_covered": [
+        "De vertegenwoordiger kan zelf aansprakelijk worden gesteld."
+      ],
+      "key_points_missed": [
+        "De hoofd kan gebonden zijn aan de handelingen van de onbevoegde vertegenwoordiger.",
+        "De mogelijkheid van schadevergoeding voor de derde partij."
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat zijn de gevolgen van het gebrek aan bevoegdheid bij een onmiddellijke vertegenwoordiging volgens artikel 1.8 BW?",
+      "type": "open",
+      "userAnswer": "Het contract bindt de vertegenwoordigde persoon meestal niet.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that the contract typically does not bind the represented person in cases of lack of authority, which is a key principle under Article 1.8 BW. However, you could have expanded on the implications of this lack of authority, such as the potential for the represented person to ratify the contract or the effects on third parties.",
+      "key_points_covered": [
+        "Contract does not bind the represented person"
+      ],
+      "key_points_missed": [
+        "Possibility of ratification by the represented person",
+        "Effects on third parties",
+        "Specific reference to Article 1.8 BW regarding immediate representation"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de drie luiken van de totstandkoming van een contract volgens het Burgerlijk Wetboek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem de vier geldigheidsvereisten voor een contract zoals vermeld in artikel 5.27 BW.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met 'onderhandelingsvrijheid' volgens artikel 5.15 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de goede trouw tijdens de precontractuele onderhandelingen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de mogelijke gevolgen van het foutief afbreken van onderhandelingen volgens artikel 5.17 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de informatieplicht in tijdens de precontractuele onderhandelingen volgens artikel 5.16 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is een 'aanbod' volgens artikel 5.18 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Hoe kan een aanbod worden herroepen volgens artikel 5.19 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen aanvaarding en afwijzing van een aanbod volgens artikel 5.20 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het tijdstip van totstandkoming van een contract volgens artikel 5.21 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de voorwaarden voor de opname van algemene voorwaarden in een contract volgens artikel 5.23 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'schijnvertegenwoordiging' in volgens de Belgische wet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de twee soorten vertegenwoordiging zoals gedefinieerd in artikel 1.8 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Welke rechtsgevolgen heeft een onbevoegde vertegenwoordiger volgens artikel 1.8 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van het gebrek aan bevoegdheid bij een onmiddellijke vertegenwoordiging volgens artikel 1.8 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643460609",
+      "score": 70,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

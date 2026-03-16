@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-06T20:47:41.138Z",
+  "module_ids": [
+    "mod_1772547744230"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 75,
+  "overall_score": 75,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat verstaat men onder de term 'rechtsorde' in het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Het geheel van regels en wetten die in een staat gelden.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of 'rechtsorde' as the collection of rules and laws applicable within a state, which is a good starting point. However, it would have been beneficial to mention that 'rechtsorde' also encompasses the hierarchy of norms and the interaction between different legal sources, such as statutes, case law, and customary law in Belgian law.",
+      "key_points_covered": [
+        "The concept of rules and laws in a state"
+      ],
+      "key_points_missed": [
+        "The hierarchy of norms",
+        "The interaction between different legal sources",
+        "The role of 'rechtsorde' in maintaining legal order"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is het verschil tussen directe en onrechtstreekse toepasselijkheid?",
+      "type": "open",
+      "userAnswer": "Directe toepasselijkheid geldt meteen, onrechtstreekse moet eerst omgezet worden in nationale wetgeving.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the main distinction between directe en onrechtstreekse toepasselijkheid, noting that directe toepasselijkheid applies immediately while onrechtstreekse toepasselijkheid requires transposition into national law. However, you could enhance your answer by mentioning specific examples or legal principles related to Belgian law, such as the role of EU regulations in directe toepasselijkheid.",
+      "key_points_covered": [
+        "Directe toepasselijkheid applies immediately",
+        "Onrechtstreekse toepasselijkheid requires transposition into national law"
+      ],
+      "key_points_missed": [
+        "Examples of direct applicability (e.g., EU regulations)",
+        "Legal principles or statutory references under Belgian law"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt het voorrangsbeginsel in binnen de Belgische rechtsorde?",
+      "type": "open",
+      "userAnswer": "Dat hogere rechtsnormen voorrang hebben op lagere.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that higher legal norms take precedence over lower ones, which is a fundamental aspect of the voorrangsbeginsel. However, it would have been beneficial to mention specific legal principles or examples, such as the hierarchy of norms established in the Belgian Constitution and relevant laws.",
+      "key_points_covered": [
+        "Hogere rechtsnormen hebben voorrang op lagere."
+      ],
+      "key_points_missed": [
+        "Specifieke verwijzing naar de Belgische Grondwet.",
+        "Uitleg over de hiërarchie van normen in de Belgische rechtsorde."
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat zijn de gevolgen van een conflict tussen rechtsnormen in België?",
+      "type": "open",
+      "userAnswer": "De hogere norm wordt toegepast en de lagere niet.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that in the event of a conflict between legal norms, the higher norm prevails over the lower one. However, it would have been beneficial to elaborate on the specific legal principles, such as the hierarchy of norms in Belgian law (e.g., the Constitution, laws, and regulations), to provide a more comprehensive understanding of the implications of such conflicts.",
+      "key_points_covered": [
+        "Hogere norm wordt toegepast",
+        "Lagere norm wordt niet toegepast"
+      ],
+      "key_points_missed": [
+        "Specifieke verwijzingen naar de hiërarchie van normen in België",
+        "Gevolgen voor de rechtszekerheid en rechtsbescherming"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat betekent 'inroepbaarheid' in de context van het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Dat een persoon zich op een rechtsregel kan beroepen voor een rechter.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that 'inroepbaarheid' involves a person being able to invoke a legal rule before a court. However, it could be improved by mentioning that it also relates to the enforceability of rights and obligations against third parties, as outlined in articles such as 1134 of the Belgian Civil Code.",
+      "key_points_covered": [
+        "A person can invoke a legal rule",
+        "Context of a court"
+      ],
+      "key_points_missed": [
+        "Enforceability of rights and obligations",
+        "Relation to third parties",
+        "Specific legal references or principles"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is de rol van de rechter in het Belgische rechtssysteem?",
+      "type": "open",
+      "userAnswer": "De rechter past de wet toe en beslecht conflicten.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that the judge applies the law and resolves conflicts, which are fundamental roles of a judge in the Belgian legal system. However, it would have been beneficial to mention additional aspects such as the judge's role in ensuring a fair trial and interpreting laws, which are also critical functions.",
+      "key_points_covered": [
+        "De rechter past de wet toe",
+        "De rechter beslecht conflicten"
+      ],
+      "key_points_missed": [
+        "De rol van de rechter in het waarborgen van een eerlijk proces",
+        "De interpretatie van wetten door de rechter"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat houdt het begrip 'federale staat' in binnen het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Een staat waarin bevoegdheden verdeeld zijn tussen federale overheid en deelstaten.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a federale staat involves the distribution of powers between the federal government and the regions (deelstaten). However, it would have been beneficial to elaborate on the specific powers allocated to each level of government or mention the constitutional basis for this division as outlined in the Belgian Constitution.",
+      "key_points_covered": [
+        "Distribution of powers",
+        "Involvement of federal government and regions"
+      ],
+      "key_points_missed": [
+        "Specific powers allocated to federal and regional governments",
+        "Reference to the Belgian Constitution (e.g., articles regarding federalism)"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is de betekenis van 'monisme' in het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Dat internationaal recht automatisch deel uitmaakt van de nationale rechtsorde.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that international law is automatically part of the national legal order, which is a key aspect of monism in Belgian law. However, it would have been beneficial to elaborate on the implications of this principle or mention relevant legal frameworks, such as the Constitution or specific treaties, to strengthen your response.",
+      "key_points_covered": [
+        "Internationaal recht maakt automatisch deel uit van de nationale rechtsorde"
+      ],
+      "key_points_missed": [
+        "Uitleg over de implicaties van monisme",
+        "Verwijzing naar relevante Belgische wetgeving of grondwet"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Hoe is de verhouding tussen internationale en nationale rechtsnormen geregeld in België?",
+      "type": "open",
+      "userAnswer": "Internationale regels kunnen voorrang hebben op nationale regels.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that international rules can take precedence over national rules, which is a fundamental principle in Belgian law. However, it would have been beneficial to mention the specific legal framework, such as the Constitution of Belgium (Artikel 34) or relevant case law that illustrates this relationship more clearly.",
+      "key_points_covered": [
+        "Internationale regels kunnen voorrang hebben op nationale regels"
+      ],
+      "key_points_missed": [
+        "Specifieke verwijzing naar de Belgische Grondwet (Artikel 34)",
+        "Uitleg over de rol van internationale verdragen en hun implementatie in de nationale rechtsorde"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat houdt de term 'directe werking' in en wanneer is deze van toepassing?",
+      "type": "open",
+      "userAnswer": "Dat een regel onmiddellijk rechten geeft aan burgers die ze voor de rechter kunnen gebruiken.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that 'directe werking' refers to rules that grant immediate rights to citizens, which is a key aspect of the concept. However, you could have elaborated on the conditions under which direct effect applies, such as the requirement for clarity and precision in the legal text, as well as its relevance in EU law and its impact on Belgian law.",
+      "key_points_covered": [
+        "Directe werking geeft onmiddellijk rechten aan burgers",
+        "Burgers kunnen deze rechten voor de rechter gebruiken"
+      ],
+      "key_points_missed": [
+        "Voorwaarden voor directe werking (duidelijkheid en precisie van de regel)",
+        "Toepassing in de context van EU-recht en Belgische wetgeving"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat zijn de belangrijkste bepalingen van artikel 34 van de Belgische Grondwet?",
+      "type": "open",
+      "userAnswer": "Dat bevoegdheden kunnen worden overgedragen aan internationale organisaties.",
+      "score": 60,
+      "feedback": "Your answer correctly identifies that Article 34 of the Belgian Constitution allows for the transfer of powers to international organizations, which is a significant aspect of the article. However, you missed mentioning other important provisions of Article 34, such as the conditions under which these powers can be transferred and the role of the federal government in this process.",
+      "key_points_covered": [
+        "Transfer of powers to international organizations"
+      ],
+      "key_points_missed": [
+        "Conditions for transferring powers",
+        "Role of the federal government in the transfer process"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is het verschil tussen exclusieve en gedeelde bevoegdheden binnen een federale staat?",
+      "type": "open",
+      "userAnswer": "Exclusieve bevoegdheden behoren tot één niveau, gedeelde worden door meerdere niveaus uitgeoefend.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that exclusieve bevoegdheden are held by one level of government, while gedeelde bevoegdheden are exercised by multiple levels. However, a more detailed explanation of the implications of these distinctions and examples from Belgian law would strengthen your response.",
+      "key_points_covered": [
+        "Exclusieve bevoegdheden belong to one level of government",
+        "Gedeelde bevoegdheden are exercised by multiple levels"
+      ],
+      "key_points_missed": [
+        "Explanation of the implications of exclusive vs. shared powers",
+        "Examples of specific exclusive and shared powers in the context of Belgian law",
+        "Reference to relevant legal principles or articles in the Belgian Constitution"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Welke rol speelt de Europese Unie in de Belgische rechtsorde?",
+      "type": "open",
+      "userAnswer": "EU-recht maakt deel uit van de Belgische rechtsorde en heeft vaak voorrang.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that EU law is part of the Belgian legal order and that it often takes precedence over national law. However, you could have expanded on the mechanisms of how EU law is integrated into Belgian law and the implications of this precedence, such as the role of the Belgian Constitutional Court in this context.",
+      "key_points_covered": [
+        "EU law is part of the Belgian legal order",
+        "EU law often has precedence over national law"
+      ],
+      "key_points_missed": [
+        "Mechanisms of integration of EU law into Belgian law",
+        "Role of the Belgian Constitutional Court regarding EU law",
+        "Specific examples of EU law affecting Belgian legislation"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat zijn de implicaties van het arrest Van Gend & Loos voor het Belgische recht?",
+      "type": "open",
+      "userAnswer": "Dat EU-recht directe werking kan hebben voor burgers.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that EU law can have direct effect for individuals, which is a crucial implication of the Van Gend & Loos case. However, you could have expanded on how this principle affects Belgian law specifically, such as its impact on the supremacy of EU law over national law and the obligations it creates for Belgian courts.",
+      "key_points_covered": [
+        "Direct effect of EU law for individuals"
+      ],
+      "key_points_missed": [
+        "Impact on Belgian law and courts",
+        "Supremacy of EU law over national law",
+        "Broader implications for legal certainty and rights of individuals in Belgium"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat houdt het begrip 'constitutioneel pluralisme' in?",
+      "type": "open",
+      "userAnswer": "Dat verschillende rechtsordes naast elkaar bestaan en elkaar beïnvloeden.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of 'constitutioneel pluralisme' by mentioning the coexistence of different legal orders and their mutual influence. However, it would have been beneficial to elaborate on how this concept applies within the context of Belgian law, particularly regarding the interaction between national and international legal frameworks.",
+      "key_points_covered": [
+        "Existence of multiple legal orders",
+        "Influence between legal orders"
+      ],
+      "key_points_missed": [
+        "Specific reference to Belgian constitutional law",
+        "Examples of how constitutional pluralism manifests in Belgium",
+        "Discussion of the implications for legal interpretation and application"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat verstaat men onder de term 'rechtsorde' in het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen directe en onrechtstreekse toepasselijkheid?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het voorrangsbeginsel in binnen de Belgische rechtsorde?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van een conflict tussen rechtsnormen in België?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent 'inroepbaarheid' in de context van het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechter in het Belgische rechtssysteem?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het begrip 'federale staat' in binnen het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'monisme' in het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Hoe is de verhouding tussen internationale en nationale rechtsnormen geregeld in België?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'directe werking' in en wanneer is deze van toepassing?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de belangrijkste bepalingen van artikel 34 van de Belgische Grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 60,
+      "correct": false
+    },
+    {
+      "question": "Wat is het verschil tussen exclusieve en gedeelde bevoegdheden binnen een federale staat?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de Europese Unie in de Belgische rechtsorde?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de implicaties van het arrest Van Gend & Loos voor het Belgische recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het begrip 'constitutioneel pluralisme' in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772547744230",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

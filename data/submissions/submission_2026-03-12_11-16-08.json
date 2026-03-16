@@ -1,0 +1,66 @@
+{
+  "submitted_at": "2026-03-12T11:16:08.328Z",
+  "module_ids": [
+    "mod_1772643446755"
+  ],
+  "total_questions": 2,
+  "mcq_count": 0,
+  "open_count": 2,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 80,
+  "overall_score": 80,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de klassieke definitie van een contract volgens het Belgische recht?",
+      "type": "open",
+      "userAnswer": "Een contract is een loutere wilsovereenkomst tussen twee of meer partijen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a contract is a will agreement between parties, which is a fundamental aspect of contract law in Belgium. However, it would have been beneficial to mention that a contract must also involve a lawful object and mutual consent, as per the Belgian Civil Code (Burgerlijk Wetboek) articles 1101 and 1108.",
+      "key_points_covered": [
+        "Contract as a will agreement",
+        "Involvement of two or more parties"
+      ],
+      "key_points_missed": [
+        "Requirement of lawful object",
+        "Mutual consent"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Leg uit wat een meerpartijencontract is en geef een voorbeeld.",
+      "type": "open",
+      "userAnswer": "Een meerpartijgencontract is een contract gevormd door meer dan twee partijen. Bijvoorbeeld ik sluit een contract met 5 medestudenten om elkaar elke maand 10 euro bij te leggen om grote prive klassen te krijgen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies a meerpartijencontract as a contract involving more than two parties, which is a key aspect of the definition. However, it would have been beneficial to mention that such contracts can involve obligations and rights among all parties, and to clarify that they are often used in various contexts, not just personal agreements. Overall, a good understanding of the concept.",
+      "key_points_covered": [
+        "Definition of meerpartijencontract as involving more than two parties",
+        "Example of a contract with multiple parties"
+      ],
+      "key_points_missed": [
+        "Explanation of the obligations and rights among the parties",
+        "Mention of the legal context or applications of meerpartijencontracten in Belgian law"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de klassieke definitie van een contract volgens het Belgische recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Leg uit wat een meerpartijencontract is en geef een voorbeeld.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

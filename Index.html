@@ -125,7 +125,7 @@
                             <span class="icon-rename"></span>
                             Rename
                         </button>
-                        <input type="file" id="eifinder-file-input" accept=".ppt,.pptx" multiple style="display: none;" />
+                        <input type="file" id="eifinder-file-input" accept=".ppt,.pptx,.doc,.docx,.pdf,.md,.markdown,.json" multiple style="display: none;" />
                     </div>
 
                     <!-- Breadcrumb -->
@@ -153,27 +153,6 @@
                         <div class="eifinder-content" id="eifinder-content">
                             <div class="file-grid" id="file-grid">
                                 <!-- Files and folders will be dynamically inserted here -->
-                            </div>
-                            
-                            <!-- Terms Section -->
-                            <div id="terms-section" style="margin-top: 30px; padding: 20px; border-top: 1px solid var(--color-border); display: none;">
-                                <h3>📚 Terms & Definitions</h3>
-                                
-                                <!-- Add Term Form -->
-                                <div id="add-term-form" style="background: var(--color-bg-light); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
-                                    <h4 style="margin-top: 0;">Add New Term</h4>
-                                    <div style="display: grid; gap: 10px;">
-                                        <input type="text" id="term-input" placeholder="Term name" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px;">
-                                        <textarea id="explanation-input" placeholder="Explanation" rows="2" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px; font-family: inherit;"></textarea>
-                                        <textarea id="example-input" placeholder="Example" rows="2" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px; font-family: inherit;"></textarea>
-                                        <button id="add-term-btn" style="padding: 8px 16px; background: var(--color-primary); color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: 600;">➕ Add Term</button>
-                                    </div>
-                                </div>
-                                
-                                <!-- Terms List -->
-                                <div id="terms-list" style="display: grid; gap: 12px;">
-                                    <p class="placeholder">No terms yet. Add one above!</p>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -204,6 +183,10 @@
                     <label>
                         <input type="radio" name="mode" value="terms" />
                         <span>Terms</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="mode" value="practice-bad-questions" />
+                        <span>Practice Bad Q</span>
                     </label>
                 </div>
             </div>
@@ -292,6 +275,14 @@
                 <button id="generate-exam-btn" type="button">Generate Questions</button>
             </div>
             
+            <!-- Practice Bad Questions Mode (hidden by default, shown when practicing bad questions) -->
+            <div class="form-group hidden" id="practice-bad-questions-group">
+                <span class="label">Select Module to Practice Bad Questions</span>
+                <div id="bad-questions-module-list" style="display: flex; flex-direction: column; gap: 8px; max-height: 200px; overflow-y: auto;">
+                    <!-- Modules with bad questions will be populated here -->
+                </div>
+            </div>
+            
             <!-- Terms Filter (hidden by default, shown in Terms mode) -->
             <div class="form-group hidden" id="terms-filter-group">
                 <span class="label">Filter by Module</span>
@@ -319,6 +310,57 @@
 
             <div class="exam-actions">
                 <button id="submit-answers-btn" disabled>Submit Answers</button>
+            </div>
+        </section>
+
+        <!-- Vocabulary Builder Section -->
+        <section class="vocabulary-container" id="vocabulary-section" style="display: none;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                <h2 style="margin: 0;">🎓 Vocabulary Builder</h2>
+                <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">Build and review key terms from your modules</p>
+            </div>
+
+            <!-- Terms Form Section -->
+            <div style="background: var(--color-bg-card); border-radius: 12px; padding: 24px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                <h3 style="margin-top: 0; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                    <span>➕</span> Add New Term
+                </h3>
+                <div style="display: grid; gap: 12px;">
+                    <div style="display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: start;">
+                        <div>
+                            <label style="display: block; font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 4px;">Term Name</label>
+                            <input type="text" id="vocab-term-input" placeholder="e.g., Photosynthesis, Enzyme" style="padding: 10px; border: 1px solid var(--color-border); border-radius: 6px; width: 100%; font-family: inherit;">
+                        </div>
+                        <button id="vocab-generate-term-btn" type="button" style="padding: 10px 16px; background: var(--color-accent); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; white-space: nowrap; align-self: flex-end; transition: all 0.2s;">🤖 Generate</button>
+                        <button id="vocab-add-term-btn" type="button" style="padding: 10px 16px; background: var(--color-primary); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; white-space: nowrap; align-self: flex-end; transition: all 0.2s;">Save Term</button>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                        <div>
+                            <label style="display: block; font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 4px;">Definition/Explanation</label>
+                            <textarea id="vocab-explanation-input" placeholder="Clear definition of the term (AI-generated or manual)" rows="3" style="padding: 10px; border: 1px solid var(--color-border); border-radius: 6px; font-family: inherit; width: 100%;"></textarea>
+                        </div>
+                        <div>
+                            <label style="display: block; font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 4px;">Example</label>
+                            <textarea id="vocab-example-input" placeholder="Real-world or contextual example (AI-generated or manual)" rows="3" style="padding: 10px; border: 1px solid var(--color-border); border-radius: 6px; font-family: inherit; width: 100%;"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Terms Display Section -->
+            <div style="background: var(--color-bg-card); border-radius: 12px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <h3 style="margin: 0; display: flex; align-items: center; gap: 8px;">
+                        <span>📚</span> Your Terms
+                    </h3>
+                    <span id="vocab-term-count" style="background: var(--color-primary); color: white; padding: 2px 12px; border-radius: 16px; font-size: 0.85rem; font-weight: 600;">0 terms</span>
+                </div>
+                
+                <!-- Terms Grid -->
+                <div id="vocab-terms-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px;">
+                    <p class="placeholder" style="grid-column: 1/-1;">No terms yet. Create one using the form above!</p>
+                </div>
             </div>
         </section>
 

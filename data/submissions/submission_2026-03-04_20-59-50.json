@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-06T20:59:50.328Z",
+  "module_ids": [
+    "mod_1772624419252"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 76,
+  "overall_score": 76,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat verstaat men onder het morele factum volgens Kant?",
+      "type": "open",
+      "userAnswer": "Het besef dat mensen een morele wet in zichzelf ervaren.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the concept of an internal moral law, which aligns with Kant's idea of the moral factum. However, it would have been beneficial to elaborate on how this moral law relates to the concept of autonomy and the categorical imperative in Kant's philosophy.",
+      "key_points_covered": [
+        "Besef van een morele wet",
+        "Intern ervaren van morele principes"
+      ],
+      "key_points_missed": [
+        "Relatie tot autonomie",
+        "Verbinding met de categorische imperatief"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is de rol van de goede wil in Kants ethiek?",
+      "type": "open",
+      "userAnswer": "De goede wil is het enige dat echt moreel goed is.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the good will as the only thing that is truly morally good according to Kant's ethics. However, it would have been beneficial to elaborate on how good will is central to moral actions and the importance of duty in Kant's philosophy.",
+      "key_points_covered": [
+        "Goede wil is moreel goed"
+      ],
+      "key_points_missed": [
+        "De rol van plicht in Kants ethiek",
+        "Het belang van de intentie achter de actie",
+        "De relatie tussen goede wil en de categorische imperatief"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt Kants categorische imperatief in?",
+      "type": "open",
+      "userAnswer": "Een morele regel die altijd en voor iedereen geldt.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the categorical imperative as a moral rule that applies universally, which is a key aspect of Kant's philosophy. However, it would benefit from a more detailed explanation of its formulation and implications, such as the emphasis on duty and the principle of treating humanity as an end in itself.",
+      "key_points_covered": [
+        "Categorical imperative as a moral rule",
+        "Universality of the rule"
+      ],
+      "key_points_missed": [
+        "Specific formulations of the categorical imperative",
+        "The concept of duty",
+        "The idea of treating individuals as ends in themselves"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is het verschil tussen hypothetische en categorische imperatieven volgens Kant?",
+      "type": "open",
+      "userAnswer": "Hypothetische imperatieven gelden onder een voorwaarde, categorische gelden altijd.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the main distinction between hypothetische and categorische imperatieven, noting that the former depend on a condition while the latter are unconditional. However, a more detailed explanation of the implications of each type of imperative would strengthen your response.",
+      "key_points_covered": [
+        "Hypothetische imperatieven are conditional.",
+        "Categorische imperatieven are unconditional."
+      ],
+      "key_points_missed": [
+        "Explanation of examples or implications of each type of imperative.",
+        "Discussion of Kant's moral philosophy related to these imperatives."
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat betekent de formulering van de categorische imperatief die verwijst naar universaliteit?",
+      "type": "open",
+      "userAnswer": "Dat je alleen volgens regels moet handelen die voor iedereen kunnen gelden.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the essence of the categorical imperative in terms of universalizability, which is a key aspect of Kant's moral philosophy. However, it could be strengthened by mentioning the idea that one should act only according to maxims that can be willed as universal laws, which is central to the concept.",
+      "key_points_covered": [
+        "Acting according to rules that can apply to everyone"
+      ],
+      "key_points_missed": [
+        "The concept of maxims that can be willed as universal laws",
+        "The connection to moral law and duty"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt het begrip autonomie in binnen Kants ethiek?",
+      "type": "open",
+      "userAnswer": "Dat mensen zichzelf morele wetten geven door hun rede.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that autonomy in Kant's ethics involves individuals giving themselves moral laws through reason. However, it could be improved by mentioning the importance of the categorical imperative and the role of rationality in moral decision-making.",
+      "key_points_covered": [
+        "Mensen geven zichzelf morele wetten",
+        "Gebruik van rede"
+      ],
+      "key_points_missed": [
+        "Het concept van de categorische imperatief",
+        "De rol van rationaliteit in morele keuzes"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de betekenis van de zedenwet in Kants filosofie?",
+      "type": "open",
+      "userAnswer": "De morele wet die bepaalt wat moreel juist is.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies the zedenwet as a moral law that determines what is morally right. However, it would have been beneficial to elaborate on Kant's concept of the zedenwet, particularly its role in universalizing moral principles and its connection to autonomy and duty.",
+      "key_points_covered": [
+        "Identified the zedenwet as a moral law",
+        "Mentioned its role in determining moral correctness"
+      ],
+      "key_points_missed": [
+        "Explanation of the universality of the zedenwet",
+        "Connection to Kant's concepts of autonomy and duty",
+        "The distinction between hypothetical and categorical imperatives"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Hoe definieert Kant de vrijheid in zijn ethiek?",
+      "type": "open",
+      "userAnswer": "Het vermogen van de wil om zichzelf te bepalen volgens rede.",
+      "score": 80,
+      "feedback": "Your answer captures a key aspect of Kant's definition of freedom, emphasizing the will's ability to determine itself according to reason. However, a more complete explanation could include the concept of autonomy and the moral implications of freedom in Kant's ethical framework.",
+      "key_points_covered": [
+        "Vermogen van de wil",
+        "Zichzelf bepalen",
+        "Volgens rede"
+      ],
+      "key_points_missed": [
+        "Autonomie",
+        "Morele implicaties van vrijheid"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de relatie tussen autonomie en de zedelijke imperatief volgens Kant?",
+      "type": "open",
+      "userAnswer": "Autonomie betekent dat men zelf de morele wet volgt via rede.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that autonomy involves following the moral law through reason, which is a key aspect of Kant's philosophy. However, it would have been beneficial to elaborate on how autonomy relates specifically to the categorical imperative and the importance of acting according to universalizable maxims.",
+      "key_points_covered": [
+        "Autonomie betekent dat men zelf de morele wet volgt",
+        "Gebruik van rede in morele beslissingen"
+      ],
+      "key_points_missed": [
+        "Relatie tussen autonomie en de zedelijke imperatief",
+        "Uitleg van de categorische imperatief",
+        "Het idee van universaliseerbaarheid van morele wetten"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke rol speelt de menselijke waardigheid in Kants ethiek?",
+      "type": "open",
+      "userAnswer": "Dat elke mens een intrinsieke waarde heeft.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that every person has intrinsic value, which is a fundamental aspect of Kant's ethics. However, it would have been beneficial to elaborate on how this intrinsic value relates to the concept of human dignity and moral law in Kant's philosophy.",
+      "key_points_covered": [
+        "Intrinsieke waarde van elke mens"
+      ],
+      "key_points_missed": [
+        "Relatie tussen intrinsieke waarde en menselijke waardigheid",
+        "Kants morele wet en de categorische imperatief",
+        "De rol van menselijke waardigheid in morele beslissingen"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat betekent het om de mensheid niet louter als middel te gebruiken volgens Kant?",
+      "type": "open",
+      "userAnswer": "Dat je mensen nooit alleen mag gebruiken voor je eigen doelen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that Kant emphasizes not using individuals solely for personal goals, which aligns with his principle of treating humanity as an end in itself. However, it would have been beneficial to elaborate on the concept of respect for persons and the moral imperative that underpins this idea.",
+      "key_points_covered": [
+        "People should not be used solely for one's own goals"
+      ],
+      "key_points_missed": [
+        "The principle of treating humanity as an end in itself",
+        "The moral imperative related to respect for persons"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is de betekenis van de term 'maxime' in Kants ethische theorie?",
+      "type": "open",
+      "userAnswer": "Een persoonlijke regel of principe van handelen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies a 'maxime' as a personal rule or principle of action, which is a key aspect of Kant's ethical theory. However, it would have been beneficial to elaborate on how maxims relate to moral law and the categorical imperative, which are central to Kant's philosophy.",
+      "key_points_covered": [
+        "Definition of 'maxime' as a personal rule or principle of action"
+      ],
+      "key_points_missed": [
+        "Connection between maxims and moral law",
+        "Role of maxims in the formulation of the categorical imperative"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Hoe kan men de praktische rede volgens Kant begrijpen?",
+      "type": "open",
+      "userAnswer": "Het vermogen van de rede om morele regels te bepalen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the practical reason as the capacity of reason to determine moral rules, which is a fundamental aspect of Kant's philosophy. However, it would have been beneficial to elaborate on how practical reason relates to the concept of the categorical imperative or the role of autonomy in moral decision-making.",
+      "key_points_covered": [
+        "Vermogen van de rede",
+        "Bepalen van morele regels"
+      ],
+      "key_points_missed": [
+        "Relatie tot de categorische imperatief",
+        "Rol van autonomie in morele beslissingen"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat verstaat Kant onder de term 'hoogste goed'?",
+      "type": "open",
+      "userAnswer": "Een toestand waarin geluk en deugd samenkomen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the 'hoogste goed' involves the conjunction of happiness and virtue, which is a fundamental aspect of Kant's philosophy. However, it would have been beneficial to elaborate on how Kant relates this concept to moral law and the idea of a moral community. Overall, a solid understanding of the main idea.",
+      "key_points_covered": [
+        "Geluk (happiness)",
+        "Deugd (virtue)"
+      ],
+      "key_points_missed": [
+        "Relatie tussen het hoogste goed en morele wet",
+        "Het idee van een morele gemeenschap"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat zijn de implicaties van Kants idee dat de vrijheid de basis is van het zedelijk bewustzijn?",
+      "type": "open",
+      "userAnswer": "Dat moraal alleen mogelijk is omdat mensen vrij zijn om keuzes te maken.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that morality is possible because people have the freedom to make choices, which aligns with Kant's philosophy. However, you could have expanded on the implications of this idea, such as how it relates to moral responsibility and autonomy in a legal context under Belgian law.",
+      "key_points_covered": [
+        "Moraal is mogelijk door de vrijheid van keuze."
+      ],
+      "key_points_missed": [
+        "De relatie tussen vrijheid en morele verantwoordelijkheid.",
+        "De implicaties van vrijheid voor het zedelijk bewustzijn en de autonomie van individuen."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat verstaat men onder het morele factum volgens Kant?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de goede wil in Kants ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt Kants categorische imperatief in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen hypothetische en categorische imperatieven volgens Kant?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent de formulering van de categorische imperatief die verwijst naar universaliteit?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het begrip autonomie in binnen Kants ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van de zedenwet in Kants filosofie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Hoe definieert Kant de vrijheid in zijn ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de relatie tussen autonomie en de zedelijke imperatief volgens Kant?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de menselijke waardigheid in Kants ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent het om de mensheid niet louter als middel te gebruiken volgens Kant?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van de term 'maxime' in Kants ethische theorie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Hoe kan men de praktische rede volgens Kant begrijpen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat verstaat Kant onder de term 'hoogste goed'?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de implicaties van Kants idee dat de vrijheid de basis is van het zedelijk bewustzijn?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419252",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-06T20:56:44.629Z",
+  "module_ids": [
+    "mod_1772624419307"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 74,
+  "overall_score": 74,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat verstaat men onder de eudaimonistische ethiek volgens Aristoteles?",
+      "type": "open",
+      "userAnswer": "Een ethiek waarin geluk of het goede leven het hoogste doel is.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that eudaimonistische ethiek focuses on happiness or the good life as the highest goal. However, it would have been beneficial to elaborate on the concept of 'eudaimonia' and how it relates to virtue in Aristotle's philosophy.",
+      "key_points_covered": [
+        "Geluk of het goede leven is het hoogste doel"
+      ],
+      "key_points_missed": [
+        "Uitleg van 'eudaimonia'",
+        "Relatie tussen deugden en eudaimonistische ethiek"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is het doel van de praktijkswetenschap volgens Aristoteles?",
+      "type": "open",
+      "userAnswer": "Richtlijnen geven voor goed handelen.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of practical science according to Aristotle by mentioning that it provides guidelines for good action. However, it would have been beneficial to elaborate on how practical science relates to ethical decision-making and the importance of virtue in achieving good actions.",
+      "key_points_covered": [
+        "Richtlijnen geven voor goed handelen"
+      ],
+      "key_points_missed": [
+        "Relatie tussen praktische wetenschap en ethiek",
+        "Belang van deugd in goed handelen"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Hoe onderscheidt Aristoteles tussen poiesis en praxis?",
+      "type": "open",
+      "userAnswer": "Poiesis is produceren, praxis is handelen zelf.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies poiesis as production and praxis as action, which captures the essence of Aristotle's distinction. However, a more detailed explanation of the implications of each concept and their relevance in Aristotle's philosophy would enhance your response.",
+      "key_points_covered": [
+        "Poiesis is associated with production.",
+        "Praxis is related to action."
+      ],
+      "key_points_missed": [
+        "The philosophical implications of poiesis and praxis.",
+        "Examples of each concept in Aristotle's works.",
+        "The significance of the distinction in ethical or practical contexts."
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat beschrijft Aristoteles als het Hoogste Goed?",
+      "type": "open",
+      "userAnswer": "Geluk (eudaimonia).",
+      "score": 80,
+      "feedback": "Your answer correctly identifies 'geluk' (eudaimonia) as the Highest Good according to Aristotle, which is a central concept in his ethical philosophy. However, a more complete answer could have included a brief explanation of how eudaimonia is achieved through virtuous living and the role of reason in Aristotle's thought.",
+      "key_points_covered": [
+        "Identified the Highest Good as 'geluk' (eudaimonia)"
+      ],
+      "key_points_missed": [
+        "Explanation of how eudaimonia is achieved",
+        "The importance of virtue and reason in Aristotle's philosophy"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Welke drie componenten vormen volgens Aristoteles het geluk?",
+      "type": "open",
+      "userAnswer": "Deugdzaam leven, verstand en uiterlijke goederen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two of the three components of happiness according to Aristotle: a virtuous life (deugdzaam leven) and reason (verstand). However, the third component is typically referred to as 'external goods' (uiterlijke goederen), which you mentioned but could have elaborated on further. Overall, a good understanding of the main ideas.",
+      "key_points_covered": [
+        "Deugdzaam leven",
+        "Verstand",
+        "Uiterlijke goederen"
+      ],
+      "key_points_missed": []
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat zijn de ethische deugden volgens Aristoteles?",
+      "type": "open",
+      "userAnswer": "Karaktereigenschappen zoals moed en matigheid.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies 'moed' (courage) and 'matigheid' (moderation) as ethical virtues according to Aristotle, which is a good start. However, it would have been beneficial to mention additional virtues such as rechtvaardigheid (justice) and wijsheid (wisdom) to provide a more comprehensive understanding of Aristotelian ethics.",
+      "key_points_covered": [
+        "moed",
+        "matigheid"
+      ],
+      "key_points_missed": [
+        "rechtvaardigheid",
+        "wijsheid",
+        "de definitie van ethische deugden volgens Aristoteles"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de definitie van deugd volgens Aristoteles?",
+      "type": "open",
+      "userAnswer": "Een stabiele houding om goed te handelen.",
+      "score": 70,
+      "feedback": "Your answer captures the essence of virtue as a stable disposition to act well, which aligns with Aristotle's concept of virtue ethics. However, it would benefit from a more detailed explanation of the nature of virtue and its relation to reason and moral character.",
+      "key_points_covered": [
+        "Stable disposition",
+        "Good action"
+      ],
+      "key_points_missed": [
+        "Connection to reason",
+        "Moral character",
+        "Aristotle's emphasis on the mean between extremes"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat betekent mesotis in de context van Aristoteles' deugdenleer?",
+      "type": "open",
+      "userAnswer": "Het juiste midden tussen twee extremen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies mesotis as the mean between two extremes, which is a fundamental concept in Aristotelian virtue ethics. However, it would have been beneficial to elaborate on how this concept relates to specific virtues or provide examples to demonstrate a deeper understanding.",
+      "key_points_covered": [
+        "Mesotis as the mean",
+        "Contrast between extremes"
+      ],
+      "key_points_missed": [
+        "Connection to specific virtues",
+        "Examples of mesotis in practice"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat zijn dianoëtische deugden en welke voorbeelden geeft Aristoteles?",
+      "type": "open",
+      "userAnswer": "Intellectuele deugden zoals wijsheid en verstand.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that dianoëtische deugden (intellectual virtues) include wisdom and understanding, which is a good start. However, it would have been beneficial to provide additional examples or a brief explanation of how these virtues function according to Aristotelian philosophy.",
+      "key_points_covered": [
+        "Identified dianoëtische deugden as intellectual virtues",
+        "Mentioned wisdom and understanding as examples"
+      ],
+      "key_points_missed": [
+        "Did not explain the concept of dianoëtische deugden in detail",
+        "Missed other examples such as scientific knowledge or practical wisdom (phronesis)",
+        "Did not discuss the significance of these virtues in Aristotelian ethics"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Hoe definieert Aristoteles het goede leven binnen de politieke gemeenschap?",
+      "type": "open",
+      "userAnswer": "Leven volgens de deugd binnen de polis.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that Aristotle associates the good life with living according to virtue (deugd) within the political community (polis). However, it would have been beneficial to elaborate on how this relates to concepts like eudaimonia and the role of the community in achieving the good life.",
+      "key_points_covered": [
+        "Leven volgens de deugd",
+        "Binnen de polis"
+      ],
+      "key_points_missed": [
+        "Eudaimonia",
+        "De rol van de gemeenschap in het goede leven"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat houdt de rehabilitatie van de deugdenethiek in volgens recente ethische discussies?",
+      "type": "open",
+      "userAnswer": "Dat deugdenethiek opnieuw belangrijk wordt in moderne ethiek.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that deugdenethiek (virtue ethics) is gaining importance in modern ethical discussions, which is a key aspect of the topic. However, it lacks depth and does not address specific recent discussions or principles that highlight why this resurgence is significant.",
+      "key_points_covered": [
+        "Deugdenethiek wordt opnieuw belangrijk in moderne ethiek"
+      ],
+      "key_points_missed": [
+        "Specifieke recente ethische discussies over deugdenethiek",
+        "Belangrijke deugden of denkers in de hedendaagse context",
+        "De impact van deugdenethiek op hedendaagse morele vraagstukken"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Welke centrale concepten zijn volgens Aristoteles nog niet of in geringe mate aanwezig in zijn ethiek?",
+      "type": "open",
+      "userAnswer": "Plichten en rechten.",
+      "score": 60,
+      "feedback": "Your answer identifies 'plichten' (duties) and 'rechten' (rights) as central concepts that are not fully developed in Aristotelian ethics, which is a relevant observation. However, a more comprehensive answer would include additional concepts such as the lack of a formalized notion of justice or the absence of a systematic approach to moral rights and obligations in his ethical framework.",
+      "key_points_covered": [
+        "Identification of duties and rights as underdeveloped concepts"
+      ],
+      "key_points_missed": [
+        "Discussion of justice as a central concept",
+        "Explanation of the absence of a systematic approach to moral rights and obligations",
+        "Contextualization of Aristotelian ethics in relation to modern ethical theories"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is de rol van de rede in het bepalen van het juiste midden volgens Aristoteles?",
+      "type": "open",
+      "userAnswer": "De rede helpt bepalen wat het juiste midden is.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that reason (rede) plays a role in determining the mean (juist midden) according to Aristotle. However, it lacks detail about how reason functions in this context and the importance of finding balance in virtues. Expanding on these ideas would strengthen your response.",
+      "key_points_covered": [
+        "De rede helpt bepalen wat het juiste midden is."
+      ],
+      "key_points_missed": [
+        "De rol van rede in het vinden van deugdzaamheid.",
+        "Het concept van het juiste midden als balans tussen extremen.",
+        "Voorbeelden van deugden die het juiste midden illustreren."
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Hoe verhoudt deugd zich tot het individu volgens Aristoteles?",
+      "type": "open",
+      "userAnswer": "Deugd wordt ontwikkeld door gewoonte en opvoeding.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that deugd (virtue) is developed through habit and education, which aligns with Aristotelian thought. However, it would benefit from further elaboration on how virtue relates to the individual’s character and moral development.",
+      "key_points_covered": [
+        "Deugd wordt ontwikkeld door gewoonte",
+        "Deugd wordt ontwikkeld door opvoeding"
+      ],
+      "key_points_missed": [
+        "Relatie tussen deugd en het individu",
+        "Het belang van deugd voor het goede leven volgens Aristoteles",
+        "De rol van de rede in de ontwikkeling van deugd"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is het verschil tussen ethiek en moraal in het kader van Aristoteles' denken?",
+      "type": "open",
+      "userAnswer": "Ethiek is reflectie over het goede leven, moraal zijn concrete regels.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies ethics as reflection on the good life and morality as concrete rules, which aligns with Aristotelian thought. However, you could enhance your response by discussing how Aristotle connects ethics and morality through virtues and the concept of the 'golden mean'.",
+      "key_points_covered": [
+        "Ethics as reflection on the good life",
+        "Morality as concrete rules"
+      ],
+      "key_points_missed": [
+        "Connection between ethics and morality in Aristotelian thought",
+        "Concept of virtues and the 'golden mean'"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat verstaat men onder de eudaimonistische ethiek volgens Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van de praktijkswetenschap volgens Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Hoe onderscheidt Aristoteles tussen poiesis en praxis?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat beschrijft Aristoteles als het Hoogste Goed?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Welke drie componenten vormen volgens Aristoteles het geluk?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de ethische deugden volgens Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat is de definitie van deugd volgens Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent mesotis in de context van Aristoteles' deugdenleer?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn dianoëtische deugden en welke voorbeelden geeft Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Hoe definieert Aristoteles het goede leven binnen de politieke gemeenschap?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de rehabilitatie van de deugdenethiek in volgens recente ethische discussies?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Welke centrale concepten zijn volgens Aristoteles nog niet of in geringe mate aanwezig in zijn ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 60,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van de rede in het bepalen van het juiste midden volgens Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Hoe verhoudt deugd zich tot het individu volgens Aristoteles?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen ethiek en moraal in het kader van Aristoteles' denken?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419307",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

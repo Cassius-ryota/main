@@ -1,0 +1,330 @@
+{
+  "submitted_at": "2026-03-09T11:26:33.908Z",
+  "module_ids": [
+    "mod_1772548704420"
+  ],
+  "total_questions": 13,
+  "mcq_count": 13,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 85,
+  "open_avg_score": null,
+  "overall_score": 85,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is een wet in materiële zin?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Een rechtsregel met een algemeen en onpersoonlijk karakter.",
+        "Een regel uitgevaardigd door de wetgevende macht.",
+        "Een besluit dat alleen voor individuen geldt.",
+        "Een richtlijn van de Europese Unie."
+      ],
+      "userAnswerText": "Een rechtsregel met een algemeen en onpersoonlijk karakter.",
+      "correctAnswerText": "Een rechtsregel met een algemeen en onpersoonlijk karakter.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat regelt de Grondwet in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "De organisatie van de federale overheid.",
+        "De dagelijkse werking van de gemeentelijke diensten.",
+        "De details van privaatrechtelijke overeenkomsten.",
+        "De procedures voor administratieve rechtspraak."
+      ],
+      "userAnswerText": "De dagelijkse werking van de gemeentelijke diensten.",
+      "correctAnswerText": "De organisatie van de federale overheid.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt territoriale decentralisatie in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De verdeling van bevoegdheden tussen verschillende bestuursniveaus.",
+        "De oprichting van nieuwe federale instellingen.",
+        "De uitbreiding van de bevoegdheden van de Koning.",
+        "De uniforme toepassing van federale wetten."
+      ],
+      "userAnswerText": "De verdeling van bevoegdheden tussen verschillende bestuursniveaus.",
+      "correctAnswerText": "De verdeling van bevoegdheden tussen verschillende bestuursniveaus.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke van de volgende is een voorbeeld van supranationaal recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De Belgische Grondwet.",
+        "De richtlijn (EU) 2019/1024.",
+        "Een gemeentelijk reglement.",
+        "Een federale wet."
+      ],
+      "userAnswerText": "De richtlijn (EU) 2019/1024.",
+      "correctAnswerText": "De richtlijn (EU) 2019/1024.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is de rol van de Raad van State volgens de Belgische Grondwet?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Het verlenen van advies aan de wetgevende macht.",
+        "Het beslechten van geschillen tussen burgers.",
+        "Het controleren van de wettigheid van administratieve besluiten.",
+        "Het benoemen van ambtenaren."
+      ],
+      "userAnswerText": "Het controleren van de wettigheid van administratieve besluiten.",
+      "correctAnswerText": "Het controleren van de wettigheid van administratieve besluiten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt het beginsel van rechtszekerheid in?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De overheid moet haar beslissingen motiveren.",
+        "Burgers moeten de wet kennen en begrijpen.",
+        "Rechtsregels moeten duidelijk en voorspelbaar zijn.",
+        "Alle burgers zijn gelijk voor de wet."
+      ],
+      "userAnswerText": "Rechtsregels moeten duidelijk en voorspelbaar zijn.",
+      "correctAnswerText": "Rechtsregels moeten duidelijk en voorspelbaar zijn.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is een omzendbrief?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een bindende wet uitgevaardigd door de koning.",
+        "Een richtlijn voor ambtenaren zonder wettelijke status.",
+        "Een decreet van de federale overheid.",
+        "Een uitspraak van de Raad van State."
+      ],
+      "userAnswerText": "Een richtlijn voor ambtenaren zonder wettelijke status.",
+      "correctAnswerText": "Een richtlijn voor ambtenaren zonder wettelijke status.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is het doel van de wet betreffende de openbaarheid van bestuur?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De bescherming van persoonlijke gegevens.",
+        "De transparantie van overheidsbeslissingen.",
+        "De regulering van administratieve procedures.",
+        "De bevordering van de rechtszekerheid."
+      ],
+      "userAnswerText": "De transparantie van overheidsbeslissingen.",
+      "correctAnswerText": "De transparantie van overheidsbeslissingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de functie van de Grondwet?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het regelen van fiscale zaken.",
+        "Het vastleggen van de structuur van de overheid.",
+        "Het creëren van nieuwe wetten.",
+        "Het afhandelen van geschillen."
+      ],
+      "userAnswerText": "Het vastleggen van de structuur van de overheid.",
+      "correctAnswerText": "Het vastleggen van de structuur van de overheid.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een individueel besluit?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een besluit dat een algemene regel formuleert.",
+        "Een besluit dat betrekking heeft op een specifieke situatie.",
+        "Een besluit dat door de Federale Raad is genomen.",
+        "Een besluit dat geen juridische gevolgen heeft."
+      ],
+      "userAnswerText": "Een besluit dat betrekking heeft op een specifieke situatie.",
+      "correctAnswerText": "Een besluit dat betrekking heeft op een specifieke situatie.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat houdt de horizontale machtenscheiding in?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De verdeling van macht tussen verschillende overheidsniveaus.",
+        "De verdeling van macht tussen de uitvoerende, wetgevende en rechterlijke macht.",
+        "De samenwerking tussen verschillende gemeenten.",
+        "De controle van de overheid door de burger."
+      ],
+      "userAnswerText": "De verdeling van macht tussen de uitvoerende, wetgevende en rechterlijke macht.",
+      "correctAnswerText": "De verdeling van macht tussen de uitvoerende, wetgevende en rechterlijke macht.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is de betekenis van de exceptie van onwettigheid?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "Een manier om een wet aan te vechten.",
+        "Een procedure voor het aanvragen van schadevergoeding.",
+        "De mogelijkheid om een besluit te laten vernietigen.",
+        "Een vorm van administratieve controle."
+      ],
+      "userAnswerText": "De mogelijkheid om een besluit te laten vernietigen.",
+      "correctAnswerText": "Een manier om een wet aan te vechten.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Welke bepaling waarborgt de gelijkheid voor de wet in België?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Artikel 10 van de Grondwet.",
+        "Artikel 32 van de Grondwet.",
+        "Artikel 184 van de Grondwet.",
+        "Artikel 108 van de Grondwet."
+      ],
+      "userAnswerText": "Artikel 10 van de Grondwet.",
+      "correctAnswerText": "Artikel 10 van de Grondwet.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is een wet in materiële zin?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat regelt de Grondwet in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt territoriale decentralisatie in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende is een voorbeeld van supranationaal recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de Raad van State volgens de Belgische Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het beginsel van rechtszekerheid in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een omzendbrief?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van de wet betreffende de openbaarheid van bestuur?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de functie van de Grondwet?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een individueel besluit?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de horizontale machtenscheiding in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van de exceptie van onwettigheid?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke bepaling waarborgt de gelijkheid voor de wet in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 2
+}

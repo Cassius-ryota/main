@@ -1,0 +1,324 @@
+{
+  "created_at": "2026-03-06T20:31:12.758Z",
+  "last_updated": "2026-03-09T11:11:21.183Z",
+  "module_id": "mod_1772548704509",
+  "module_title": "ppt_Bestuursrecht_Lierman_1",
+  "total_count": 30,
+  "questions": [
+    {
+      "question": "Wat wordt verstaan onder 'bestuursrecht' in het kader van de Belgische rechtsorde?",
+      "topic": "Basisbegrippen bestuursrecht",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem twee centrale thema's van het publiekrecht volgens de leerstof.",
+      "topic": "Centrale thema's publiekrecht",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de rol van de overheid binnen het bestuursrecht?",
+      "topic": "Verhouding overheid en burger",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de kenmerken van de horizontale machtenscheiding in de Belgische staatsstructuur?",
+      "topic": "Staatsstructuur",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen decentralisatie en deconcentratie in het bestuursrecht?",
+      "topic": "Besturen in de gelaagde rechtsorde",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt de term 'beginselen van behoorlijk bestuur' in?",
+      "topic": "Beginselen van behoorlijk bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Welke rol speelt de Raad van State binnen het Belgische bestuursrecht?",
+      "topic": "Bestuurlijke rechtscolleges",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem een voorbeeld van een administratieve rechtshandeling.",
+      "topic": "Bestuurshandeling",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de voorrechten van de bestuurlijke rechtshandeling?",
+      "topic": "Bijzondere positie van het bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat wordt bedoeld met 'openbaarheid van bestuur'?",
+      "topic": "Openbaarheid van bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van 'administratieve rekenplichtigheid'?",
+      "topic": "Verhouding regering en administratie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem een manier waarop burgers kunnen participeren in bestuursprocessen.",
+      "topic": "Verhouding overheid en burger",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de gevolgen van de evolutie naar verzelfstandiging binnen de overheid?",
+      "topic": "Bijzondere positie van het bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het belang van de 'motie van wantrouwen' binnen de verhouding tussen regering en administratie?",
+      "topic": "Verhouding regering en administratie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de belangrijkste bronnen van het bestuursrecht in België?",
+      "topic": "Bronnen van bestuursrecht",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de duur van het schriftelijk examen bestuursrecht?",
+      "options": [
+        "1 uur",
+        "1,5 uur",
+        "2 uur",
+        "2,5 uur"
+      ],
+      "correct_answer": "B",
+      "topic": "Evaluatie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt aanbevolen om mee te nemen naar de colleges?",
+      "options": [
+        "Een laptop",
+        "Een codex",
+        "Een syllabus",
+        "Een notitieboek"
+      ],
+      "correct_answer": "B",
+      "topic": "Studiemateriaal",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Waar vindt de les plaats?",
+      "options": [
+        "In de bibliotheek",
+        "In aula PDS",
+        "Online",
+        "In het laboratorium"
+      ],
+      "correct_answer": "B",
+      "topic": "Kalender en doceerwijze",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk beginsel van bestuursrecht?",
+      "options": [
+        "Beginsel van privacy",
+        "Beginsel van behoorlijk bestuur",
+        "Beginsel van contractvrijheid",
+        "Beginsel van autonomie"
+      ],
+      "correct_answer": "B",
+      "topic": "Beginselen van bestuursrecht",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de Raad van State in het bestuursrecht?",
+      "options": [
+        "Het opstellen van wetten",
+        "Het uitvoeren van beleid",
+        "Het controleren van bestuurlijke beslissingen",
+        "Het geven van advies aan burgers"
+      ],
+      "correct_answer": "C",
+      "topic": "Bestuurlijke rechtscolleges",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een voorbeeld van territoriale decentralisatie?",
+      "options": [
+        "De FOD",
+        "Gemeentebesturen",
+        "Vlaamse overheid",
+        "Federale overheid"
+      ],
+      "correct_answer": "B",
+      "topic": "Besturen in de gelaagde rechtsorde",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'openbaarheid van bestuur'?",
+      "options": [
+        "Geheimhouding van documenten",
+        "Toegang tot overheidsinformatie",
+        "Vertrouwelijkheid van bestuursbeslissingen",
+        "Beperkingen in publicatie"
+      ],
+      "correct_answer": "B",
+      "topic": "Beginselen van behoorlijk bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn de gevolgen van een discretionaire bevoegdheid?",
+      "options": [
+        "De overheid heeft geen keuze",
+        "Er is een hogere controle",
+        "De overheid kan zelfstandig beslissingen nemen",
+        "Het recht is altijd dwingend"
+      ],
+      "correct_answer": "C",
+      "topic": "Bijzondere positie van het bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de relatie tussen de regering en de administratie?",
+      "options": [
+        "Geen relatie",
+        "Volledige onafhankelijkheid",
+        "Politiek spanningsveld",
+        "Slechts formele samenwerking"
+      ],
+      "correct_answer": "C",
+      "topic": "Verhouding tussen regering en administratie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de functie van administratieve rekenplichtigheid?",
+      "options": [
+        "Openbaarheid van bestuur",
+        "Verantwoordelijkheid van de administratie",
+        "Beperking van bevoegdheden",
+        "Versterking van politieke macht"
+      ],
+      "correct_answer": "B",
+      "topic": "Verhouding tussen regering en administratie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van de bureaucratie volgens Max Weber?",
+      "options": [
+        "Flexibiliteit",
+        "De politiek primeert",
+        "Informele regels",
+        "Directe democratie"
+      ],
+      "correct_answer": "B",
+      "topic": "Kritiek op bureaucratiemodel",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een voorbeeld van een bestuursrechtelijke handeling?",
+      "options": [
+        "Een burgerlijk contract",
+        "Een gemeentelijk reglement",
+        "Een arbeidscontract",
+        "Een strafrechtelijke uitspraak"
+      ],
+      "correct_answer": "B",
+      "topic": "Bestuur, zijn verschijningsvormen",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat typeert de relatie tussen overheid en burger?",
+      "options": [
+        "Gelijkheid",
+        "Fundamentele ongelijkheid",
+        "Volledige autonomie",
+        "Vrije keuze"
+      ],
+      "correct_answer": "B",
+      "topic": "Verhouding tussen overheid en burger",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een hoofdthema van het publiekrecht?",
+      "options": [
+        "Individuele vrijheden",
+        "Legitimiteit van rechterlijk toezicht",
+        "Privaatrechtelijke overeenkomsten",
+        "Economische groei"
+      ],
+      "correct_answer": "B",
+      "topic": "Centrale thema’s van publiekrecht",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de functie van een ombudsdienst?",
+      "options": [
+        "Juridische bijstand geven",
+        "Klachten van burgers behandelen",
+        "Wetten opstellen",
+        "Bestuursbesluiten nemen"
+      ],
+      "correct_answer": "B",
+      "topic": "Rechtsbescherming tegen het bestuur",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    }
+  ]
+}

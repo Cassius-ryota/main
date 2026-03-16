@@ -1,9 +1,9 @@
 {
   "created_at": "2026-03-03T13:28:28.193Z",
-  "last_updated": "2026-03-03T14:13:44.642Z",
+  "last_updated": "2026-03-06T20:42:17.499Z",
   "module_id": "mod_1772543220794",
   "module_title": "Sottiaux_2",
-  "total_count": 36,
+  "total_count": 50,
   "questions": [
     {
       "question": "Wat is de basiswet van België?",
@@ -508,6 +508,104 @@
       "cognitive_level": "high",
       "bloom_level": 4,
       "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn de basisbeginselen van de Belgische Grondwet?",
+      "topic": "Basisbeginselen van de Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem de drie fases die betrokken zijn bij de wijziging van de Grondwet volgens artikel 195 G.W.",
+      "topic": "Wijziging van de Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de rol van de Koning in het Belgische parlementaire-monarchie systeem?",
+      "topic": "Regeringsvorm",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt de scheiding der machten in volgens de Belgische Grondwet?",
+      "topic": "Scheiding der machten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van de term 'pacificatiedemocratie' in de Belgische context?",
+      "topic": "Democratievorm",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de vier 'kardinale vrijheden' volgens de liberale grondrechtencatalogus?",
+      "topic": "Grondrechten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Leg uit wat artikel 21 van de Belgische Grondwet betreft de scheiding van kerk en staat inhoudt.",
+      "topic": "Scheiding kerk en staat",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat wordt verstaan onder de term 'federale staat' in de Belgische context?",
+      "topic": "Staatsvorm",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Welke rol speelt de Raad van State in het Belgische rechtssysteem?",
+      "topic": "Raad van State",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de belangrijkste bronnen van het grondwettelijk recht in België?",
+      "topic": "Bronnen van het grondwettelijk recht",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem twee belangrijke historische scharniermomenten in de Belgische Revolutie.",
+      "topic": "Historische context van de Grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van 'soevereiniteit' volgens de Belgische Grondwet?",
+      "topic": "Soevereiniteit",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt het begrip 'wetsbegrip' in de Belgische Grondwet in?",
+      "topic": "Wetsbegrip",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Leg uit wat 'gewone' en 'bijzondere' meerderheidswetten zijn in de Belgische Grondwet.",
+      "topic": "Meerderheidswetten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
     }
   ]
 }

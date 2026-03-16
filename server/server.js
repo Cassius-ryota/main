@@ -6,7 +6,7 @@ import fs from "fs/promises";
 import fsSync from "fs";
 import { fileURLToPath } from "url";
 import { addModule, getModules, deleteModule, getModulesByFolder, updateModule } from "./modulesRepo.js";
-import { processModuleAndGenerateQuestions, gradeOpenQuestion, gradeEssayQuestion } from "./llm.js";
+import { processModuleAndGenerateQuestions, gradeOpenQuestion, gradeEssayQuestion, generateTermDefinition } from "./llm.js";
 import { saveGeneratedQuestions, getSavedQuestionFiles, loadQuestions } from "./questionsRepo.js";
 import { saveSubmission, getAllSubmissions, loadSubmission, getModuleAnalytics, getAllModulesAnalytics, deleteSubmissionsByModule } from "./submissionsRepo.js";
 import { saveBadQuestions, getBadQuestionsForModule, getBadQuestion, incrementRegenerationAttempts, removeBadQuestion, getAllBadQuestions, deleteBadGradesForModule } from "./badGradesRepo.js";
@@ -69,7 +69,9 @@ const allowedExts = new Set([
     ".ppt", ".pptx", ".pptm", ".potx", ".pot", ".odp",
     ".doc", ".docx", ".docm", ".rtf",
     ".pdf",
-    ".xls", ".xlsx", ".xlsm", ".csv"
+    ".xls", ".xlsx", ".xlsm", ".csv",
+    ".md", ".markdown",
+    ".json"
 ]);
 
 function fileFilter(req, file, cb) {
@@ -1069,6 +1071,33 @@ app.get("/api/analytics/:moduleId", async (req, res) => {
 //  TERMS ENDPOINTS
 // ========================
 
+// === POST /api/terms/generate-definition - Generate explanation and example for a term using AI ===
+app.post("/api/terms/generate-definition", async (req, res) => {
+    try {
+        const { term } = req.body;
+        
+        if (!term || term.trim().length === 0) {
+            return res.status(400).json({ error: "Term is required" });
+        }
+        
+        console.log("Generating definition for term:", term);
+        const definition = await generateTermDefinition(term);
+        
+        res.json({
+            success: true,
+            term: definition.term,
+            explanation: definition.explanation,
+            example: definition.example
+        });
+    } catch (err) {
+        console.error("Error in POST /api/terms/generate-definition:", err);
+        res.status(500).json({ 
+            error: "Failed to generate term definition",
+            details: err.message
+        });
+    }
+});
+
 // === POST /api/terms - Save a new term ===
 app.post("/api/terms", async (req, res) => {
     try {
@@ -1163,7 +1192,7 @@ app.post("/api/terms/folder/:folderId", async (req, res) => {
             term,
             explanation: explanation || "",
             example: example || "",
-            folder_id: folderId
+            module_id: folderId
         });
         
         if (result.exists) {

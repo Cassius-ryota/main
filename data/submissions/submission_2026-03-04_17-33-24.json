@@ -1,0 +1,354 @@
+{
+  "submitted_at": "2026-03-04T17:33:24.468Z",
+  "module_ids": [
+    "mod_1772643438941"
+  ],
+  "total_questions": 14,
+  "mcq_count": 14,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 64,
+  "open_avg_score": null,
+  "overall_score": 64,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is een essentieel kenmerk van een verbintenis volgens Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het is altijd financieel afdwingbaar.",
+        "Het is een rechtsband tussen twee of meer personen.",
+        "Het kan alleen ontstaan uit een rechtshandeling.",
+        "Het voorwerp moet altijd een goed zijn."
+      ],
+      "userAnswerText": "Het is een rechtsband tussen twee of meer personen.",
+      "correctAnswerText": "Het is een rechtsband tussen twee of meer personen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welke van de volgende situaties betreft een natuurlijke verbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een werknemer die vrijwillig zijn bonus accepteert.",
+        "Een belofte om een gift te doen zonder verplichtingen.",
+        "Een contract waarbij één partij niet voldoet aan haar verplichtingen.",
+        "Een huurovereenkomst met een niet-ondertekende clausule."
+      ],
+      "userAnswerText": "Een belofte om een gift te doen zonder verplichtingen.",
+      "correctAnswerText": "Een belofte om een gift te doen zonder verplichtingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Bij een wederkerig contract, wie is de schuldeiser (SE) in de verbintenis tot betaling?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De koper.",
+        "De verkoper.",
+        "De derde partij.",
+        "Geen van bovenstaande."
+      ],
+      "userAnswerText": "De koper.",
+      "correctAnswerText": "De koper.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is een belangrijke implicatie van de tegenwerpelijkheid van verbintenissen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Alle partijen zijn verantwoordelijk voor de uitvoering.",
+        "Alleen de SE kan zijn rechten afdwingen.",
+        "De SA kan nooit in gebreke worden gesteld.",
+        "Verbintenissen zijn altijd openbaar en bekend."
+      ],
+      "userAnswerText": "Alle partijen zijn verantwoordelijk voor de uitvoering.",
+      "correctAnswerText": "Alleen de SE kan zijn rechten afdwingen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Volgens artikel 5.3 BW, uit welke bron kan een verbintenis niet voortkomen?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "Een rechtshandeling.",
+        "Buitencontractuele aansprakelijkheid.",
+        "Een morele belofte.",
+        "Een oneigenlijk contract."
+      ],
+      "userAnswerText": "Een oneigenlijk contract.",
+      "correctAnswerText": "Een morele belofte.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat moet de schuldenaar (SA) bewijzen bij een inspanningsverbintenis als het resultaat niet bereikt is?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "De SE heeft geen recht op schadevergoeding.",
+        "Hij heeft voldoende inspanningen geleverd.",
+        "De SE heeft de verbintenis erkend.",
+        "Er is sprake van overmacht."
+      ],
+      "userAnswerText": "Er is sprake van overmacht.",
+      "correctAnswerText": "Hij heeft voldoende inspanningen geleverd.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de rol van de ingebrekestelling in het afdwingen van een verbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "Het is de eerste stap naar rechtszaak.",
+        "Het stelt de SA in staat om zijn verbintenis te negeren.",
+        "Het is niet vereist, maar aanbevolen.",
+        "Het beëindigt onmiddellijk de verbintenis."
+      ],
+      "userAnswerText": "Het stelt de SA in staat om zijn verbintenis te negeren.",
+      "correctAnswerText": "Het is de eerste stap naar rechtszaak.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat houdt de term 'gedwongen uitvoering' in volgens Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een partij kan zijn verplichtingen negeren.",
+        "Een rechter kan de uitvoering van de verbintenis bevelen.",
+        "Een SE kan alleen schadevergoeding eisen.",
+        "Een verbintenis kan nooit gedwongen worden."
+      ],
+      "userAnswerText": "Een rechter kan de uitvoering van de verbintenis bevelen.",
+      "correctAnswerText": "Een rechter kan de uitvoering van de verbintenis bevelen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Hoe verschilt een resultaatsverbintenis van een inspanningsverbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Resultaat is altijd gegarandeerd.",
+        "De bewijslast ligt bij de SA voor het behalen van het resultaat.",
+        "Beide vereisen een schriftelijke overeenkomst.",
+        "Er is geen verschil tussen beide."
+      ],
+      "userAnswerText": "De bewijslast ligt bij de SA voor het behalen van het resultaat.",
+      "correctAnswerText": "De bewijslast ligt bij de SA voor het behalen van het resultaat.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is nodig om een natuurlijke verbintenis om te zetten naar een afdwingbare verbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een schriftelijke bevestiging door de SE.",
+        "Erkenning door de SA zonder dwang of vergissing.",
+        "Een notariële akte.",
+        "Een rechterlijke uitspraak."
+      ],
+      "userAnswerText": "Erkenning door de SA zonder dwang of vergissing.",
+      "correctAnswerText": "Erkenning door de SA zonder dwang of vergissing.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat zijn de gevolgen van een niet-nakoming van een verbintenis?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "Er is altijd een automatische schadevergoeding.",
+        "De SE kan geen actie ondernemen.",
+        "De SA kan gedwongen worden om de verbintenis na te komen.",
+        "De verbintenis wordt automatisch ontbonden."
+      ],
+      "userAnswerText": "Er is altijd een automatische schadevergoeding.",
+      "correctAnswerText": "De SA kan gedwongen worden om de verbintenis na te komen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is de impact van derdenwerking op verbintenissen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Derden kunnen nooit rechten uitoefenen.",
+        "Verbintenissen zijn alleen bindend voor de partijen.",
+        "Derden kunnen onder bepaalde voorwaarden ingrijpen.",
+        "Alle verbintenissen zijn openbaar."
+      ],
+      "userAnswerText": "Derden kunnen onder bepaalde voorwaarden ingrijpen.",
+      "correctAnswerText": "Derden kunnen onder bepaalde voorwaarden ingrijpen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Hoe wordt de aansprakelijkheid in geval van een foutieve rechtshandeling geregeld?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "D",
+      "options": [
+        "Zonder gevolgen voor de betrokken partijen.",
+        "De SE moet altijd de fout bewijzen.",
+        "De wet beschermt de SA volledig.",
+        "De SA kan aansprakelijk worden gesteld voor schade."
+      ],
+      "userAnswerText": "De SA kan aansprakelijk worden gesteld voor schade.",
+      "correctAnswerText": "De SA kan aansprakelijk worden gesteld voor schade.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Welke rol speelt de wet bij het ontstaan van verbintenissen in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De wet legt geen enkele verplichting op.",
+        "De wet kan verbintenissen creëren op basis van gedrag.",
+        "De wet verbiedt alle vrijwillige afspraken.",
+        "De wet maakt verbintenissen ongeldig."
+      ],
+      "userAnswerText": "De wet kan verbintenissen creëren op basis van gedrag.",
+      "correctAnswerText": "De wet kan verbintenissen creëren op basis van gedrag.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is een essentieel kenmerk van een verbintenis volgens Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende situaties betreft een natuurlijke verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Bij een wederkerig contract, wie is de schuldeiser (SE) in de verbintenis tot betaling?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijke implicatie van de tegenwerpelijkheid van verbintenissen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Volgens artikel 5.3 BW, uit welke bron kan een verbintenis niet voortkomen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat moet de schuldenaar (SA) bewijzen bij een inspanningsverbintenis als het resultaat niet bereikt is?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van de ingebrekestelling in het afdwingen van een verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt de term 'gedwongen uitvoering' in volgens Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe verschilt een resultaatsverbintenis van een inspanningsverbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is nodig om een natuurlijke verbintenis om te zetten naar een afdwingbare verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van een niet-nakoming van een verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de impact van derdenwerking op verbintenissen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de aansprakelijkheid in geval van een foutieve rechtshandeling geregeld?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de wet bij het ontstaan van verbintenissen in België?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 5
+}

@@ -1,0 +1,354 @@
+{
+  "submitted_at": "2026-03-04T17:16:11.297Z",
+  "module_ids": [
+    "mod_1772643438941"
+  ],
+  "total_questions": 14,
+  "mcq_count": 14,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 43,
+  "open_avg_score": null,
+  "overall_score": 43,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de belangrijkste eigenschap van een natuurlijke verbintenis volgens het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De uitvoering kan altijd afgedwongen worden.",
+        "Restitutie is mogelijk na uitvoering.",
+        "De uitvoering kan niet afgedwongen worden.",
+        "De schuldeiser is altijd aansprakelijk."
+      ],
+      "userAnswerText": "De uitvoering kan niet afgedwongen worden.",
+      "correctAnswerText": "De uitvoering kan niet afgedwongen worden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Hoe kan een verbintenis ontstaan volgens artikel 5.3 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Alleen door een rechtshandeling.",
+        "Door een rechtshandeling of uit de wet.",
+        "Enkel door een contract.",
+        "Alleen uit eenzijdige rechtshandelingen."
+      ],
+      "userAnswerText": "Door een rechtshandeling of uit de wet.",
+      "correctAnswerText": "Door een rechtshandeling of uit de wet.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is het verschil tussen een resultaatsverbintenis en een inspanningsverbintenis?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "Bij een resultaatsverbintenis is het resultaat niet gegarandeerd.",
+        "Bij een inspanningsverbintenis moet het resultaat altijd bereikt worden.",
+        "Bij een resultaatsverbintenis is de fout vermoed bij niet-nakoming.",
+        "Bij een inspanningsverbintenis ligt de bewijslast bij de schuldenaar."
+      ],
+      "userAnswerText": "Bij een inspanningsverbintenis ligt de bewijslast bij de schuldenaar.",
+      "correctAnswerText": "Bij een resultaatsverbintenis is de fout vermoed bij niet-nakoming.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke van de volgende situaties kwalificeert als een eenzijdige rechtshandeling volgens het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een koopovereenkomst tussen twee partijen.",
+        "Een belofte van een gemeente aan een kunstenaar.",
+        "Een huurovereenkomst.",
+        "Een vennootschapsovereenkomst."
+      ],
+      "userAnswerText": "Een belofte van een gemeente aan een kunstenaar.",
+      "correctAnswerText": "Een belofte van een gemeente aan een kunstenaar.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat zijn de stappen die een schuldeiser moet volgen om gedwongen uitvoering van een verbintenis te vorderen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Ingebrekestelling, vonnis, tenuitvoerlegging.",
+        "Vonnis, ingebrekestelling, schadevergoeding.",
+        "Tenuitvoerlegging, ingebrekestelling, vonnis.",
+        "Vonnis, schadevergoeding, ingebrekestelling."
+      ],
+      "userAnswerText": "Ingebrekestelling, vonnis, tenuitvoerlegging.",
+      "correctAnswerText": "Ingebrekestelling, vonnis, tenuitvoerlegging.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Welke stelling over de rechtsband tussen een schuldeiser (SE) en een schuldenaar (SA) is correct?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De SE kan zijn aanspraken altijd afdwingen.",
+        "De SA is alleen verplicht tot nakoming bij een schriftelijk contract.",
+        "De rechtsband is relatief en geldt enkel tussen de SE en SA.",
+        "Derden kunnen altijd aanspraken maken op de verbintenis."
+      ],
+      "userAnswerText": "De rechtsband is relatief en geldt enkel tussen de SE en SA.",
+      "correctAnswerText": "De rechtsband is relatief en geldt enkel tussen de SE en SA.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat gebeurt er als een natuurlijke verbintenis wordt erkend zonder dwang of vergissing?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Er ontstaat een afdwingbare verbintenis.",
+        "De verbintenis vervalt automatisch.",
+        "Er is geen verandering in de juridische status.",
+        "De schuldenaar moet compensatie betalen."
+      ],
+      "userAnswerText": "Er ontstaat een afdwingbare verbintenis.",
+      "correctAnswerText": "Er ontstaat een afdwingbare verbintenis.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is de rol van de rechter bij de uitvoering van een verbintenis?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "De rechter kan enkel bemiddelen.",
+        "De rechter kan de uitvoering in natura bevelen.",
+        "De rechter is verantwoordelijk voor de uitvoering zelf.",
+        "De rechter heeft geen enkele rol."
+      ],
+      "userAnswerText": "De rechter is verantwoordelijk voor de uitvoering zelf.",
+      "correctAnswerText": "De rechter kan de uitvoering in natura bevelen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Hoe kan een verbintenis in het Belgisch recht als dwingend worden gekwalificeerd?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "Als de partijen dat expliciet vermelden in hun contract.",
+        "Enkel als het in het Burgerlijk Wetboek staat.",
+        "Als er sprake is van een wettelijke verplichting.",
+        "Enkel als de verbintenis onderhevig is aan publieke belangen."
+      ],
+      "userAnswerText": "Enkel als de verbintenis onderhevig is aan publieke belangen.",
+      "correctAnswerText": "Als er sprake is van een wettelijke verplichting.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een belangrijk kenmerk van zakelijke rechten in vergelijking met verbintenissen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Zij zijn altijd afdwingbaar.",
+        "Zij hebben effect erga omnes.",
+        "Zij zijn altijd gebaseerd op een rechtshandeling.",
+        "Zij kunnen alleen tussen twee partijen bestaan."
+      ],
+      "userAnswerText": "Zij zijn altijd gebaseerd op een rechtshandeling.",
+      "correctAnswerText": "Zij hebben effect erga omnes.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wanneer kan een schuldeiser een schadevergoeding vorderen als een verbintenis niet is nagekomen?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "Als de uitvoering in natura niet mogelijk is.",
+        "Bij elke vorm van niet-nakoming.",
+        "Enkel bij een eenzijdige rechtshandeling.",
+        "Als de SA niet in gebreke is gesteld."
+      ],
+      "userAnswerText": "Bij elke vorm van niet-nakoming.",
+      "correctAnswerText": "Als de uitvoering in natura niet mogelijk is.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is een voorbeeld van een verbintenis die is ontstaan uit een quasi-contract?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Een koopovereenkomst.",
+        "Een belofte om een prijs uit te loven.",
+        "Een overeenkomst tot het huren van een appartement.",
+        "Een verbintenis tot schadevergoeding."
+      ],
+      "userAnswerText": "Een overeenkomst tot het huren van een appartement.",
+      "correctAnswerText": "Een belofte om een prijs uit te loven.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is de essentie van het begrip 'derdenwerking' in verband met verbintenissen?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "Verbintenissen zijn enkel geldig tussen de oorspronkelijke partijen.",
+        "Derden kunnen rechtsvorderingen instellen op basis van verbintenissen.",
+        "Verbintenissen hebben geen gevolgen voor derden.",
+        "Derden moeten zich houden aan geldende verbintenissen."
+      ],
+      "userAnswerText": "Derden kunnen rechtsvorderingen instellen op basis van verbintenissen.",
+      "correctAnswerText": "Verbintenissen zijn enkel geldig tussen de oorspronkelijke partijen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Hoe verschilt een verbintenis tot geven van een verbintenis tot doen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "Een verbintenis tot geven heeft altijd een geldwaarde.",
+        "Een verbintenis tot doen vereist geen prestatie.",
+        "Een verbintenis tot geven kan nooit afgedwongen worden.",
+        "Een verbintenis tot doen is altijd tijdelijk."
+      ],
+      "userAnswerText": "Een verbintenis tot geven kan nooit afgedwongen worden.",
+      "correctAnswerText": "Een verbintenis tot geven heeft altijd een geldwaarde.",
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de belangrijkste eigenschap van een natuurlijke verbintenis volgens het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe kan een verbintenis ontstaan volgens artikel 5.3 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen een resultaatsverbintenis en een inspanningsverbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke van de volgende situaties kwalificeert als een eenzijdige rechtshandeling volgens het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de stappen die een schuldeiser moet volgen om gedwongen uitvoering van een verbintenis te vorderen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke stelling over de rechtsband tussen een schuldeiser (SE) en een schuldenaar (SA) is correct?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat gebeurt er als een natuurlijke verbintenis wordt erkend zonder dwang of vergissing?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechter bij de uitvoering van een verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Hoe kan een verbintenis in het Belgisch recht als dwingend worden gekwalificeerd?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van zakelijke rechten in vergelijking met verbintenissen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wanneer kan een schuldeiser een schadevergoeding vorderen als een verbintenis niet is nagekomen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een voorbeeld van een verbintenis die is ontstaan uit een quasi-contract?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de essentie van het begrip 'derdenwerking' in verband met verbintenissen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Hoe verschilt een verbintenis tot geven van een verbintenis tot doen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    }
+  ],
+  "bad_questions_count": 8
+}

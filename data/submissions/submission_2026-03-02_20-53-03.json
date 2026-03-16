@@ -1,0 +1,379 @@
+{
+  "submitted_at": "2026-03-06T20:53:03.041Z",
+  "module_ids": [
+    "mod_1772624419357"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 77,
+  "overall_score": 77,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt verstaan onder de term 'legitimeringscrisis' in de context van normatieve ethiek?",
+      "type": "open",
+      "userAnswer": "Een situatie waarin morele regels of waarden hun overtuigingskracht verliezen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a 'legitimeringscrisis' involves a loss of persuasive power of moral rules or values, which is a key aspect of the concept. However, it would have been beneficial to elaborate on the implications of this crisis in normative ethics, such as its impact on moral decision-making or societal norms.",
+      "key_points_covered": [
+        "Loss of persuasive power of moral rules or values"
+      ],
+      "key_points_missed": [
+        "Implications for moral decision-making",
+        "Context within normative ethics",
+        "Examples or consequences of a legitimeringscrisis"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Noem een voorbeeld van een 'morele crisis' zoals besproken in de leerstof.",
+      "type": "open",
+      "userAnswer": "De klimaatcrisis.",
+      "score": 75,
+      "feedback": "The student correctly identified the climate crisis as a moral crisis, which aligns with discussions about ethical responsibilities towards the environment. However, a more comprehensive answer could have included specific ethical dilemmas or societal impacts related to the climate crisis to fully capture the concept of a moral crisis.",
+      "key_points_covered": [
+        "Identification of a moral crisis",
+        "Reference to the climate crisis"
+      ],
+      "key_points_missed": [
+        "Discussion of ethical dilemmas involved",
+        "Examples of societal impacts or responsibilities"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt de paradox van Apel in? Geef een korte uitleg.",
+      "type": "open",
+      "userAnswer": "Dat men moraal bekritiseert maar toch morele regels nodig heeft om te argumenteren.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of the paradox of Apel by highlighting the need for moral rules in moral critique. However, it would have been beneficial to mention the broader implications of the paradox, such as the conflict between universal moral claims and the critique of those claims. Overall, a good attempt!",
+      "key_points_covered": [
+        "Critique of morality",
+        "Need for moral rules"
+      ],
+      "key_points_missed": [
+        "Broader implications of the paradox",
+        "Specific reference to Apel's argument about universal ethics"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is het verschil tussen macro-niveau en micro-niveau in de context van verantwoordelijkheden?",
+      "type": "open",
+      "userAnswer": "Macro-niveau gaat over samenleving, micro-niveau over individueel gedrag.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the distinction between macro-niveau and micro-niveau, linking macro to societal responsibilities and micro to individual behavior. However, you could enhance your response by elaborating on how these levels interact or provide examples of responsibilities at each level.",
+      "key_points_covered": [
+        "Macro-niveau relates to society",
+        "Micro-niveau relates to individual behavior"
+      ],
+      "key_points_missed": [
+        "Examples of responsibilities at each level",
+        "Interaction between macro and micro responsibilities"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Leg uit wat de disjunctie feit-waarde inhoudt.",
+      "type": "open",
+      "userAnswer": "Dat je uit feiten niet automatisch morele waarden kan afleiden.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that one cannot automatically derive moral values from facts, which is a key aspect of the disjunctie feit-waarde. However, it would have been beneficial to elaborate on the implications of this distinction and provide examples or references to relevant legal principles, such as the separation of law and morality in Belgian law.",
+      "key_points_covered": [
+        "Separation of facts and moral values"
+      ],
+      "key_points_missed": [
+        "Explanation of the implications of the disjunctie feit-waarde",
+        "Examples of how this principle applies in legal contexts",
+        "Reference to relevant Belgian legal principles or statutes"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wie wordt genoemd als de bedenker van de disjunctie feit-waarde en wat is de betekenis daarvan?",
+      "type": "open",
+      "userAnswer": "David Hume; hij stelde dat feiten en waarden gescheiden zijn.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies David Hume as the thinker associated with the distinction between facts and values, which is a key aspect of his philosophy. However, it would have been beneficial to elaborate on the implications of this distinction or provide a brief explanation of its significance in moral philosophy.",
+      "key_points_covered": [
+        "David Hume is named as the thinker.",
+        "The separation of facts and values is mentioned."
+      ],
+      "key_points_missed": [
+        "Explanation of the significance of the fact-value distinction.",
+        "Potential implications for moral reasoning or ethics."
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is het verschil tussen doelrationaliteit en waarderationaliteit?",
+      "type": "open",
+      "userAnswer": "Doelrationaliteit richt zich op efficiëntie, waarderationaliteit op morele waarden.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the focus of doelrationaliteit on efficiency and waarderationaliteit on moral values. However, it would benefit from a more detailed explanation of how these concepts relate to the means-ends distinction (doel-middel disjunctie).",
+      "key_points_covered": [
+        "Doelrationaliteit focuses on efficiency",
+        "Waarderationaliteit focuses on moral values"
+      ],
+      "key_points_missed": [
+        "Explanation of the means-ends distinction",
+        "Examples of each type of rationality in practice"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat betekent 'Entzauberung der Welt' volgens Max Weber?",
+      "type": "open",
+      "userAnswer": "Dat de wereld minder door religie of magie wordt verklaard en meer door rationaliteit.",
+      "score": 80,
+      "feedback": "Your answer captures the essence of 'Entzauberung der Welt' by highlighting the shift from religious and magical explanations to rationality. However, it would have been beneficial to mention Weber's emphasis on the consequences of this shift, such as the impact on modernity and disenchantment in society.",
+      "key_points_covered": [
+        "Shift from religion and magic to rationality"
+      ],
+      "key_points_missed": [
+        "Consequences of disenchantment on modern society",
+        "Weber's broader context of rationalization"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat impliceert het ideaal van zelfbeschikking in de moderne tijd?",
+      "type": "open",
+      "userAnswer": "Dat individuen zelf hun keuzes en waarden bepalen",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that individuals determine their own choices and values, which is a fundamental aspect of the concept of self-determination. However, you could enhance your response by discussing the implications of self-determination in terms of autonomy, personal freedom, and its relevance in legal contexts, such as in Belgian law regarding personal rights.",
+      "key_points_covered": [
+        "Individuen bepalen hun keuzes",
+        "Individuen bepalen hun waarden"
+      ],
+      "key_points_missed": [
+        "Implicaties voor autonomie",
+        "Relevantie in juridische contexten",
+        "Verbinding met Belgische wetgeving over persoonlijke rechten"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat zijn de interne tegenstrijdigheden die voortkomen uit rationele kritiek en waardenbeleving?",
+      "type": "open",
+      "userAnswer": "Dat rationele kritiek traditionele waarden ondermijnt maar geen nieuwe duidelijke waarden geeft.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that rational criticism undermines traditional values, which is a significant point regarding internal contradictions. However, it would have been beneficial to elaborate on how this creates internal contradictions and to mention specific examples or implications of lacking new values.",
+      "key_points_covered": [
+        "Rationele kritiek ondermijnt traditionele waarden"
+      ],
+      "key_points_missed": [
+        "Uitleg over hoe dit leidt tot interne tegenstrijdigheden",
+        "Voorbeelden van nieuwe waarden of de afwezigheid daarvan",
+        "De impact van deze tegenstrijdigheden op de samenleving of individuen"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat wordt bedoeld met de uitdrukking 'het einde van de grote verhalen' van J.F. Lyotard?",
+      "type": "open",
+      "userAnswer": "Dat grote ideologieën of universele verklaringen hun geloofwaardigheid verliezen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that large ideologies or universal explanations lose their credibility, which captures the essence of Lyotard's concept. However, it would have been beneficial to elaborate on the implications of this loss of credibility and how it relates to postmodernism. Overall, a solid understanding of the main idea.",
+      "key_points_covered": [
+        "Grote ideologieën verliezen geloofwaardigheid",
+        "Verlies van universele verklaringen"
+      ],
+      "key_points_missed": [
+        "Verband met postmodernisme",
+        "Implicaties voor kennis en waarheid",
+        "Specifieke context van Lyotard's werk"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Noem twee reacties op de moderne tijd zoals beschreven in de leerstof.",
+      "type": "open",
+      "userAnswer": "Terugkeer naar traditie en kritiek op moderniteit.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two significant reactions to modernity: a return to tradition and criticism of modernity itself. While these points are relevant, providing specific examples or elaborating on these reactions would have strengthened your response.",
+      "key_points_covered": [
+        "Terugkeer naar traditie",
+        "Kritiek op moderniteit"
+      ],
+      "key_points_missed": [
+        "Specifieke voorbeelden van traditie of kritiek",
+        "Context of impact van deze reacties op de samenleving"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt de term 'technocratie' in en hoe wordt dit ervaren als een crisisfenomeen?",
+      "type": "open",
+      "userAnswer": "Terugkeer naar traditie en kritiek op moderniteit.",
+      "score": 60,
+      "feedback": "Your answer touches on the idea of a return to tradition, which can be related to critiques of modernity in the context of technocracy. However, it lacks a clear definition of 'technocratie' and does not adequately explain how it is perceived as a crisis phenomenon. Expanding on these points would strengthen your response.",
+      "key_points_covered": [
+        "Critique of modernity"
+      ],
+      "key_points_missed": [
+        "Definition of technocratie",
+        "Explanation of technocracy as a crisis phenomenon",
+        "Discussion of the implications of technocracy in society"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is de belangrijkste vraag die wordt gesteld in de teleologische ethiek?",
+      "type": "open",
+      "userAnswer": "Wat het beste doel of het grootste goede is.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the central concern of teleological ethics, which is about determining the best outcome or greatest good. However, it would have been beneficial to mention that teleological ethics often involves evaluating the consequences of actions to assess their moral worth.",
+      "key_points_covered": [
+        "Best doel",
+        "Grootste goede"
+      ],
+      "key_points_missed": [
+        "Evaluatie van de gevolgen van acties",
+        "Morele waarde van handelingen"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat houdt de deontologische ethiek in en wie is een belangrijke vertegenwoordiger hiervan?",
+      "type": "open",
+      "userAnswer": "Dat morele regels en plichten centraal staan; Kant is een belangrijke vertegenwoordiger.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that deontological ethics focuses on moral rules and duties, which is a key aspect of this ethical theory. Additionally, you accurately mentioned Kant as a significant representative of deontological ethics. However, you could have expanded on the implications of these moral rules or provided examples to strengthen your response.",
+      "key_points_covered": [
+        "Moral rules and duties are central to deontological ethics",
+        "Kant as a significant representative"
+      ],
+      "key_points_missed": [
+        "Explanation of the implications of deontological ethics",
+        "Examples of deontological principles or rules"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt verstaan onder de term 'legitimeringscrisis' in de context van normatieve ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem een voorbeeld van een 'morele crisis' zoals besproken in de leerstof.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de paradox van Apel in? Geef een korte uitleg.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen macro-niveau en micro-niveau in de context van verantwoordelijkheden?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Leg uit wat de disjunctie feit-waarde inhoudt.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wie wordt genoemd als de bedenker van de disjunctie feit-waarde en wat is de betekenis daarvan?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen doelrationaliteit en waarderationaliteit?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent 'Entzauberung der Welt' volgens Max Weber?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat impliceert het ideaal van zelfbeschikking in de moderne tijd?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de interne tegenstrijdigheden die voortkomen uit rationele kritiek en waardenbeleving?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met de uitdrukking 'het einde van de grote verhalen' van J.F. Lyotard?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem twee reacties op de moderne tijd zoals beschreven in de leerstof.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'technocratie' in en hoe wordt dit ervaren als een crisisfenomeen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 60,
+      "correct": false
+    },
+    {
+      "question": "Wat is de belangrijkste vraag die wordt gesteld in de teleologische ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de deontologische ethiek in en wie is een belangrijke vertegenwoordiger hiervan?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 80,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

@@ -1,0 +1,258 @@
+{
+  "submitted_at": "2026-03-04T15:49:34.723Z",
+  "module_ids": [
+    "mod_1772624419357"
+  ],
+  "total_questions": 10,
+  "mcq_count": 10,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 90,
+  "open_avg_score": null,
+  "overall_score": 90,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt bedoeld met de term 'legitimeringscrisis'?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een situatie waarin morele waarden niet meer worden erkend.",
+        "Een probleem waarbij technologische ontwikkelingen de legitimiteit ondermijnen.",
+        "Een crisis die enkel politieke implicaties heeft.",
+        "Een situatie waarin traditionele waarden worden hersteld."
+      ],
+      "userAnswerText": "Een probleem waarbij technologische ontwikkelingen de legitimiteit ondermijnen.",
+      "correctAnswerText": "Een probleem waarbij technologische ontwikkelingen de legitimiteit ondermijnen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welke paradox wordt genoemd in verband met actuele ethiek?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De paradox van Apel.",
+        "De paradox van Kant.",
+        "De paradox van Hume.",
+        "De paradox van Aristoteles."
+      ],
+      "userAnswerText": "De paradox van Apel.",
+      "correctAnswerText": "De paradox van Apel.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is een belangrijk kenmerk van technocratie?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De techniek bepaalt de politieke agenda.",
+        "De menselijke waarden worden centraal gesteld.",
+        "Technologie is slechts een hulpmiddel.",
+        "De legitimering komt van buitenaf."
+      ],
+      "userAnswerText": "De techniek bepaalt de politieke agenda.",
+      "correctAnswerText": "De techniek bepaalt de politieke agenda.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat betekent de disjunctie feit-waarde?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De scheiding tussen wat is en wat zou moeten zijn.",
+        "De combinatie van subjectieve en objectieve waarden.",
+        "De overeenstemming tussen feiten en normen.",
+        "De verbinding tussen ethiek en politiek."
+      ],
+      "userAnswerText": "De scheiding tussen wat is en wat zou moeten zijn.",
+      "correctAnswerText": "De scheiding tussen wat is en wat zou moeten zijn.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is één van de reacties op de uitdagingen van de laat-moderne tijd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Collectivisme.",
+        "Individualisme.",
+        "Traditionalisme.",
+        "Fundamentalisme."
+      ],
+      "userAnswerText": "Individualisme.",
+      "correctAnswerText": "Individualisme.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is een belangrijk aspect van de teleologische ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De nadruk op plichten en regels.",
+        "De vraag naar het doel van handelingen.",
+        "De afwezigheid van morele waarden.",
+        "De focus op de intentie achter handelingen."
+      ],
+      "userAnswerText": "De vraag naar het doel van handelingen.",
+      "correctAnswerText": "De vraag naar het doel van handelingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wie is geassocieerd met de deontologische ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Aristoteles.",
+        "Kant.",
+        "Hume.",
+        "Mill."
+      ],
+      "userAnswerText": "Kant.",
+      "correctAnswerText": "Kant.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat houdt de term 'doelrationaliteit' in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Handelen op basis van de gevolgen.",
+        "Handelen op basis van de plichten.",
+        "Handelen zonder duidelijke doelen.",
+        "Handelen vanuit persoonlijke voorkeur."
+      ],
+      "userAnswerText": "Handelen op basis van de gevolgen.",
+      "correctAnswerText": "Handelen op basis van de gevolgen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat wordt bedoeld met de 'moralisering van apparaten'?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "De morele verantwoordelijkheid van technici.",
+        "De ethische implicaties van technologie.",
+        "De toepassing van regels op menselijke relaties.",
+        "De ontwikkeling van nieuwe technologieën."
+      ],
+      "userAnswerText": "De morele verantwoordelijkheid van technici.",
+      "correctAnswerText": "De ethische implicaties van technologie.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een gevolg van de technologische evolutie volgens het leerstofmateriaal?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Doelen worden van buitenaf vastgesteld.",
+        "Doelen worden door technologie zelf geïnduceerd.",
+        "Technologie heeft geen invloed op ethiek.",
+        "Doelen zijn altijd ethisch verantwoord."
+      ],
+      "userAnswerText": "Doelen worden door technologie zelf geïnduceerd.",
+      "correctAnswerText": "Doelen worden door technologie zelf geïnduceerd.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt bedoeld met de term 'legitimeringscrisis'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke paradox wordt genoemd in verband met actuele ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van technocratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent de disjunctie feit-waarde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is één van de reacties op de uitdagingen van de laat-moderne tijd?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk aspect van de teleologische ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wie is geassocieerd met de deontologische ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'doelrationaliteit' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met de 'moralisering van apparaten'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een gevolg van de technologische evolutie volgens het leerstofmateriaal?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

@@ -1,5 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // ========== DARK MODE TOGGLE ==========
+    console.log("[INIT] Page loading...");
+    console.log("[INIT] Document ready, app initializing");
+    
     const themeToggle = document.getElementById("theme-toggle");
     
     if (themeToggle) {
@@ -502,6 +504,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const termsFilterGroup = document.getElementById("terms-filter-group");
     const termsDateFilter = document.getElementById("terms-date-filter");
     const termsModuleFilter = document.getElementById("terms-module-filter");
+    const practiceBadQuestionsGroup = document.getElementById("practice-bad-questions-group");
+    const badQuestionsModuleList = document.getElementById("bad-questions-module-list");
     const mcqCountInput = document.getElementById("mcq-count");
     const openCountInput = document.getElementById("open-count");
     const essayCountInput = document.getElementById("essay-count");
@@ -520,6 +524,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let highlightedTerms = []; // Terms highlighted during exam
     let savedTermsInSession = []; // Track terms saved in this session to avoid duplicates
     let examInProgress = false; // Lock UI selections until submission
+    let selectedBadQuestionsModuleId = null; // Track selected module for bad questions practice
 
     // --- Load all saved questions for recall mode ---
     async function loadAllSavedQuestions() {
@@ -610,6 +615,87 @@ document.addEventListener("DOMContentLoaded", () => {
         essayCounter.textContent = essayCountInput.value;
     });
 
+    // --- Load modules that have bad questions for practice mode ---
+    async function loadBadQuestionsModules() {
+        try {
+            // Get all modules
+            const modulesRes = await fetch("http://localhost:4000/api/modules");
+            if (!modulesRes.ok) {
+                console.error("Failed to load modules for bad questions");
+                badQuestionsModuleList.innerHTML = "<p style='color: var(--color-error); padding: 10px;'>Error loading modules</p>";
+                return;
+            }
+
+            const modulesData = await modulesRes.json();
+            const allModules = modulesData.modules || [];
+
+            // Check which modules have bad questions
+            const modulesWithBadQuestions = [];
+            for (const module of allModules) {
+                try {
+                    const badGradesRes = await fetch(`http://localhost:4000/api/bad-grades/${module.id}`);
+                    if (badGradesRes.ok) {
+                        const badGradesData = await badGradesRes.json();
+                        const badQuestions = badGradesData.questions || [];
+                        if (badQuestions.length > 0) {
+                            modulesWithBadQuestions.push({
+                                ...module,
+                                badQuestionCount: badQuestions.length
+                            });
+                        }
+                    }
+                } catch (err) {
+                    // Skip modules that error out
+                    console.warn(`Could not load bad questions for module ${module.id}`);
+                }
+            }
+
+            // Render modules with bad questions
+            if (modulesWithBadQuestions.length === 0) {
+                badQuestionsModuleList.innerHTML = "<p style='color: var(--color-text-light); padding: 10px;'>🎉 No bad questions! You're doing great!</p>";
+                generateBtn.disabled = true;
+                selectedBadQuestionsModuleId = null;
+                return;
+            }
+
+            badQuestionsModuleList.innerHTML = modulesWithBadQuestions.map(module => `
+                <div class="bad-questions-module-item" data-module-id="${module.id}" style="display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid var(--color-border); border-radius: 6px; cursor: pointer; transition: all 0.2s; background: var(--color-background-light);">
+                    <input type="radio" name="bad-questions-module" value="${module.id}" ${selectedBadQuestionsModuleId === module.id ? 'checked' : ''} />
+                    <div style="flex: 1;">
+                        <strong>${module.title}</strong>
+                        <small style="display: block; color: var(--color-text-light);">📌 ${module.badQuestionCount} bad question${module.badQuestionCount !== 1 ? 's' : ''}</small>
+                    </div>
+                </div>
+            `).join('');
+
+            // Add click handlers to module items
+            badQuestionsModuleList.querySelectorAll('.bad-questions-module-item').forEach(item => {
+                item.addEventListener('click', (e) => {
+                    if (e.target.type !== 'radio') {
+                        const radio = item.querySelector('input[type="radio"]');
+                        radio.checked = true;
+                    }
+                    selectedBadQuestionsModuleId = item.dataset.moduleId;
+                    generateBtn.disabled = false;
+                });
+            });
+
+            // Add change listeners to radios
+            badQuestionsModuleList.querySelectorAll('input[name="bad-questions-module"]').forEach(radio => {
+                radio.addEventListener('change', () => {
+                    selectedBadQuestionsModuleId = radio.value;
+                    generateBtn.disabled = false;
+                });
+            });
+
+            generateBtn.disabled = !selectedBadQuestionsModuleId;
+        } catch (err) {
+            console.error("Error loading bad questions modules:", err);
+            badQuestionsModuleList.innerHTML = "<p style='color: var(--color-error); padding: 10px;'>Error loading modules</p>";
+            generateBtn.disabled = true;
+        }
+    }
+
     // --- Initialize save-for-recall checkbox visibility based on default mode ---
     const defaultMode = document.querySelector('input[name="mode"]:checked')?.value || 'generate';
     const saveRecallCheckboxes = document.querySelectorAll('.save-recall-checkbox:not(.results-save-checkbox)');
@@ -620,12 +706,20 @@ document.addEventListener("DOMContentLoaded", () => {
     // --- Mode toggle handler (Generate vs Recall vs Terms) ---
     modeRadios.forEach((radio) => {
         radio.addEventListener("change", async () => {
+            // Clear selection when switching modes
+            selectedModuleId = null;
+            selectedModuleIds = [];
+            selectedBadQuestionsModuleId = null;
+            updateSelectionInfo();
+
             if (radio.value === "recall" && radio.checked) {
                 // Show recall options, hide question type and amount
                 questionTypeGroup.classList.add("hidden");
                 questionAmountGroup.classList.add("hidden");
                 recallMixGroup.classList.remove("hidden");
                 termsFilterGroup.classList.add("hidden");
+                practiceBadQuestionsGroup.classList.add("hidden");
+                if (vocabularySection) vocabularySection.style.display = "none";
                 generateBtn.style.display = "block";
                 // Update slider max values
                 await updateRecallSliderMaxValues();
@@ -637,15 +731,33 @@ document.addEventListener("DOMContentLoaded", () => {
                 questionAmountGroup.classList.add("hidden");
                 recallMixGroup.classList.add("hidden");
                 termsFilterGroup.classList.remove("hidden");
+                practiceBadQuestionsGroup.classList.add("hidden");
+                if (vocabularySection) vocabularySection.style.display = "none";
                 generateBtn.style.display = "none";
                 // Load and display terms
                 await loadAndDisplayTerms();
+            } else if (radio.value === "practice-bad-questions" && radio.checked) {
+                // Show bad questions practice options
+                questionTypeGroup.classList.add("hidden");
+                questionAmountGroup.classList.add("hidden");
+                recallMixGroup.classList.add("hidden");
+                termsFilterGroup.classList.add("hidden");
+                practiceBadQuestionsGroup.classList.remove("hidden");
+                if (vocabularySection) vocabularySection.style.display = "none";
+                generateBtn.style.display = "block";
+                // Load and display modules with bad questions
+                await loadBadQuestionsModules();
             } else {
                 // Generate mode - show generate options
                 questionTypeGroup.classList.remove("hidden");
                 questionAmountGroup.classList.remove("hidden");
                 recallMixGroup.classList.add("hidden");
                 termsFilterGroup.classList.add("hidden");
+                practiceBadQuestionsGroup.classList.add("hidden");
+                // Show vocabulary section in generate mode
+                if (vocabularySection) {
+                    vocabularySection.style.display = "block";
+                }
                 generateBtn.style.display = "block";
                 // Re-render to show single selection
                 await loadModulesInFolder(currentFolderId);
@@ -700,10 +812,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // ===  eIfinder: Load folders ===
     async function loadFolders() {
         try {
+            console.log("[FOLDERS] Loading folder tree...");
             const res = await fetch("http://localhost:4000/api/folders/tree");
             if (!res.ok) throw new Error("Failed to fetch folders");
             const data = await res.json();
             folders = data.tree;
+            console.log("[FOLDERS] Loaded:", folders);
             renderFolderTree();
         } catch (err) {
             console.error("Error loading folders:", err);
@@ -712,6 +826,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // ===  eIfinder: Render folder tree ===
     function renderFolderTree() {
+        console.log("[TREE] Rendering folder tree, folderTree element:", folderTree ? "found" : "NOT FOUND");
         if (!folderTree) return;
         
         folderTree.innerHTML = "";
@@ -749,106 +864,178 @@ document.addEventListener("DOMContentLoaded", () => {
         renderNode(folders);
     }
 
-    // ===  Terms Management Functions ===
-    const termsSection = document.getElementById("terms-section");
-    const termsListContainer = document.getElementById("terms-list");
-    const termInput = document.getElementById("term-input");
-    const explanationInput = document.getElementById("explanation-input");
-    const exampleInput = document.getElementById("example-input");
-    const addTermBtn = document.getElementById("add-term-btn");
+    // === VOCABULARY BUILDER FUNCTIONS ===
     
-    let currentFolderTerms = [];
+    // Vocabulary Builder Elements
+    const vocabularySection = document.getElementById("vocabulary-section");
+    const vocabTermInput = document.getElementById("vocab-term-input");
+    const vocabExplanationInput = document.getElementById("vocab-explanation-input");
+    const vocabExampleInput = document.getElementById("vocab-example-input");
+    const vocabAddTermBtn = document.getElementById("vocab-add-term-btn");
+    const vocabGenerateTermBtn = document.getElementById("vocab-generate-term-btn");
+    const vocabTermsList = document.getElementById("vocab-terms-list");
+    const vocabTermCount = document.getElementById("vocab-term-count");
     
-    async function loadTermsForFolder(folderId) {
+    let vocabModuleId = null; // Track which module's terms we're viewing
+    
+    async function loadVocabularyTerms(moduleId) {
         try {
-            const res = await fetch(`http://localhost:4000/api/terms/folder/${folderId}`);
-            if (!res.ok) throw new Error("Failed to load terms");
+            vocabModuleId = moduleId;
+            const res = await fetch(`http://localhost:4000/api/terms/folder/${moduleId}`);
+            if (!res.ok) throw new Error("Failed to load vocabulary terms");
             
             const data = await res.json();
-            currentFolderTerms = data.terms || [];
+            const vocabTerms = data.terms || [];
             
-            // Show/hide terms section
-            if (termsSection) {
-                termsSection.style.display = folderId === "root" ? "none" : "block";
-            }
-            
-            renderTermsList();
+            renderVocabularyTerms(vocabTerms);
         } catch (err) {
-            console.error("Error loading terms:", err);
+            console.error("Error loading vocabulary terms:", err);
+            vocabTermsList.innerHTML = '<p class="placeholder">Error loading terms</p>';
         }
     }
     
-    function renderTermsList() {
-        if (!termsListContainer) return;
+    function renderVocabularyTerms(vocabTerms) {
+        if (!vocabTermsList) return;
         
-        if (currentFolderTerms.length === 0) {
-            termsListContainer.innerHTML = '<p class="placeholder">No terms yet. Add one above!</p>';
+        // Update term count
+        if (vocabTermCount) {
+            vocabTermCount.textContent = `${vocabTerms.length} ${vocabTerms.length === 1 ? 'term' : 'terms'}`;
+        }
+        
+        if (vocabTerms.length === 0) {
+            vocabTermsList.innerHTML = '<p class="placeholder" style="grid-column: 1/-1;">No terms yet. Create one using the form above!</p>';
             return;
         }
         
-        termsListContainer.innerHTML = "";
-        currentFolderTerms.forEach(term => {
+        vocabTermsList.innerHTML = "";
+        vocabTerms.forEach(term => {
             const card = document.createElement("div");
-            card.style.cssText = "background: var(--color-bg-light); padding: 15px; border-radius: 8px; border-left: 4px solid var(--color-primary);";
+            card.style.cssText = `
+                background: linear-gradient(135deg, var(--color-bg-light) 0%, var(--color-bg-light) 100%);
+                padding: 16px;
+                border-radius: 8px;
+                border-left: 4px solid var(--color-primary);
+                box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+                transition: all 0.2s;
+            `;
+            card.onmouseover = () => card.style.boxShadow = '0 4px 12px rgba(0,0,0,0.1)';
+            card.onmouseout = () => card.style.boxShadow = '0 1px 3px rgba(0,0,0,0.05)';
             
             card.innerHTML = `
-                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
-                    <h4 style="margin: 0; color: var(--color-primary);">${term.term}</h4>
-                    <div style="display: flex; gap: 5px;">
-                        <button class="edit-term-btn" data-term-id="${term.id}" style="padding: 4px 8px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.85em;">✏️</button>
-                        <button class="delete-term-btn" data-term-id="${term.id}" style="padding: 4px 8px; background: #ef4444; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.85em;">🗑️</button>
+                <div style="display: flex; justify-content: space-between; align-items: start; gap: 8px; margin-bottom: 8px;">
+                    <h4 style="margin: 0; color: var(--color-primary); font-size: 1.05rem;">${term.term}</h4>
+                    <div style="display: flex; gap: 6px;">
+                        <button class="vocab-edit-btn" data-term-id="${term.id}" style="background: var(--color-accent); color: white; border: none; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-size: 0.85rem;">✏️</button>
+                        <button class="vocab-delete-btn" data-term-id="${term.id}" style="background: var(--color-error, #e74c3c); color: white; border: none; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-size: 0.85rem;">🗑️</button>
                     </div>
                 </div>
-                <p style="margin: 5px 0; color: var(--color-text-secondary);"><strong>Explanation:</strong> ${term.explanation || "(no explanation)"}</p>
-                <p style="margin: 5px 0 0 0; color: var(--color-text-secondary);"><strong>Example:</strong> ${term.example || "(no example)"}</p>
+                <div style="margin-bottom: 8px;">
+                    <p style="margin: 0 0 6px 0; font-size: 0.9rem; color: var(--color-text-muted); font-weight: 600;">Definition:</p>
+                    <p style="margin: 0; font-size: 0.9rem; line-height: 1.4;">${term.explanation || 'No definition provided'}</p>
+                </div>
+                <div>
+                    <p style="margin: 0 0 6px 0; font-size: 0.9rem; color: var(--color-text-muted); font-weight: 600;">Example:</p>
+                    <p style="margin: 0; font-size: 0.9rem; font-style: italic; line-height: 1.4; color: var(--color-text-dim);">${term.example || 'No example provided'}</p>
+                </div>
             `;
             
-            termsListContainer.appendChild(card);
+            vocabTermsList.appendChild(card);
         });
         
-        // Add event listeners
-        document.querySelectorAll(".delete-term-btn").forEach(btn => {
-            btn.addEventListener("click", async (e) => {
-                e.preventDefault();
+        // Add event listeners to edit and delete buttons
+        document.querySelectorAll(".vocab-edit-btn").forEach(btn => {
+            btn.addEventListener("click", (e) => {
                 const termId = btn.dataset.termId;
-                if (confirm("Delete this term?")) {
-                    await deleteFolderTerm(termId);
+                const term = vocabTerms.find(t => t.id === termId);
+                if (term) {
+                    vocabTermInput.value = term.term;
+                    vocabExplanationInput.value = term.explanation || "";
+                    vocabExampleInput.value = term.example || "";
+                    vocabAddTermBtn.dataset.editingId = termId;
+                    vocabAddTermBtn.textContent = "✏️ Update Term";
+                    vocabTermInput.focus();
+                    vocabTermInput.scrollIntoView({ behavior: 'smooth' });
                 }
             });
         });
         
-        document.querySelectorAll(".edit-term-btn").forEach(btn => {
-            btn.addEventListener("click", async (e) => {
-                e.preventDefault();
+        document.querySelectorAll(".vocab-delete-btn").forEach(btn => {
+            btn.addEventListener("click", async () => {
                 const termId = btn.dataset.termId;
-                const term = currentFolderTerms.find(t => t.id === termId);
-                if (term) {
-                    termInput.value = term.term;
-                    explanationInput.value = term.explanation || "";
-                    exampleInput.value = term.example || "";
-                    termInput.focus();
-                    // Mark this as edit mode
-                    addTermBtn.dataset.editingId = termId;
-                    addTermBtn.textContent = "✏️ Update Term";
+                if (confirm("Delete this term?")) {
+                    await deleteVocabularyTerm(termId);
                 }
             });
         });
     }
     
-    async function addFolderTerm() {
+    async function generateVocabularyTermDefinition() {
+        let originalText = "🤖 Generate"; // Default in case of error
+        
         try {
-            const term = termInput.value.trim();
-            const explanation = explanationInput.value.trim();
-            const example = exampleInput.value.trim();
+            const term = vocabTermInput.value.trim();
+            
+            if (!term) {
+                alert("Please enter a term first");
+                return;
+            }
+            
+            // Show loading state
+            originalText = vocabGenerateTermBtn.textContent;
+            vocabGenerateTermBtn.textContent = "⏳ Generating...";
+            vocabGenerateTermBtn.disabled = true;
+            
+            const response = await fetch("http://localhost:4000/api/terms/generate-definition", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ term })
+            });
+            
+            if (!response.ok) {
+                const error = await response.json();
+                throw new Error(error.error || "Failed to generate definition");
+            }
+            
+            const data = await response.json();
+            
+            // Populate the fields
+            vocabExplanationInput.value = data.explanation || "";
+            vocabExampleInput.value = data.example || "";
+            
+            // Restore button state
+            vocabGenerateTermBtn.textContent = originalText;
+            vocabGenerateTermBtn.disabled = false;
+            
+            // Focus on the explanation field
+            vocabExplanationInput.focus();
+            
+        } catch (err) {
+            console.error("Error generating definition:", err);
+            alert("Error: " + err.message);
+            vocabGenerateTermBtn.textContent = originalText;
+            vocabGenerateTermBtn.disabled = false;
+        }
+    }
+    
+    async function addVocabularyTerm() {
+        try {
+            const term = vocabTermInput.value.trim();
+            const explanation = vocabExplanationInput.value.trim();
+            const example = vocabExampleInput.value.trim();
             
             if (!term) {
                 alert("Please enter a term name");
                 return;
             }
             
-            if (addTermBtn.dataset.editingId) {
+            if (!vocabModuleId) {
+                alert("Please select a module first");
+                return;
+            }
+            
+            if (vocabAddTermBtn.dataset.editingId) {
                 // Update existing term
-                const termId = addTermBtn.dataset.editingId;
+                const termId = vocabAddTermBtn.dataset.editingId;
                 const res = await fetch(`http://localhost:4000/api/terms/${termId}`, {
                     method: "PUT",
                     headers: { "Content-Type": "application/json" },
@@ -857,11 +1044,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 
                 if (!res.ok) throw new Error("Failed to update term");
                 
-                delete addTermBtn.dataset.editingId;
-                addTermBtn.textContent = "➕ Add Term";
+                delete vocabAddTermBtn.dataset.editingId;
+                vocabAddTermBtn.textContent = "Save Term";
             } else {
                 // Add new term
-                const res = await fetch(`http://localhost:4000/api/terms/folder/${currentFolderId}`, {
+                const res = await fetch(`http://localhost:4000/api/terms/folder/${vocabModuleId}`, {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ term, explanation, example })
@@ -874,31 +1061,37 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             
             // Clear form and reload
-            termInput.value = "";
-            explanationInput.value = "";
-            exampleInput.value = "";
-            await loadTermsForFolder(currentFolderId);
+            vocabTermInput.value = "";
+            vocabExplanationInput.value = "";
+            vocabExampleInput.value = "";
+            await loadVocabularyTerms(vocabModuleId);
         } catch (err) {
             console.error("Error:", err);
             alert("Error: " + err.message);
         }
     }
     
-    async function deleteFolderTerm(termId) {
+    async function deleteVocabularyTerm(termId) {
         try {
             const res = await fetch(`http://localhost:4000/api/terms/${termId}`, { method: "DELETE" });
             if (!res.ok) throw new Error("Failed to delete term");
             
-            await loadTermsForFolder(currentFolderId);
+            if (vocabModuleId) {
+                await loadVocabularyTerms(vocabModuleId);
+            }
         } catch (err) {
             console.error("Error:", err);
             alert("Error: " + err.message);
         }
     }
     
-    // Add event listener for add term button
-    if (addTermBtn) {
-        addTermBtn.addEventListener("click", addFolderTerm);
+    // Add event listeners for vocabulary builder
+    if (vocabGenerateTermBtn) {
+        vocabGenerateTermBtn.addEventListener("click", generateVocabularyTermDefinition);
+    }
+    
+    if (vocabAddTermBtn) {
+        vocabAddTermBtn.addEventListener("click", addVocabularyTerm);
     }
 
     // ===  eIfinder: Navigate to folder ===
@@ -908,8 +1101,7 @@ document.addEventListener("DOMContentLoaded", () => {
         await Promise.all([
             loadModulesInFolder(folderId),
             updateBreadcrumb(folderId),
-            loadFolders(), // Reload to update active state
-            loadTermsForFolder(folderId) // Load terms for this folder
+            loadFolders() // Reload to update active state
         ]);
         updateToolbarButtons();
         updateSelectionInfo();
@@ -986,11 +1178,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // ===  eIfinder: Render file grid ===
     async function renderFileGrid(subfolders, modules) {
-        if (!fileGrid) return;
+        console.log("[GRID] renderFileGrid called, fileGrid:", fileGrid ? "found" : "NOT FOUND", "subfolders:", subfolders.length, "modules:", modules.length);
+        if (!fileGrid) {
+            console.error("[GRID] ERROR: fileGrid element not found!");
+            return;
+        }
         
         fileGrid.innerHTML = "";
         
         if (subfolders.length === 0 && modules.length === 0) {
+            console.log("[GRID] Folder is empty");
             fileGrid.innerHTML = `<div class="eifinder-empty"><div class="eifinder-empty-icon">📁</div><p>This folder is empty</p><small>Upload files or create folders to get started</small></div>`;
             return;
         }
@@ -1131,6 +1328,17 @@ document.addEventListener("DOMContentLoaded", () => {
                     selectedItems = [{ type: "file", id: module.id }];
                     updateToolbarButtons();
                     updateSelectionInfo();
+                    
+                    // Show and load vocabulary section
+                    if (vocabularySection) {
+                        vocabularySection.style.display = "block";
+                        loadVocabularyTerms(module.id);
+                        vocabTermInput.value = ""; // Clear form
+                        vocabExplanationInput.value = "";
+                        vocabExampleInput.value = "";
+                        // Scroll vocabulary section into view
+                        setTimeout(() => vocabularySection.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+                    }
                 });
             }
             
@@ -1141,57 +1349,6 @@ document.addEventListener("DOMContentLoaded", () => {
             
             fileGrid.appendChild(item);
         });
-        
-        // Add "Bad Questions" virtual module if any exist
-        try {
-            const badGradesRes = await fetch("http://localhost:4000/api/bad-grades");
-            const badGradesData = await badGradesRes.json();
-            const allBadQuestions = badGradesData.bad_questions || [];
-            const totalBadCount = allBadQuestions.reduce((sum, item) => sum + (item.questions?.length || 0), 0);
-            
-            if (totalBadCount > 0) {
-                const badQItem = document.createElement("div");
-                badQItem.className = "file-item";
-                badQItem.dataset.moduleId = "bad-questions-virtual";
-                badQItem.dataset.type = "file";
-                
-                const icon = document.createElement("div");
-                icon.className = "file-icon";
-                icon.textContent = "📚";
-                icon.style.cssText = "font-size: 2em; display: flex; align-items: center; justify-content: center;";
-                
-                const name = document.createElement("div");
-                name.className = "file-name";
-                name.textContent = "📚 Bad Questions";
-                
-                const meta = document.createElement("div");
-                meta.className = "file-meta";
-                meta.textContent = `${totalBadCount} to improve`;
-                
-                badQItem.appendChild(icon);
-                badQItem.appendChild(name);
-                badQItem.appendChild(meta);
-                
-                if ("bad-questions-virtual" === selectedModuleId) {
-                    badQItem.classList.add("selected");
-                }
-                
-                badQItem.addEventListener("click", (e) => {
-                    if (examInProgress) return;
-                    
-                    document.querySelectorAll(".file-item").forEach(el => el.classList.remove("selected"));
-                    badQItem.classList.add("selected");
-                    selectedModuleId = "bad-questions-virtual";
-                    selectedItems = [{ type: "file", id: "bad-questions-virtual" }];
-                    updateToolbarButtons();
-                    updateSelectionInfo();
-                });
-                
-                fileGrid.appendChild(badQItem);
-            }
-        } catch (err) {
-            console.error("Error loading bad questions count:", err);
-        }
     }
 
     // ===  eIfinder: Handle file selection (recall mode) ===
@@ -1269,7 +1426,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 for (const file of files) {
                     console.log("Uploading file:", file.name);
                     const formData = new FormData();
-                    formData.append("title", file.name.replace(/\.(ppt|pptx)$/i, ""));
+                    formData.append("title", file.name.replace(/\.(ppt|pptx|doc|docx|pdf|md|markdown|json)$/i, ""));
                     formData.append("file", file);
                     formData.append("folderId", currentFolderId);
                     
@@ -1772,18 +1929,22 @@ document.addEventListener("DOMContentLoaded", () => {
             if (files && files.length > 0) {
                 e.preventDefault();
                 
-                const pptFiles = Array.from(files).filter(f => 
-                    f.name.endsWith(".ppt") || f.name.endsWith(".pptx")
-                );
+                const supportedFiles = Array.from(files).filter(f => {
+                    const ext = f.name.toLowerCase();
+                    return ext.endsWith(".ppt") || ext.endsWith(".pptx") || 
+                           ext.endsWith(".doc") || ext.endsWith(".docx") || 
+                           ext.endsWith(".pdf") || ext.endsWith(".md") || 
+                           ext.endsWith(".markdown") || ext.endsWith(".json");
+                });
                 
-                if (pptFiles.length === 0) {
-                    alert("Please drop PowerPoint files (.ppt or .pptx)");
+                if (supportedFiles.length === 0) {
+                    alert("Please drop supported files (PowerPoint, Word, PDF, Markdown, or JSON)");
                     return;
                 }
                 
                 // Use the file input's change handler logic
                 const dataTransfer = new DataTransfer();
-                pptFiles.forEach(file => dataTransfer.items.add(file));
+                supportedFiles.forEach(file => dataTransfer.items.add(file));
                 fileInput.files = dataTransfer.files;
                 fileInput.dispatchEvent(new Event("change"));
             } else {
@@ -1826,8 +1987,15 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
     
+    console.log("[INIT] Starting module manager initialization...");
+    console.log("[INIT] fileGrid found:", fileGrid ? "yes" : "NO");
+    console.log("[INIT] folderTree found:", folderTree ? "yes" : "NO");
+    console.log("[INIT] eifinderContent found:", eifinderContent ? "yes" : "NO");
+    
     loadFolders();
     navigateToFolder("root");
+    
+    console.log("[INIT] Initialization complete");
     
     // Helper to get modules
     async function getModules() {
@@ -1960,6 +2128,11 @@ document.addEventListener("DOMContentLoaded", () => {
     function renderSingleQuestion(q, index, mode) {
         const block = document.createElement("div");
         block.className = "question-block";
+        
+        // Add special class for bad questions
+        if (q.isBadQuestion) {
+            block.classList.add("bad-question-block");
+        }
 
         const difficultyLabel = q.cognitive_level === "high" ? "High level" : "Low level";
 
@@ -1992,80 +2165,23 @@ document.addEventListener("DOMContentLoaded", () => {
         // Show difficulty only in generate mode (never show topic)
         const difficultyDisplay = mode === "generate" ? `<span class="question-difficulty">${difficultyLabel}</span>` : '';
 
-        // Add "Generate Better Q" button if it's a bad question
-        const regenerateButton = q.isBadQuestion ? `
-            <button class="regenerate-bad-q-btn" data-module-id="${q.module_id}" data-question-index="${q.questionIndex}" style="margin-top: 8px; padding: 6px 12px; background: #10b981; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.9em;">
-                🔄 Generate Better Q
-            </button>
-        ` : '';
+        // Show badge for bad questions
+        const badQuestionBadge = q.isBadQuestion ? `<span class="question-badge bad-question-badge-inline" title="Question you previously got wrong. Answer it correctly now to remove it!">⚠️ Retry Question</span>` : '';
 
         block.innerHTML = `
             <div class="question-header">
                 <span class="question-number">Question ${index}</span>
                 ${difficultyDisplay}
+                ${badQuestionBadge}
             </div>
             <p class="question-text">${q.question}</p>
             ${answerSection}
-            ${regenerateButton}
         `;
 
         examContent.appendChild(block);
-        
-        // Add event listener for regenerate button
-        if (q.isBadQuestion) {
-            const btn = block.querySelector(".regenerate-bad-q-btn");
-            if (btn) {
-                btn.addEventListener("click", async (e) => {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    
-                    btn.disabled = true;
-                    btn.textContent = "🔄 Generating...";
-                    
-                    try {
-                        const response = await fetch(`http://localhost:4000/api/bad-grades/${q.module_id}/regenerate`, {
-                            method: 'POST',
-                            headers: { 'Content-Type': 'application/json' },
-                            body: JSON.stringify({ questionIndex: q.questionIndex })
-                        });
-                        
-                        if (!response.ok) {
-                            const err = await response.json();
-                            throw new Error(err.error || "Failed to regenerate");
-                        }
-                        
-                        const data = await response.json();
-                        if (data.success && data.new_question) {
-                            // Replace the question in the block
-                            const questionTextEl = block.querySelector(".question-text");
-                            if (questionTextEl) {
-                                questionTextEl.textContent = data.new_question.question;
-                            }
-                            btn.textContent = "✓ Regenerated!";
-                            
-                            // Update currentGeneratedQuestions
-                            const qIndex = currentGeneratedQuestions.findIndex(
-                                qn => qn.module_id === q.module_id && qn.questionIndex === q.questionIndex
-                            );
-                            if (qIndex !== -1) {
-                                currentGeneratedQuestions[qIndex] = {
-                                    ...currentGeneratedQuestions[qIndex],
-                                    question: data.new_question.question
-                                };
-                            }
-                        } else {
-                            throw new Error("Invalid response");
-                        }
-                    } catch (err) {
-                        console.error("Error regenerating:", err);
-                        alert("Error: " + err.message);
-                        btn.disabled = false;
-                        btn.textContent = "🔄 Generate Better Q";
-                    }
-                });
-            }
-        }
     }
+
+    // --- Render questions ---
 
     // --- Main: Generate exam on button click ---
     generateBtn.addEventListener("click", async () => {
@@ -2084,6 +2200,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
+            if (mode === "practice-bad-questions" && !selectedBadQuestionsModuleId) {
+                alert("Please select a module with bad questions first!");
+                return;
+            }
+
             submitBtn.disabled = true;
             examContent.innerHTML = `<p class="placeholder">Preparing questions...</p>`;
 
@@ -2093,37 +2214,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             let questions = [];
 
-            if (mode === "generate" && selectedModuleId === "bad-questions-virtual") {
-                // Load bad questions instead of generating
-                const badGradesRes = await fetch("http://localhost:4000/api/bad-grades");
-                const badGradesData = await badGradesRes.json();
-                const allBadQuestions = badGradesData.bad_questions || [];
-                
-                // Flatten all bad questions
-                questions = [];
-                allBadQuestions.forEach(item => {
-                    (item.questions || []).forEach((q, idx) => {
-                        questions.push({
-                            ...q,
-                            module_id: item.module_id,
-                            questionIndex: idx,
-                            isBadQuestion: true
-                        });
-                    });
-                });
-                
-                if (questions.length === 0) {
-                    examContent.innerHTML = `<p class="placeholder">No bad questions to improve. Keep up the good work!</p>`;
-                    submitBtn.disabled = false;
-                    return;
-                }
-                
-                currentGeneratedQuestions = questions;
-                currentModuleInfo = { id: "bad-questions-virtual", title: "📚 Bad Questions" };
-                
-                console.log("Loaded bad questions:", questions.length);
-                
-            } else if (mode === "generate") {
+            if (mode === "generate") {
                 // Call the API to generate questions using OpenAI
                 const response = await fetch("http://localhost:4000/api/questions/generate", {
                     method: "POST",
@@ -2147,11 +2238,44 @@ document.addEventListener("DOMContentLoaded", () => {
                 questions = data.questions || [];
                 console.log("Generated questions:", questions);
                 
+                // Fetch bad questions for this module and merge them in (filtered by question type)
+                try {
+                    const badGradesRes = await fetch(`http://localhost:4000/api/bad-grades/${selectedModuleId}`);
+                    if (badGradesRes.ok) {
+                        const badGradesData = await badGradesRes.json();
+                        const allBadQuestionsForModule = badGradesData.questions || [];
+                        
+                        // Filter bad questions to only show those matching the selected question type
+                        const badQuestionsForModule = allBadQuestionsForModule.filter(q => 
+                            q.question_type === questionType
+                        );
+                        
+                        if (badQuestionsForModule.length > 0) {
+                            console.log(`Found ${badQuestionsForModule.length} ${questionType} bad questions for module ${selectedModuleId}`);
+                            
+                            // Add bad questions to the questions array with markers
+                            badQuestionsForModule.forEach((q, idx) => {
+                                questions.push({
+                                    ...q,
+                                    isBadQuestion: true,
+                                    questionIndex: idx,
+                                    module_id: selectedModuleId
+                                });
+                            });
+                        } else if (allBadQuestionsForModule.length > 0) {
+                            console.log(`No ${questionType} bad questions found, but there are ${allBadQuestionsForModule.length} bad questions of other types`);
+                        }
+                    }
+                } catch (err) {
+                    console.warn("Could not load bad questions for module:", err.message);
+                    // Continue anyway - bad questions are optional
+                }
+                
                 // Store for later saving
                 currentGeneratedQuestions = questions;
                 currentModuleInfo = data.module;
 
-            } else {
+            } else if (mode === "recall") {
                 // Recall mode - use cached questions or load them
                 if (allSavedQuestions.length === 0) {
                     await loadAllSavedQuestions();
@@ -2236,6 +2360,59 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 } else {
                     currentModuleInfo = null;
+                }
+            } else if (mode === "practice-bad-questions") {
+                // Practice bad questions mode - load all bad questions for selected module
+                try {
+                    const badGradesRes = await fetch(`http://localhost:4000/api/bad-grades/${selectedBadQuestionsModuleId}`);
+                    if (!badGradesRes.ok) {
+                        throw new Error("Failed to load bad questions");
+                    }
+
+                    const badGradesData = await badGradesRes.json();
+                    questions = badGradesData.questions || [];
+
+                    if (questions.length === 0) {
+                        examContent.innerHTML = `
+                            <p class="placeholder">
+                                No bad questions found for this module. Great job!
+                            </p>
+                        `;
+                        return;
+                    }
+
+                    // Mark all questions as bad questions for grading purposes
+                    questions = questions.map((q, idx) => ({
+                        ...q,
+                        isBadQuestion: true,
+                        questionIndex: idx,
+                        module_id: selectedBadQuestionsModuleId
+                    }));
+
+                    // Shuffle the questions
+                    questions = shuffle(questions);
+
+                    // Store for submission
+                    currentGeneratedQuestions = questions;
+
+                    // Set module info
+                    const module = savedModules.find(m => m.id === selectedBadQuestionsModuleId);
+                    currentModuleInfo = module ? {
+                        id: module.id,
+                        title: module.title
+                    } : {
+                        id: selectedBadQuestionsModuleId,
+                        title: "Bad Questions Practice"
+                    };
+
+                } catch (err) {
+                    console.error("Error loading bad questions:", err);
+                    examContent.innerHTML = `
+                        <p class="placeholder" style="color: var(--color-error);">
+                            Error loading bad questions. Please try again.
+                        </p>
+                    `;
+                    return;
                 }
             }
 
@@ -2651,8 +2828,44 @@ document.addEventListener("DOMContentLoaded", () => {
                 questions: submissionQuestions
             };
             
+            // Check for bad questions that scored 70%+ and auto-remove them
+            const fixedBadQuestions = [];
+            for (let i = 0; i < currentGeneratedQuestions.length; i++) {
+                const q = currentGeneratedQuestions[i];
+                const result = data.results[i];
+                
+                if (q.isBadQuestion && result.score >= 70) {
+                    fixedBadQuestions.push({
+                        moduleId: q.module_id,
+                        questionIndex: q.questionIndex,
+                        questionText: q.question
+                    });
+                    
+                    // Delete the bad question from the backend
+                    try {
+                        const deleteResponse = await fetch(
+                            `http://localhost:4000/api/bad-grades/${q.module_id}/${q.questionIndex}`,
+                            { method: 'DELETE' }
+                        );
+                        
+                        if (deleteResponse.ok) {
+                            console.log(`[AUTO-REMOVE] Bad question fixed and removed: ${q.module_id}/${q.questionIndex}`);
+                        } else {
+                            console.warn(`[AUTO-REMOVE] Failed to remove bad question: ${q.module_id}/${q.questionIndex}`);
+                        }
+                    } catch (err) {
+                        console.error(`[AUTO-REMOVE] Error deleting bad question:`, err);
+                    }
+                }
+            }
+            
+            // Store fixed bad questions for display
+            if (fixedBadQuestions.length > 0) {
+                data.fixedBadQuestions = fixedBadQuestions;
+            }
+            
             // Display results
-            displayResults(data.results, data.summary);
+            displayResults(data.results, data.summary, fixedBadQuestions);
 
         } catch (err) {
             console.error("Error submitting answers:", err);
@@ -2662,11 +2875,23 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    function displayResults(results, summary) {
+    function displayResults(results, summary, fixedBadQuestions = []) {
         console.log("displayResults function called with", results.length, "results");
         try {
+            // Show celebration message if bad questions were fixed
+            let celebrationHTML = '';
+            if (fixedBadQuestions && fixedBadQuestions.length > 0) {
+                celebrationHTML = `
+                    <div class="celebration-banner" style="background: #10b981; color: white; padding: 15px; border-radius: 8px; margin-bottom: 20px; text-align: center; font-size: 1.1em; font-weight: bold;">
+                        🎉 Excellent! You fixed ${fixedBadQuestions.length} previous${fixedBadQuestions.length === 1 ? '' : 's'} problem question${fixedBadQuestions.length === 1 ? '' : 's'} by scoring 70% or more!
+                        ${fixedBadQuestions.map(q => `<div style="font-size: 0.9em; margin-top: 8px; font-weight: normal;">✓ "${q.questionText.substring(0, 60)}..."</div>`).join('')}
+                    </div>
+                `;
+            }
+            
             let resultHTML = `
             <div class="results-container">
+                ${celebrationHTML}
                 <h2>Submission Results</h2>
                 
                 <div class="results-summary">
@@ -3211,12 +3436,35 @@ document.addEventListener("DOMContentLoaded", () => {
             html += `<h3 class="terms-date-header">${date}</h3>`;
             
             termsByDate[date].forEach(term => {
-                html += `<div class="term-display-item">`;
-                html += `<div class="term-display-text">${term.term}</div>`;
-                if (term.context) {
-                    html += `<div class="term-display-context">"${term.context}"</div>`;
+                html += `<div class="term-card" style="padding: 16px; margin-bottom: 16px; background: var(--color-bg-light); border-radius: 8px; border-left: 4px solid var(--color-primary); box-shadow: 0 1px 3px rgba(0,0,0,0.05);">`;
+                
+                // Display term as title
+                html += `<div style="font-weight: 600; color: var(--color-primary); margin-bottom: 12px; font-size: 1.1rem;">${term.term}</div>`;
+                
+                // Display explanation
+                if (term.explanation) {
+                    html += `<div style="margin-bottom: 12px; color: var(--color-text-dark); line-height: 1.6;">`;
+                    html += `<strong style="color: var(--color-text-muted); font-size: 0.9rem;">Definition/Explanation:</strong>`;
+                    html += `<div style="margin-top: 4px; padding: 8px; background: white; border-radius: 4px; border-left: 2px solid var(--color-accent);">${term.explanation}</div>`;
+                    html += `</div>`;
                 }
-                html += `<button type="button" class="term-delete-btn" data-term-id="${term.id}">Delete</button>`;
+                
+                // Display example
+                if (term.example) {
+                    html += `<div style="margin-bottom: 12px; color: var(--color-text-dark); line-height: 1.6;">`;
+                    html += `<strong style="color: var(--color-text-muted); font-size: 0.9rem;">Example:</strong>`;
+                    html += `<div style="margin-top: 4px; padding: 8px; background: white; border-radius: 4px; border-left: 2px solid var(--color-accent);">${term.example}</div>`;
+                    html += `</div>`;
+                }
+                
+                // Display context if it exists (from old terms)
+                if (term.context && !term.explanation) {
+                    html += `<div style="margin-bottom: 12px; color: var(--color-text-dark); font-size: 0.95rem; font-style: italic; padding: 8px; background: white; border-radius: 4px; border-left: 2px solid var(--color-accent);">"${term.context}"</div>`;
+                }
+                
+                // Delete button
+                html += `<button type="button" class="term-delete-btn" data-term-id="${term.id}" style="padding: 6px 12px; background: var(--color-error, #d32f2f); color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.9rem;">Delete</button>`;
+                
                 html += `</div>`;
             });
             

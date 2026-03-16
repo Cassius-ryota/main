@@ -1,0 +1,364 @@
+{
+  "submitted_at": "2026-03-06T20:42:17.474Z",
+  "module_ids": [
+    "mod_1772543220794"
+  ],
+  "total_questions": 14,
+  "mcq_count": 0,
+  "open_count": 14,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 75,
+  "overall_score": 75,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de basisbeginselen van de Belgische Grondwet?",
+      "type": "open",
+      "userAnswer": "Democratie, rechtsstaat, scheiding der machten en federale structuur.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies key principles of the Belgian Constitution, including democracy, the rule of law, the separation of powers, and the federal structure. However, you could have also mentioned other important principles such as the protection of fundamental rights and the principle of equality, which are also foundational to the Constitution.",
+      "key_points_covered": [
+        "Democratie",
+        "Rechtsstaat",
+        "Scheiding der machten",
+        "Federale structuur"
+      ],
+      "key_points_missed": [
+        "Bescherming van fundamentele rechten",
+        "Gelijkheid"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Noem de drie fases die betrokken zijn bij de wijziging van de Grondwet volgens artikel 195 G.W.",
+      "type": "open",
+      "userAnswer": "Verklaring tot herziening, ontbinding van het parlement en daarna herziening met bijzondere meerderheid.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the three phases involved in the amendment of the Constitution according to Article 195 of the Belgian Constitution. However, it would have been beneficial to clarify that the 'herziening' phase requires a special majority in both chambers of Parliament, which is a crucial detail.",
+      "key_points_covered": [
+        "Verklaring tot herziening",
+        "Ontbinding van het parlement",
+        "Herziening met bijzondere meerderheid"
+      ],
+      "key_points_missed": [
+        "Specificity about the requirement for a special majority in the herziening phase"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de rol van de Koning in het Belgische parlementaire-monarchie systeem?",
+      "type": "open",
+      "userAnswer": "De Koning heeft een ceremoniële rol en ondertekent wetten.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the King has a ceremonial role and that he signs laws, which is an important aspect of his function in the Belgian parliamentary monarchy. However, you could have expanded on other responsibilities, such as the King's role in the formation of the government and his duty to represent the unity of the nation.",
+      "key_points_covered": [
+        "Ceremonial role of the King",
+        "Signing of laws"
+      ],
+      "key_points_missed": [
+        "Role in government formation",
+        "Representation of national unity",
+        "Constitutional responsibilities outlined in the Belgian Constitution"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de scheiding der machten in volgens de Belgische Grondwet?",
+      "type": "open",
+      "userAnswer": "Dat wetgevende, uitvoerende en rechterlijke macht gescheiden zijn.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the three branches of government: the legislative, executive, and judicial powers. However, it would have been beneficial to mention the principle of checks and balances that ensures these powers operate independently while also overseeing each other, as outlined in the Belgian Constitution.",
+      "key_points_covered": [
+        "Wetgevende macht",
+        "Uitvoerende macht",
+        "Rechterlijke macht"
+      ],
+      "key_points_missed": [
+        "Principe van checks and balances",
+        "De rol van de scheiding der machten in de democratie"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is de betekenis van de term 'pacificatiedemocratie' in de Belgische context?",
+      "type": "open",
+      "userAnswer": "Een systeem waarbij verschillende groepen samenwerken om conflicten te vermijden.",
+      "score": 70,
+      "feedback": "Your answer captures the essence of 'pacificatiedemocratie' by mentioning the collaboration of different groups to avoid conflicts, which is a key aspect of this concept. However, you could enhance your response by including specific references to the Belgian context, such as the role of linguistic communities and the importance of consensus in governance.",
+      "key_points_covered": [
+        "Collaboration of different groups",
+        "Avoidance of conflicts"
+      ],
+      "key_points_missed": [
+        "Specific reference to Belgian context",
+        "Importance of linguistic communities",
+        "Consensus-based decision-making"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat zijn de vier 'kardinale vrijheden' volgens de liberale grondrechtencatalogus?",
+      "type": "open",
+      "userAnswer": "Vrijheid van meningsuiting, vrijheid van religie, vrijheid van vereniging en vrijheid van onderwijs.",
+      "score": 50,
+      "feedback": "The student correctly identified some fundamental freedoms, but they did not list the four cardinal freedoms as defined in the context of Belgian law. The correct freedoms should include the freedom of movement, freedom to provide services, freedom of establishment, and freedom of goods, which are essential in the context of the internal market.",
+      "key_points_covered": [
+        "Vrijheid van meningsuiting",
+        "Vrijheid van religie",
+        "Vrijheid van vereniging",
+        "Vrijheid van onderwijs"
+      ],
+      "key_points_missed": [
+        "Vrijheid van verkeer",
+        "Vrijheid van diensten",
+        "Vrijheid van vestiging",
+        "Vrijheid van goederen"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Leg uit wat artikel 21 van de Belgische Grondwet betreft de scheiding van kerk en staat inhoudt.",
+      "type": "open",
+      "userAnswer": "Dat de staat en religieuze instellingen gescheiden zijn.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies the fundamental concept of the separation between the state and religious institutions as stated in Article 21 of the Belgian Constitution. However, it would have been beneficial to elaborate on the implications of this separation, such as the neutrality of the state in religious matters and the protection of freedom of religion.",
+      "key_points_covered": [
+        "Separation of state and religious institutions"
+      ],
+      "key_points_missed": [
+        "Implications of state neutrality in religious matters",
+        "Protection of freedom of religion"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat wordt verstaan onder de term 'federale staat' in de Belgische context?",
+      "type": "open",
+      "userAnswer": "Een staat waarin bevoegdheden verdeeld zijn tussen federale overheid en deelstaten.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies that a federale staat involves the distribution of powers between the federal government and the regions (deelstaten). However, it could have been enhanced by mentioning the specific constitutional framework that supports this division of powers, such as the Belgian Constitution (Grondwet) and the roles of the different levels of government.",
+      "key_points_covered": [
+        "Bevoegdheden verdeeld tussen federale overheid en deelstaten"
+      ],
+      "key_points_missed": [
+        "Verwijzing naar de Belgische Grondwet",
+        "Specifieke rol van de deelstaten en federale overheid",
+        "Het principe van autonomie van deelstaten"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Welke rol speelt de Raad van State in het Belgische rechtssysteem?",
+      "type": "open",
+      "userAnswer": "Hij geeft advies over wetten en kan administratieve beslissingen vernietigen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two key functions of the Raad van State: providing advice on laws and the ability to annul administrative decisions. However, it would have been beneficial to mention its role in reviewing the legality of administrative acts and its function as a court of law in disputes involving public authorities.",
+      "key_points_covered": [
+        "Gives advice on laws",
+        "Can annul administrative decisions"
+      ],
+      "key_points_missed": [
+        "Reviews legality of administrative acts",
+        "Acts as a court in disputes involving public authorities"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat zijn de belangrijkste bronnen van het grondwettelijk recht in België?",
+      "type": "open",
+      "userAnswer": "De Grondwet, wetten en rechtspraak.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the Constitution (De Grondwet) as a primary source of constitutional law in Belgium. However, while you mentioned 'wetten' (laws) and 'rechtspraak' (jurisprudence), it would have been beneficial to specify other sources such as international treaties and legal principles derived from the European Convention on Human Rights, which also play a significant role in Belgian constitutional law.",
+      "key_points_covered": [
+        "De Grondwet",
+        "wetten",
+        "rechtspraak"
+      ],
+      "key_points_missed": [
+        "internationale verdragen",
+        "jurisprudentie van het Grondwettelijk Hof",
+        "principes van het Europees Verdrag voor de Rechten van de Mens"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Noem twee belangrijke historische scharniermomenten in de Belgische Revolutie.",
+      "type": "open",
+      "userAnswer": "De opstand in Brussel en de onafhankelijkheidsverklaring.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two significant events during the Belgian Revolution: the uprising in Brussels and the declaration of independence. However, providing more context or additional details about these events would strengthen your response and demonstrate a deeper understanding of their historical significance.",
+      "key_points_covered": [
+        "De opstand in Brussel",
+        "De onafhankelijkheidsverklaring"
+      ],
+      "key_points_missed": [
+        "De rol van de Nationale Congres",
+        "De invloed van de Franse Revolutie"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is de betekenis van 'soevereiniteit' volgens de Belgische Grondwet?",
+      "type": "open",
+      "userAnswer": "Dat de hoogste macht bij de staat of het volk ligt.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that sovereignty lies with the state or the people, which is a fundamental aspect of Belgian constitutional law. However, it would have been beneficial to mention that sovereignty is defined in Article 2 of the Belgian Constitution, which emphasizes that all powers emanate from the people. Overall, you captured the main idea well.",
+      "key_points_covered": [
+        "Sovereignty lies with the state or the people"
+      ],
+      "key_points_missed": [
+        "Reference to Article 2 of the Belgian Constitution",
+        "The concept of popular sovereignty as a legal principle"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt het begrip 'wetsbegrip' in de Belgische Grondwet in?",
+      "type": "open",
+      "userAnswer": "Dat een wet een beslissing is van het parlement die bindend is.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a law ('wet') is a binding decision made by the parliament, which is a fundamental aspect of the concept of 'wetsbegrip'. However, it would have been beneficial to elaborate on the nature of the law in relation to the Constitution and its hierarchical position within the legal system. Overall, a good start!",
+      "key_points_covered": [
+        "A law is a decision of the parliament",
+        "A law is binding"
+      ],
+      "key_points_missed": [
+        "The relationship of laws to the Constitution",
+        "The definition of 'wetsbegrip' in a broader legal context",
+        "The concept of legislative authority and its implications"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Leg uit wat 'gewone' en 'bijzondere' meerderheidswetten zijn in de Belgische Grondwet.",
+      "type": "open",
+      "userAnswer": "Gewone wetten hebben een gewone meerderheid, bijzondere wetten vereisen een speciale meerderheid en extra voorwaarden.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the distinction between 'gewone' and 'bijzondere' wetten by mentioning the type of majority required for each. However, it would be beneficial to elaborate on the specific conditions or examples of 'bijzondere wetten' as outlined in the Belgian Constitution, such as the requirement for a two-thirds majority in certain cases. Overall, you captured the main idea well.",
+      "key_points_covered": [
+        "Gewone wetten vereisen een gewone meerderheid",
+        "Bijzondere wetten vereisen een speciale meerderheid"
+      ],
+      "key_points_missed": [
+        "Specifieke voorbeelden van bijzondere wetten",
+        "Extra voorwaarden voor bijzondere wetten volgens de Belgische Grondwet"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de basisbeginselen van de Belgische Grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem de drie fases die betrokken zijn bij de wijziging van de Grondwet volgens artikel 195 G.W.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de Koning in het Belgische parlementaire-monarchie systeem?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de scheiding der machten in volgens de Belgische Grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van de term 'pacificatiedemocratie' in de Belgische context?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de vier 'kardinale vrijheden' volgens de liberale grondrechtencatalogus?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 50,
+      "correct": false
+    },
+    {
+      "question": "Leg uit wat artikel 21 van de Belgische Grondwet betreft de scheiding van kerk en staat inhoudt.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt verstaan onder de term 'federale staat' in de Belgische context?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de Raad van State in het Belgische rechtssysteem?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de belangrijkste bronnen van het grondwettelijk recht in België?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem twee belangrijke historische scharniermomenten in de Belgische Revolutie.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'soevereiniteit' volgens de Belgische Grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het begrip 'wetsbegrip' in de Belgische Grondwet in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Leg uit wat 'gewone' en 'bijzondere' meerderheidswetten zijn in de Belgische Grondwet.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543220794",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

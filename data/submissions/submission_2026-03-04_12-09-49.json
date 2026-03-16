@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-04T12:09:49.829Z",
+  "module_ids": [
+    "mod_1772624419074"
+  ],
+  "total_questions": 15,
+  "mcq_count": 15,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 67,
+  "open_avg_score": null,
+  "overall_score": 67,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wie is de auteur van 'Totalité et infini'?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Emmanuel Levinas",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "Michel Foucault"
+      ],
+      "userAnswerText": "Emmanuel Levinas",
+      "correctAnswerText": "Emmanuel Levinas",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is een centraal thema in de werken van Levinas?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De individualiteit",
+        "De totaliteit",
+        "De ethiek",
+        "De metafysica"
+      ],
+      "userAnswerText": "De ethiek",
+      "correctAnswerText": "De ethiek",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat betekent 'il-y-a' in de context van Levinas?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "D",
+      "options": [
+        "Het zijn van de ander",
+        "De ervaring van het niets",
+        "De essentie van het zelf",
+        "De materialiteit van het bestaan"
+      ],
+      "userAnswerText": "De materialiteit van het bestaan",
+      "correctAnswerText": "De materialiteit van het bestaan",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke twee steden worden vergeleken in Levinas' kritiek op de Westerse filosofie?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Jeruzalem en Athene",
+        "Rome en Parijs",
+        "Brussel en Antwerpen",
+        "Londen en New York"
+      ],
+      "userAnswerText": "Jeruzalem en Athene",
+      "correctAnswerText": "Jeruzalem en Athene",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat opent de 'epifanie van het gelaat' volgens Levinas?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "De totaliteit van het zelf",
+        "De mensheid",
+        "De materiële wereld",
+        "De filosofische discussie"
+      ],
+      "userAnswerText": "De filosofische discussie",
+      "correctAnswerText": "De mensheid",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is volgens Levinas een belangrijk aspect van de ander?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De zelfbevestiging",
+        "De rationele discussie",
+        "De ethische verantwoordelijkheid",
+        "De materiële rijkdom"
+      ],
+      "userAnswerText": "De ethische verantwoordelijkheid",
+      "correctAnswerText": "De ethische verantwoordelijkheid",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de betekenis van 'Zelfbevestiging' in de context van Levinas?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het bevestigen van de eigen identiteit",
+        "De erkenning van de ander",
+        "De ervaring van de gemeenschap",
+        "Het streven naar geluk"
+      ],
+      "userAnswerText": "Het bevestigen van de eigen identiteit",
+      "correctAnswerText": "Het bevestigen van de eigen identiteit",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "In welke werken van Levinas komt het idee van de ethiek naar voren?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "La Nausée",
+        "De Buitenzijde",
+        "Totalité et infini",
+        "Le Deuxième Sexe"
+      ],
+      "userAnswerText": "Totalité et infini",
+      "correctAnswerText": "Totalité et infini",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is het universele karakter van het gelaat volgens Levinas?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Het is uniek voor elke persoon",
+        "Het is een ethisch imperatief",
+        "Het vertegenwoordigt de gemeenschap",
+        "Het is een esthetisch fenomeen"
+      ],
+      "userAnswerText": "Het vertegenwoordigt de gemeenschap",
+      "correctAnswerText": "Het is een ethisch imperatief",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat betekent 'het gelaat als ethisch imperatief'?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "Het gelaat vraagt om erkenning",
+        "Het gelaat is subjectief",
+        "Het gelaat is irrelevant",
+        "Het gelaat is slechts een uiterlijk"
+      ],
+      "userAnswerText": "Het gelaat is slechts een uiterlijk",
+      "correctAnswerText": "Het gelaat vraagt om erkenning",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is de functie van de ander in Levinas' filosofie?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De ander is een obstakel",
+        "De ander is een bron van kennis",
+        "De ander is een morele verplichting",
+        "De ander is een concurrent"
+      ],
+      "userAnswerText": "De ander is een morele verplichting",
+      "correctAnswerText": "De ander is een morele verplichting",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Hoe ziet Levinas de relatie tussen de zelf en de ander?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Als competitief",
+        "Als complementair",
+        "Als irrelevant",
+        "Als eenzijdig"
+      ],
+      "userAnswerText": "Als complementair",
+      "correctAnswerText": "Als complementair",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt het concept 'kennis' in bij Levinas?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Het is de basis van ethiek",
+        "Het is subjectief en tijdelijk",
+        "Het is absoluut en onveranderlijk",
+        "Het is irrelevant voor de ander"
+      ],
+      "userAnswerText": "Het is absoluut en onveranderlijk",
+      "correctAnswerText": "Het is subjectief en tijdelijk",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is de betekenis van 'de intimiteit ontsloten' in Levinas' denken?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het begrijpen van de ander",
+        "Het delen van ervaringen",
+        "Het verbergen van emoties",
+        "Het vermijden van conflicten"
+      ],
+      "userAnswerText": "Het begrijpen van de ander",
+      "correctAnswerText": "Het begrijpen van de ander",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Welke van de volgende elementen is GEEN focus in Levinas' werk?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "Moraal",
+        "Wetenschap",
+        "Ethiek",
+        "Relaties"
+      ],
+      "userAnswerText": "Relaties",
+      "correctAnswerText": "Wetenschap",
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wie is de auteur van 'Totalité et infini'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een centraal thema in de werken van Levinas?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent 'il-y-a' in de context van Levinas?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke twee steden worden vergeleken in Levinas' kritiek op de Westerse filosofie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat opent de 'epifanie van het gelaat' volgens Levinas?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is volgens Levinas een belangrijk aspect van de ander?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'Zelfbevestiging' in de context van Levinas?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "In welke werken van Levinas komt het idee van de ethiek naar voren?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het universele karakter van het gelaat volgens Levinas?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat betekent 'het gelaat als ethisch imperatief'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de functie van de ander in Levinas' filosofie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe ziet Levinas de relatie tussen de zelf en de ander?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het concept 'kennis' in bij Levinas?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de betekenis van 'de intimiteit ontsloten' in Levinas' denken?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende elementen is GEEN focus in Levinas' werk?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 0,
+      "correct": false
+    }
+  ],
+  "bad_questions_count": 5
+}

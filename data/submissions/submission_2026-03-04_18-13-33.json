@@ -1,0 +1,258 @@
+{
+  "submitted_at": "2026-03-04T18:13:33.922Z",
+  "module_ids": [
+    "mod_1772643453727"
+  ],
+  "total_questions": 10,
+  "mcq_count": 10,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 90,
+  "open_avg_score": null,
+  "overall_score": 90,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is het principe van wilsautonomie binnen het contractenrecht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De vrijheid om contracten te sluiten zonder enige beperking.",
+        "De vrijheid om de inhoud van een contract te bepalen binnen wettelijke grenzen.",
+        "De verplichting om alle contracten schriftelijk vast te leggen.",
+        "De mogelijkheid om een contract te ontbinden zonder redenen."
+      ],
+      "userAnswerText": "De vrijheid om de inhoud van een contract te bepalen binnen wettelijke grenzen.",
+      "correctAnswerText": "De vrijheid om de inhoud van een contract te bepalen binnen wettelijke grenzen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat bepaalt artikel 1134, lid 1 van het Burgerlijk Wetboek (BW)?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Een geldig contract is bindend voor de partijen.",
+        "Contracten moeten altijd schriftelijk zijn.",
+        "De rechter kan contracten eenzijdig wijzigen.",
+        "Partijen kunnen zich onttrekken aan hun contract."
+      ],
+      "userAnswerText": "Een geldig contract is bindend voor de partijen.",
+      "correctAnswerText": "Een geldig contract is bindend voor de partijen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de rol van de staat in het kader van wilsautonomie?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "De staat moet alle contracten goedkeuren.",
+        "De staat speelt een zeer beperkte rol.",
+        "De staat moet alle contracten schriftelijk vastleggen.",
+        "De staat is verantwoordelijk voor het handhaven van contracten."
+      ],
+      "userAnswerText": "De staat is verantwoordelijk voor het handhaven van contracten.",
+      "correctAnswerText": "De staat speelt een zeer beperkte rol.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de term 'consensualisme' in het contractenrecht in?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Contracten moeten altijd in een bepaalde vorm zijn.",
+        "Contracten komen tot stand door de loutere wilsovereenstemming.",
+        "Contracten zijn alleen geldig als ze geregistreerd zijn.",
+        "Contracten vereisen altijd een getuige."
+      ],
+      "userAnswerText": "Contracten komen tot stand door de loutere wilsovereenstemming.",
+      "correctAnswerText": "Contracten komen tot stand door de loutere wilsovereenstemming.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is de bedoeling van het verbod op schending van openbare orde in contracten?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Om de partijen te beschermen tegen elkaar.",
+        "Om de belangen van de samenleving te beschermen.",
+        "Om contracten altijd schriftelijk te maken.",
+        "Om de contractvrijheid te beperken."
+      ],
+      "userAnswerText": "Om de belangen van de samenleving te beschermen.",
+      "correctAnswerText": "Om de belangen van de samenleving te beschermen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is de voornaamste functie van de rechter bij contracten?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De rechter kan contracten annuleren zonder reden.",
+        "De rechter moet contracten handhaven zoals ze zijn.",
+        "De rechter kan de uitvoering van contracten matigen en aanvullen.",
+        "De rechter is verantwoordelijk voor het opstellen van contracten."
+      ],
+      "userAnswerText": "De rechter kan de uitvoering van contracten matigen en aanvullen.",
+      "correctAnswerText": "De rechter kan de uitvoering van contracten matigen en aanvullen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is het doel van de bescherming van de zwakkere partij in contracten?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Om de zwakkere partij te verplichten tot contracteren.",
+        "Om de zwakkere partij te beschermen tegen misbruik en onredelijke voorwaarden.",
+        "Om te zorgen dat alle contracten schriftelijk zijn.",
+        "Om de sterke partij te bevoordelen."
+      ],
+      "userAnswerText": "Om de zwakkere partij te beschermen tegen misbruik en onredelijke voorwaarden.",
+      "correctAnswerText": "Om de zwakkere partij te beschermen tegen misbruik en onredelijke voorwaarden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat houdt 'misbruik van omstandigheden' in volgens artikel 5.37 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het is de situatie waarin een partij zijn rechten niet uitoefent.",
+        "Het is een kennelijk onevenwicht tussen prestaties door misbruik van omstandigheden.",
+        "Het is de verplichting om alle contracten schriftelijk vast te leggen.",
+        "Het is het recht om een contract te ontbinden zonder reden."
+      ],
+      "userAnswerText": "Het is een kennelijk onevenwicht tussen prestaties door misbruik van omstandigheden.",
+      "correctAnswerText": "Het is een kennelijk onevenwicht tussen prestaties door misbruik van omstandigheden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de sanctie voor het misbruik van recht volgens het Burgerlijk Wetboek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het recht kan volledig vervallen.",
+        "De rechter kan de uitoefening van het recht matigen.",
+        "De partijen moeten opnieuw onderhandelen.",
+        "Er is geen sanctie voor misbruik van recht."
+      ],
+      "userAnswerText": "De rechter kan de uitoefening van het recht matigen.",
+      "correctAnswerText": "De rechter kan de uitoefening van het recht matigen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is de betekenis van de term 'dwingend recht' in het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het zijn regels die partijen vrij kunnen negeren.",
+        "Het zijn regels die bedoeld zijn ter bescherming van de zwakkere partij.",
+        "Het zijn regels die alleen gelden voor consumenten.",
+        "Het zijn regels die alleen betrekking hebben op schriftelijke contracten."
+      ],
+      "userAnswerText": "Het zijn regels die bedoeld zijn ter bescherming van de zwakkere partij.",
+      "correctAnswerText": "Het zijn regels die bedoeld zijn ter bescherming van de zwakkere partij.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is het principe van wilsautonomie binnen het contractenrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat bepaalt artikel 1134, lid 1 van het Burgerlijk Wetboek (BW)?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de staat in het kader van wilsautonomie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt de term 'consensualisme' in het contractenrecht in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de bedoeling van het verbod op schending van openbare orde in contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de voornaamste functie van de rechter bij contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van de bescherming van de zwakkere partij in contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt 'misbruik van omstandigheden' in volgens artikel 5.37 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de sanctie voor het misbruik van recht volgens het Burgerlijk Wetboek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van de term 'dwingend recht' in het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-08T12:53:25.087Z",
+  "module_ids": [
+    "mod_1772643465208"
+  ],
+  "total_questions": 15,
+  "mcq_count": 15,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 80,
+  "open_avg_score": null,
+  "overall_score": 80,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de vier geldigheidsvereisten voor de totstandkoming van een contract volgens artikel 5.27 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Vrije en bewuste toestemming, bekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+        "Vrije toestemming, bekwaamheid, onbepaald voorwerp, ongeoorloofde oorzaak",
+        "Vrije toestemming, onbekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+        "Bevoegdheid, onbewuste toestemming, bepaalbaar voorwerp, onrechtmatige oorzaak"
+      ],
+      "userAnswerText": "Vrije en bewuste toestemming, bekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+      "correctAnswerText": "Vrije en bewuste toestemming, bekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welke van de volgende elementen is geen geldigheidsvereiste volgens artikel 5.27 BW?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "D",
+      "options": [
+        "Vrije toestemming van partijen",
+        "Handelingsbekwaamheid",
+        "Een geoorloofde oorzaak",
+        "Een schriftelijke overeenkomst"
+      ],
+      "userAnswerText": "Een geoorloofde oorzaak",
+      "correctAnswerText": "Een schriftelijke overeenkomst",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de rol van wilsovereenstemming volgens artikel 5.28 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het contract komt alleen tot stand door een schriftelijke overeenkomst",
+        "Het contract komt tot stand door de loutere wilsovereenstemming van de partijen",
+        "Het contract kan enkel tot stand komen door een notariële akte",
+        "Het contract vereist een goedkeuring van een derde partij"
+      ],
+      "userAnswerText": "Het contract komt tot stand door de loutere wilsovereenstemming van de partijen",
+      "correctAnswerText": "Het contract komt tot stand door de loutere wilsovereenstemming van de partijen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke van de volgende is een wilsgebrek volgens artikel 5.33 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Verkeerde voorstelling van zaken",
+        "Onbekwaamheid van een partij",
+        "Een niet schriftelijk contract",
+        "Een niet-geoorloofde oorzaak"
+      ],
+      "userAnswerText": "Verkeerde voorstelling van zaken",
+      "correctAnswerText": "Verkeerde voorstelling van zaken",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is een van de voorwaarden voor dwaling volgens artikel 5.34 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De vergissing moet verschoonbaar zijn",
+        "De vergissing moet opzettelijk zijn",
+        "De vergissing moet betrekking hebben op de tegenpartij",
+        "De vergissing moet worden vastgelegd in een contract"
+      ],
+      "userAnswerText": "De vergissing moet verschoonbaar zijn",
+      "correctAnswerText": "De vergissing moet verschoonbaar zijn",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat zijn de gevolgen van bedrog volgens artikel 5.35 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "Relatieve nietigheid en schadeherstel",
+        "Absolute nietigheid zonder verdere gevolgen",
+        "Alleen schadeherstel zonder nietigheid",
+        "Geen gevolgen indien de wederpartij onbekend is"
+      ],
+      "userAnswerText": "Absolute nietigheid zonder verdere gevolgen",
+      "correctAnswerText": "Relatieve nietigheid en schadeherstel",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat houdt geweld in volgens artikel 5.36 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Onrechtmatige dwang waarbij vrees voor aanzienlijke aantasting ontstaat",
+        "Fysieke bedreigingen zonder contractuele gevolgen",
+        "Morele druk die niet leidt tot contractvorming",
+        "Eenzijdige handelingen van de andere partij"
+      ],
+      "userAnswerText": "Onrechtmatige dwang waarbij vrees voor aanzienlijke aantasting ontstaat",
+      "correctAnswerText": "Onrechtmatige dwang waarbij vrees voor aanzienlijke aantasting ontstaat",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat wordt bedoeld met misbruik van omstandigheden volgens artikel 5.37 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Misbruik maken van de zwakke positie van een partij",
+        "Dwang uitoefenen zonder contractuele basis",
+        "Eenzijdige wijziging van contractvoorwaarden",
+        "Onbekwaamheid van een partij bij contractsluiting"
+      ],
+      "userAnswerText": "Misbruik maken van de zwakke positie van een partij",
+      "correctAnswerText": "Misbruik maken van de zwakke positie van een partij",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Welke sanctie is van toepassing bij een wilsgebrek volgens artikel 5.33 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Absolute nietigheid van het contract",
+        "Relatieve nietigheid en schadeherstel",
+        "Geen sanctie mogelijk",
+        "Automatische goedkeuring van het contract"
+      ],
+      "userAnswerText": "Relatieve nietigheid en schadeherstel",
+      "correctAnswerText": "Relatieve nietigheid en schadeherstel",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wanneer worden de geldigheidsvereisten beoordeeld volgens artikel 5.27 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Op het moment van de contractsluiting",
+        "Bij de uitvoering van het contract",
+        "Tijdens de onderhandelingen",
+        "Bij de beëindiging van het contract"
+      ],
+      "userAnswerText": "Op het moment van de contractsluiting",
+      "correctAnswerText": "Op het moment van de contractsluiting",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is een kenmerk van wilsovereenstemming volgens artikel 5.28 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Minimaal twee partijen moeten toestemming geven",
+        "De overeenkomst moet schriftelijk zijn",
+        "De overeenkomst moet door een notaris worden goedgekeurd",
+        "Er moet een derde partij zijn"
+      ],
+      "userAnswerText": "Minimaal twee partijen moeten toestemming geven",
+      "correctAnswerText": "Minimaal twee partijen moeten toestemming geven",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat houdt de term 'kennisgeving' in volgens artikel 1.5 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De kennisgeving bereikt de bestemmeling wanneer deze ontvangt",
+        "Kennisgeving is niet nodig voor contractvorming",
+        "Kennisgeving moet altijd schriftelijk zijn",
+        "Kennisgeving vereist een handtekening"
+      ],
+      "userAnswerText": "De kennisgeving bereikt de bestemmeling wanneer deze ontvangt",
+      "correctAnswerText": "De kennisgeving bereikt de bestemmeling wanneer deze ontvangt",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is de sanctie voor een contract dat tot stand is gekomen onder dwang volgens artikel 5.36 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Absolute nietigheid",
+        "Relatieve nietigheid en/of schadeherstel",
+        "Geen sanctie",
+        "Contract blijft geldig"
+      ],
+      "userAnswerText": "Relatieve nietigheid en/of schadeherstel",
+      "correctAnswerText": "Relatieve nietigheid en/of schadeherstel",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Welke uitspraak is waar over wilsgebrek door misbruik van omstandigheden?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Het moet een aanzienlijk onevenwicht tussen prestaties zijn",
+        "Het is altijd een absolute nietigheid",
+        "Het geldt niet voor wederkerige contracten",
+        "Het moet door een derde partij zijn gepleegd"
+      ],
+      "userAnswerText": "Het moet een aanzienlijk onevenwicht tussen prestaties zijn",
+      "correctAnswerText": "Het moet een aanzienlijk onevenwicht tussen prestaties zijn",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is een voorwaarde voor het inroepen van dwaling volgens artikel 5.34 BW?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "De vergissing moet verschoonbaar zijn",
+        "De vergissing moet opzettelijk zijn",
+        "De vergissing moet niet kenbaar zijn voor de andere partij",
+        "De vergissing moet betrekking hebben op de waarde van de prestatie"
+      ],
+      "userAnswerText": "De vergissing moet betrekking hebben op de waarde van de prestatie",
+      "correctAnswerText": "De vergissing moet verschoonbaar zijn",
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de vier geldigheidsvereisten voor de totstandkoming van een contract volgens artikel 5.27 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende elementen is geen geldigheidsvereiste volgens artikel 5.27 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de rol van wilsovereenstemming volgens artikel 5.28 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende is een wilsgebrek volgens artikel 5.33 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een van de voorwaarden voor dwaling volgens artikel 5.34 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van bedrog volgens artikel 5.35 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt geweld in volgens artikel 5.36 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met misbruik van omstandigheden volgens artikel 5.37 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke sanctie is van toepassing bij een wilsgebrek volgens artikel 5.33 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wanneer worden de geldigheidsvereisten beoordeeld volgens artikel 5.27 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van wilsovereenstemming volgens artikel 5.28 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'kennisgeving' in volgens artikel 1.5 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de sanctie voor een contract dat tot stand is gekomen onder dwang volgens artikel 5.36 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke uitspraak is waar over wilsgebrek door misbruik van omstandigheden?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorwaarde voor het inroepen van dwaling volgens artikel 5.34 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    }
+  ],
+  "bad_questions_count": 3
+}

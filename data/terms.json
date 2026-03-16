@@ -1,155 +1,104 @@
 {
   "terms": [
     {
-      "id": "term_1767003080912",
-      "term": "e",
-      "context": "Het geheel van imperatieve, door de overheid afdwing",
-      "question_id": null,
-      "module_id": "mod_1767002757291",
-      "saved_at": "2025-12-29T10:11:20.912Z"
+      "term": "rechtshandeling",
+      "explanation": "Een rechtshandeling is een handeling die bewust wordt gesteld met de bedoeling rechtsgevolgen te creëren. Het rechtsgevolg ontstaat omdat de betrokken persoon of personen dit willen. Rechtshandelingen vormen de basis van veel juridische relaties, zoals contracten, schenkingen of testamenten.",
+      "example": "Wanneer twee partijen een koopovereenkomst ondertekenen voor de verkoop van een auto, stellen zij een rechtshandeling. Door deze handeling ontstaan rechten en verplichtingen: de verkoper moet de auto leveren en de koper moet betalen."
     },
     {
-      "id": "term_1767003524269",
-      "term": "lacunes",
-      "context": "Recht dat lacunes in partijafspraken opvult bij stilzwijgen",
-      "question_id": null,
-      "module_id": "mod_1767002757253",
-      "saved_at": "2025-12-29T10:18:44.269Z"
-    },
-    {
-      "id": "term_1767003524273",
-      "term": "clausule",
-      "context": "Met absolute nietigheid van de rechtshandeling of clausule",
-      "question_id": null,
-      "module_id": "mod_1767002757253",
-      "saved_at": "2025-12-29T10:18:44.273Z"
-    },
-    {
-      "id": "term_1767003524277",
-      "term": "interpretatieve wet",
-      "context": "Wat is een interpretatieve wet volgens artikel 84 van de Grondwet?",
-      "question_id": null,
-      "module_id": "mod_1767002757282",
-      "saved_at": "2025-12-29T10:18:44.277Z"
-    },
-    {
-      "id": "term_1767006889849",
-      "term": "onwettigheid",
-      "context": "kan volgens art. 159 Grondwet via de exceptie van onwettigheid door de gewone rechter worden getoetst?",
-      "question_id": null,
-      "module_id": "mod_1767002757270",
-      "saved_at": "2025-12-29T11:14:49.849Z"
-    },
-    {
-      "id": "term_1767008545121",
-      "term": "geratificeerd",
-      "context": "ijn getreden en door de bevoegde parlementen zijn geratificeerd",
-      "question_id": null,
-      "module_id": "mod_1767002757270",
-      "saved_at": "2025-12-29T11:42:25.121Z"
-    },
-    {
-      "id": "term_1767008848176",
-      "term": "kwantitatieve",
-      "context": "n onder een maatregel van gelijke werking als een kwantitatieve beperking in de zin van de Dassonville-formule?",
-      "question_id": null,
-      "module_id": "mod_1767002757270",
-      "saved_at": "2025-12-29T11:47:28.176Z"
-    },
-    {
-      "id": "term_1767008848181",
-      "term": "Dassonville-formule",
-      "context": "beperking in de zin van de Dassonville-formule?",
-      "question_id": null,
-      "module_id": "mod_1767002757270",
-      "saved_at": "2025-12-29T11:47:28.181Z"
-    },
-    {
-      "id": "term_1767010181077",
-      "term": "intertemporeel recht",
-      "context": "rking van een nieuwe wet volgens het leerstuk van intertemporeel recht?",
-      "question_id": null,
-      "module_id": "mod_1767002757261",
-      "saved_at": "2025-12-29T12:09:41.077Z"
-    },
-    {
-      "id": "term_1767014096756",
-      "term": "Re",
-      "context": "Review Terms",
-      "question_id": null,
-      "module_id": "mod_1767012821110",
-      "saved_at": "2025-12-29T13:14:56.756Z"
-    },
-    {
-      "id": "term_1767024271877",
-      "term": "Wat was de Fronde",
-      "context": "Wat was de Fronde in de periode 1648-1653 ten tijde van Lodewijk XI",
-      "question_id": null,
-      "module_id": "mod_1767022280230",
-      "saved_at": "2025-12-29T16:04:31.877Z"
-    },
-    {
-      "id": "term_1767024271948",
-      "term": "C. Het beperkte vervreemding tot apanages en oorlogsnoden met terugkooprecht",
-      "context": "C. Het beperkte vervreemding tot apanages en oorlogsnoden met terugkooprecht",
-      "question_id": null,
-      "module_id": "mod_1767022280230",
-      "saved_at": "2025-12-29T16:04:31.948Z"
-    },
-    {
-      "id": "term_1772543862928",
-      "term": "subsidiariteitsbeginsel",
-      "explanation": "",
-      "example": "",
-      "folder_id": null,
-      "context": "Wat is de betekenis van het subsidiariteitsbeginsel?",
-      "question_id": null,
-      "module_id": "mod_1772543215598",
-      "saved_at": "2026-03-03T13:17:42.928Z"
-    },
-    {
-      "id": "term_1772543862942",
       "term": "gelaagde rechtsorde",
-      "explanation": "",
-      "example": "",
-      "folder_id": null,
-      "context": "Wat wordt verstaan onder de term 'gelaagde rechtsorde'?",
-      "question_id": null,
-      "module_id": "mod_1772543215598",
-      "saved_at": "2026-03-03T13:17:42.942Z"
+      "explanation": "Een gelaagde rechtsorde betekent dat het recht uit verschillende niveaus bestaat die tegelijk van toepassing kunnen zijn. In België gaat het bijvoorbeeld om internationaal recht, Europees recht en nationaal recht (federale en deelstatelijke normen). Deze lagen staan in een bepaalde verhouding tot elkaar en kunnen elkaar beïnvloeden.",
+      "example": "Een Belgische rechter kan tegelijk rekening moeten houden met een nationale wet, een Europese verordening en een internationaal verdrag zoals het EVRM."
     },
     {
-      "id": "term_1772543862955",
-      "term": "confederatie",
-      "explanation": "",
-      "example": "",
-      "folder_id": null,
-      "context": "Wat is de basis van een confederatie?",
-      "question_id": null,
-      "module_id": "mod_1772543215598",
-      "saved_at": "2026-03-03T13:17:42.955Z"
+      "term": "WVV (Weens Verdragenverdrag)",
+      "explanation": "Het Weens Verdragenverdrag van 1969 bevat de belangrijkste regels van het internationaal verdragenrecht. Het bepaalt hoe verdragen tot stand komen, hoe zij moeten worden geïnterpreteerd en hoe staten verdragen kunnen wijzigen of beëindigen.",
+      "example": "Wanneer twee staten het oneens zijn over de betekenis van een bepaling in een internationaal verdrag, wordt vaak artikel 31 van het WVV gebruikt om de correcte interpretatie van dat verdrag te bepalen."
     },
     {
-      "id": "term_1772544508154",
-      "term": "liberale grondrechtencatalogus'",
-      "explanation": "",
-      "example": "",
-      "folder_id": null,
-      "context": "Wat betekent 'liberale grondrechtencatalogus' in de Belgische Grondwet?",
-      "question_id": null,
-      "module_id": "mod_1772543220794",
-      "saved_at": "2026-03-03T13:28:28.154Z"
+      "term": "verordeningen en richtlijnen (EU-recht)",
+      "explanation": "Verordeningen en richtlijnen zijn twee belangrijke soorten wetgeving van de Europese Unie. Een verordening is rechtstreeks toepasselijk in alle lidstaten en geldt onmiddellijk als recht. Een richtlijn legt enkel een doel vast dat de lidstaten moeten bereiken; de lidstaten moeten zelf nationale wetgeving aannemen om de richtlijn uit te voeren.",
+      "example": "De AVG (GDPR) is een EU-verordening die rechtstreeks geldt in alle lidstaten. De consumentenrichtlijn daarentegen moest eerst worden omgezet in nationale wetgeving."
     },
     {
-      "id": "term_1772545911088",
-      "term": "subsidiariteitsbeginse",
-      "explanation": "",
-      "example": "",
-      "folder_id": null,
-      "context": "Wat zijn de implicaties van het subsidiariteitsbeginsel in een federale staat?",
-      "question_id": null,
-      "module_id": "mod_1772543215598",
-      "saved_at": "2026-03-03T13:51:51.088Z"
+      "term": "rechtstreekse toepasselijkheid",
+      "explanation": "Rechtstreekse toepasselijkheid betekent dat een rechtsnorm automatisch deel uitmaakt van de nationale rechtsorde zonder dat een nationale omzettingswet nodig is. Dit komt vooral voor bij EU-verordeningen en bij internationale verdragen in een monistisch systeem zoals België.",
+      "example": "Een EU-verordening geldt onmiddellijk in België zodra zij in werking treedt, zonder dat het Belgisch parlement eerst een wet moet aannemen."
+    },
+    {
+      "term": "directe werking",
+      "explanation": "Directe werking betekent dat een rechtsnorm door individuen voor de rechter kan worden ingeroepen. De norm moet daarvoor duidelijk, precies en onvoorwaardelijk zijn en rechten toekennen aan individuen.",
+      "example": "In het arrest Van Gend & Loos oordeelde het Hof van Justitie dat burgers zich rechtstreeks kunnen beroepen op bepaalde bepalingen van het EU-recht voor nationale rechters."
+    },
+    {
+      "term": "voorrang",
+      "explanation": "Voorrang betekent dat een hogere rechtsnorm moet worden toegepast wanneer zij in conflict komt met een lagere rechtsnorm. De lagere norm wordt dan buiten toepassing gelaten in het concrete geval.",
+      "example": "Wanneer een nationale wet strijdig is met een EU-regel, moet een nationale rechter de nationale wet buiten toepassing laten en de EU-regel toepassen."
+    },
+    {
+      "term": "onverenigbaarheid",
+      "explanation": "Onverenigbaarheid betekent dat twee rechtsnormen niet tegelijk kunnen worden toegepast omdat zij elkaar tegenspreken. In zo’n geval moet worden bepaald welke norm voorrang heeft.",
+      "example": "Als een nationale wet een beperking oplegt die in strijd is met een Europese verordening, zijn de twee normen onverenigbaar en moet de EU-norm worden toegepast."
+    },
+    {
+      "term": "Kompetenz-Kompetenz",
+      "explanation": "Kompetenz-Kompetenz betekent de bevoegdheid van een rechterlijke instantie om zelf te bepalen of zij bevoegd is om een zaak te behandelen. Het begrip wordt ook gebruikt in discussies over welke rechtsorde bevoegd is om de grenzen van haar eigen bevoegdheid te bepalen.",
+      "example": "Het Duitse Bundesverfassungsgericht controleert soms of Europese instellingen hun bevoegdheden niet overschrijden (ultra vires-controle)."
+    },
+    {
+      "term": "monisme",
+      "explanation": "Monisme is de opvatting dat internationaal recht en nationaal recht één geïntegreerde rechtsorde vormen. In een monistisch systeem kunnen internationale verdragen automatisch deel worden van de nationale rechtsorde.",
+      "example": "In België kunnen internationale verdragen na ratificatie door rechters worden toegepast zonder dat een nationale wet nodig is."
+    },
+    {
+      "term": "dualisme",
+      "explanation": "Dualisme is de opvatting dat internationaal recht en nationaal recht twee gescheiden rechtsordes zijn. Internationale verdragen moeten eerst worden omgezet in nationale wetgeving voordat zij binnen de nationale rechtsorde kunnen worden toegepast.",
+      "example": "In het Verenigd Koninkrijk moet een internationaal verdrag eerst door het parlement worden omgezet in nationale wetgeving voordat burgers zich erop kunnen beroepen."
+    },
+    {
+      "term": "HvJ: Van Gend & Loos (1963)",
+      "explanation": "In dit arrest besliste het Hof van Justitie dat bepaalde bepalingen van het EU-recht directe werking hebben. Dit betekent dat individuen rechten kunnen ontlenen aan EU-recht en deze voor nationale rechters kunnen afdwingen.",
+      "example": "Een bedrijf kan zich beroepen op een EU-verdragsbepaling die handelsbelemmeringen verbiedt wanneer een nationale maatregel het vrije verkeer van goederen beperkt."
+    },
+    {
+      "term": "HvJ: Costa v. ENEL (1964)",
+      "explanation": "In dit arrest bevestigde het Hof van Justitie dat het EU-recht voorrang heeft op het nationale recht van de lidstaten. Lidstaten hebben een deel van hun soevereiniteit overgedragen aan de Europese rechtsorde.",
+      "example": "Wanneer een nationale wet strijdig is met een EU-regel, moet een nationale rechter de EU-regel toepassen."
+    },
+    {
+      "term": "HvJ: Internationale Handelsgesellschaft",
+      "explanation": "In dit arrest bevestigde het Hof van Justitie dat de voorrang van EU-recht ook geldt tegenover nationale grondrechten. Nationale regels kunnen de geldigheid van EU-recht niet aantasten.",
+      "example": "Een nationale constitutionele regel kan niet worden gebruikt om de toepassing van een EU-verordening te blokkeren."
+    },
+    {
+      "term": "HvJ: Simmenthal",
+      "explanation": "In dit arrest besliste het Hof van Justitie dat nationale rechters elke nationale norm die onverenigbaar is met EU-recht onmiddellijk buiten toepassing moeten laten, zonder eerst de nationale wetgever of een constitutioneel hof te moeten afwachten.",
+      "example": "Een nationale rechter moet een strijdige nationale wet zelf negeren en onmiddellijk het EU-recht toepassen."
+    },
+    {
+      "term": "HvJ: Fratelli Costanzo",
+      "explanation": "In dit arrest besliste het Hof van Justitie dat ook administratieve overheden verplicht zijn EU-recht toe te passen en nationale regels die daarmee onverenigbaar zijn buiten toepassing moeten laten.",
+      "example": "Een gemeente mag een nationale regel niet toepassen wanneer die strijdig is met EU-recht."
+    },
+    {
+      "term": "Cassatie: Le Ski-arrest (1971)",
+      "explanation": "In het Le Ski-arrest bevestigde het Hof van Cassatie dat internationaal recht met directe werking voorrang heeft op nationale wetgeving in België.",
+      "example": "Wanneer een Belgische wet strijdig is met een internationale verdragsbepaling met directe werking, moet de rechter de Belgische wet buiten toepassing laten."
+    },
+    {
+      "term": "onvoorwaardelijkheid",
+      "explanation": "Onvoorwaardelijkheid betekent dat een rechtsnorm geen verdere uitvoering door de staat vereist en niet afhankelijk is van bijkomende voorwaarden. Dit is een belangrijk criterium om te bepalen of een norm directe werking heeft.",
+      "example": "Een verdragsbepaling die een duidelijk recht toekent aan burgers zonder dat er nog nationale maatregelen nodig zijn, kan onvoorwaardelijk zijn."
+    },
+    {
+      "term": "prejudiciële vraag",
+      "explanation": "Een prejudiciële vraag is een vraag die een nationale rechter stelt aan het Hof van Justitie van de EU om uitleg te krijgen over de interpretatie of geldigheid van EU-recht.",
+      "example": "Wanneer een Belgische rechter twijfelt over de betekenis van een EU-richtlijn, kan hij een prejudiciële vraag stellen aan het Hof van Justitie."
+    },
+    {
+      "term": "nevenschikking",
+      "explanation": "Nevenschikking verwijst naar een situatie waarin verschillende rechtsnormen of rechtsordes naast elkaar bestaan zonder hiërarchische verhouding. In België staan federale wetten en decreten van de gemeenschappen en gewesten bijvoorbeeld naast elkaar.",
+      "example": "Een federale wet en een Vlaams decreet hebben dezelfde normatieve rang; bij conflict gaat het om een bevoegdheidsprobleem en niet om hiërarchie."
     }
   ]
 }

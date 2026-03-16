@@ -59,7 +59,8 @@ export async function getTerms() {
 
 export async function getTermsByFolder(folderId) {
     const db = await loadDB();
-    return db.terms.filter(t => t.folder_id === folderId);
+    // Search for terms by both folder_id AND module_id to support both old and new term systems
+    return db.terms.filter(t => t.folder_id === folderId || t.module_id === folderId);
 }
 
 export async function updateTerm(termId, updates) {

@@ -1,0 +1,354 @@
+{
+  "submitted_at": "2026-03-04T11:45:06.876Z",
+  "module_ids": [
+    "mod_1772624419357"
+  ],
+  "total_questions": 14,
+  "mcq_count": 14,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 50,
+  "open_avg_score": null,
+  "overall_score": 50,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt verstaan onder 'legitimeringscrisis' in de normatieve ethiek?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Een crisis die enkel voortkomt uit politieke waarden.",
+        "Een situatie waarin traditionele waarden worden versterkt.",
+        "Een crisis die samenhangt met morele, economische en culturele waarden.",
+        "Een probleem dat enkel betrekking heeft op moderne ethiek."
+      ],
+      "userAnswerText": "Een crisis die samenhangt met morele, economische en culturele waarden.",
+      "correctAnswerText": "Een crisis die samenhangt met morele, economische en culturele waarden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat betekent de paradox van Apel in de context van de ethiek?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Een universele ethiek is altijd mogelijk.",
+        "Solidariteit is niet van belang in de ethiek.",
+        "Een universele ethiek lijkt noodzakelijk maar ook onmogelijk.",
+        "Ethiek kan volledig los van de werkelijkheid bestaan."
+      ],
+      "userAnswerText": "Een universele ethiek lijkt noodzakelijk maar ook onmogelijk.",
+      "correctAnswerText": "Een universele ethiek lijkt noodzakelijk maar ook onmogelijk.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is een voorbeeld van een micro-niveau verantwoordelijkheidskwestie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De rol van internationale organisaties in de wereld.",
+        "Individuele morele keuzes en hun impact.",
+        "De invloed van technologie op de samenleving.",
+        "De ontwikkeling van politieke systemen."
+      ],
+      "userAnswerText": "Individuele morele keuzes en hun impact.",
+      "correctAnswerText": "Individuele morele keuzes en hun impact.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de disjunctie feit-waarde in?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "A",
+      "options": [
+        "De scheiding tussen wat is en wat zou moeten zijn.",
+        "De relatie tussen economische en sociale waarden.",
+        "De invloed van technologie op ethische waarden.",
+        "De noodzaak van traditie in de moderne wereld."
+      ],
+      "userAnswerText": "De invloed van technologie op ethische waarden.",
+      "correctAnswerText": "De scheiding tussen wat is en wat zou moeten zijn.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat beschrijft 'doelrationaliteit' in de context van technocratie?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De keuze van middelen op basis van morele waarden.",
+        "De rationaliteit van technologische vooruitgang.",
+        "Het gebruik van middelen om een specifiek doel te bereiken.",
+        "De noodzaak van ethische overwegingen in besluitvorming."
+      ],
+      "userAnswerText": "Het gebruik van middelen om een specifiek doel te bereiken.",
+      "correctAnswerText": "Het gebruik van middelen om een specifiek doel te bereiken.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is een kenmerk van de moderne tijd volgens de leerstof?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Volledige afwezigheid van waarden.",
+        "Het ideaal van zelfbeschikking en autonomie.",
+        "De dominantie van traditie boven verandering.",
+        "De afwijzing van technologische vooruitgang."
+      ],
+      "userAnswerText": "Het ideaal van zelfbeschikking en autonomie.",
+      "correctAnswerText": "Het ideaal van zelfbeschikking en autonomie.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat wordt bedoeld met 'de onttovering van de wereld' volgens Max Weber?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "De terugkeer naar traditionele waarden.",
+        "De rationalisering van de moderne samenleving.",
+        "De afwijzing van alle technologische ontwikkelingen.",
+        "De noodzaak van religie in de moderne wereld."
+      ],
+      "userAnswerText": "De afwijzing van alle technologische ontwikkelingen.",
+      "correctAnswerText": "De rationalisering van de moderne samenleving.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is een gevolg van de technocratie als crisisfenomeen?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "Technologie heeft geen invloed op onze waarden.",
+        "Doelen worden niet langer van buitenaf aangebracht.",
+        "De legitimiteit van ethische systemen is versterkt.",
+        "Traditionele waarden worden opnieuw herzien."
+      ],
+      "userAnswerText": "Traditionele waarden worden opnieuw herzien.",
+      "correctAnswerText": "Doelen worden niet langer van buitenaf aangebracht.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat houdt teleologische ethiek in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Het belang van de intentie achter de handeling.",
+        "De waarde van de handeling hangt af van het doel.",
+        "De nadruk op traditionele waarden.",
+        "De afwezigheid van een specifiek doel."
+      ],
+      "userAnswerText": "Het belang van de intentie achter de handeling.",
+      "correctAnswerText": "De waarde van de handeling hangt af van het doel.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een belangrijk kenmerk van deontologische ethiek?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "De focus ligt op de uitkomst van handelingen.",
+        "Plichten en regels zijn moreel van aard.",
+        "Traditie speelt een centrale rol.",
+        "De nadruk ligt op persoonlijke vrijheid."
+      ],
+      "userAnswerText": "De nadruk ligt op persoonlijke vrijheid.",
+      "correctAnswerText": "Plichten en regels zijn moreel van aard.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat stelt D. Hume over de disjunctie feit-waarde?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Het is een strikt formeel-logisch probleem.",
+        "Het is een typisch modern probleem.",
+        "Het is eenvoudig op te lossen.",
+        "Waarden zijn uitsluitend cultureel bepaald."
+      ],
+      "userAnswerText": "Het is een strikt formeel-logisch probleem.",
+      "correctAnswerText": "Het is een typisch modern probleem.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat betekent 'moralisering van apparaten' in de context van technocratie?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "D",
+      "options": [
+        "Technologie wordt gezien als neutraal.",
+        "Apparaten worden ethisch verantwoord gebruikt.",
+        "De techniek heeft geen invloed op onze waarden.",
+        "Technologie wordt de maatstaf voor moreel handelen."
+      ],
+      "userAnswerText": "Technologie wordt de maatstaf voor moreel handelen.",
+      "correctAnswerText": "Technologie wordt de maatstaf voor moreel handelen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is een van de reacties op de laat-moderne samenleving?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "De afwijzing van individualisme.",
+        "De opkomst van ironie en cynisme.",
+        "De terugkeer naar collectieve waarden.",
+        "De nadruk op traditionele autoriteit."
+      ],
+      "userAnswerText": "De terugkeer naar collectieve waarden.",
+      "correctAnswerText": "De opkomst van ironie en cynisme.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat betekent de term 'individualisme' in de context van de laat-moderne ethiek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De nadruk op collectieve waarden en normen.",
+        "De focus op persoonlijke autonomie en keuzes.",
+        "De afname van persoonlijke verantwoordelijkheden.",
+        "De terugkeer naar traditionele samenlevingen."
+      ],
+      "userAnswerText": "De focus op persoonlijke autonomie en keuzes.",
+      "correctAnswerText": "De focus op persoonlijke autonomie en keuzes.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt verstaan onder 'legitimeringscrisis' in de normatieve ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent de paradox van Apel in de context van de ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van een micro-niveau verantwoordelijkheidskwestie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de disjunctie feit-waarde in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat beschrijft 'doelrationaliteit' in de context van technocratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van de moderne tijd volgens de leerstof?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met 'de onttovering van de wereld' volgens Max Weber?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een gevolg van de technocratie als crisisfenomeen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat houdt teleologische ethiek in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van deontologische ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat stelt D. Hume over de disjunctie feit-waarde?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat betekent 'moralisering van apparaten' in de context van technocratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een van de reacties op de laat-moderne samenleving?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat betekent de term 'individualisme' in de context van de laat-moderne ethiek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419357",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 7
+}

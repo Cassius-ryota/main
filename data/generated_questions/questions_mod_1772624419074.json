@@ -1,0 +1,317 @@
+{
+  "created_at": "2026-03-04T12:09:49.861Z",
+  "last_updated": "2026-03-06T21:02:36.065Z",
+  "module_id": "mod_1772624419074",
+  "module_title": "Ethiek - H3-Levinas-2526",
+  "total_count": 29,
+  "questions": [
+    {
+      "question": "Wie is de auteur van 'Totalité et infini'?",
+      "options": [
+        "Emmanuel Levinas",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "Michel Foucault"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een centraal thema in de werken van Levinas?",
+      "options": [
+        "De individualiteit",
+        "De totaliteit",
+        "De ethiek",
+        "De metafysica"
+      ],
+      "correct_answer": "C",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'il-y-a' in de context van Levinas?",
+      "options": [
+        "Het zijn van de ander",
+        "De ervaring van het niets",
+        "De essentie van het zelf",
+        "De materialiteit van het bestaan"
+      ],
+      "correct_answer": "D",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke twee steden worden vergeleken in Levinas' kritiek op de Westerse filosofie?",
+      "options": [
+        "Jeruzalem en Athene",
+        "Rome en Parijs",
+        "Brussel en Antwerpen",
+        "Londen en New York"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat opent de 'epifanie van het gelaat' volgens Levinas?",
+      "options": [
+        "De totaliteit van het zelf",
+        "De mensheid",
+        "De materiële wereld",
+        "De filosofische discussie"
+      ],
+      "correct_answer": "B",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Levinas een belangrijk aspect van de ander?",
+      "options": [
+        "De zelfbevestiging",
+        "De rationele discussie",
+        "De ethische verantwoordelijkheid",
+        "De materiële rijkdom"
+      ],
+      "correct_answer": "C",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van 'Zelfbevestiging' in de context van Levinas?",
+      "options": [
+        "Het bevestigen van de eigen identiteit",
+        "De erkenning van de ander",
+        "De ervaring van de gemeenschap",
+        "Het streven naar geluk"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "In welke werken van Levinas komt het idee van de ethiek naar voren?",
+      "options": [
+        "La Nausée",
+        "De Buitenzijde",
+        "Totalité et infini",
+        "Le Deuxième Sexe"
+      ],
+      "correct_answer": "C",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het universele karakter van het gelaat volgens Levinas?",
+      "options": [
+        "Het is uniek voor elke persoon",
+        "Het is een ethisch imperatief",
+        "Het vertegenwoordigt de gemeenschap",
+        "Het is een esthetisch fenomeen"
+      ],
+      "correct_answer": "B",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'het gelaat als ethisch imperatief'?",
+      "options": [
+        "Het gelaat vraagt om erkenning",
+        "Het gelaat is subjectief",
+        "Het gelaat is irrelevant",
+        "Het gelaat is slechts een uiterlijk"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de functie van de ander in Levinas' filosofie?",
+      "options": [
+        "De ander is een obstakel",
+        "De ander is een bron van kennis",
+        "De ander is een morele verplichting",
+        "De ander is een concurrent"
+      ],
+      "correct_answer": "C",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe ziet Levinas de relatie tussen de zelf en de ander?",
+      "options": [
+        "Als competitief",
+        "Als complementair",
+        "Als irrelevant",
+        "Als eenzijdig"
+      ],
+      "correct_answer": "B",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt het concept 'kennis' in bij Levinas?",
+      "options": [
+        "Het is de basis van ethiek",
+        "Het is subjectief en tijdelijk",
+        "Het is absoluut en onveranderlijk",
+        "Het is irrelevant voor de ander"
+      ],
+      "correct_answer": "B",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van 'de intimiteit ontsloten' in Levinas' denken?",
+      "options": [
+        "Het begrijpen van de ander",
+        "Het delen van ervaringen",
+        "Het verbergen van emoties",
+        "Het vermijden van conflicten"
+      ],
+      "correct_answer": "A",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende elementen is GEEN focus in Levinas' werk?",
+      "options": [
+        "Moraal",
+        "Wetenschap",
+        "Ethiek",
+        "Relaties"
+      ],
+      "correct_answer": "B",
+      "topic": "Filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 1,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wie is Emmanuel Levinas en wat zijn zijn belangrijkste werken?",
+      "topic": "Levensloop van Emmanuel Levinas",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat wordt er bedoeld met de 'zinloosheid' in Levinas' denken?",
+      "topic": "Zinloosheid en ethiek",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de twee belangrijke tegenstellingen die Levinas bespreekt in zijn kritiek op de Westerse filosofie?",
+      "topic": "Kritiek op Westerse filosofie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Leg het concept van het 'gelaat' uit volgens Levinas.",
+      "topic": "Het gelaat van de Ander",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat betekent het 'gelaat' als ethisch imperatief in Levinas' denken?",
+      "topic": "Ethische implicaties van het gelaat",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van 'il-y-a' in de context van Levinas' filosofie?",
+      "topic": "Existentiële termen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe verhoudt de ervaring van 'er-zijn' zich tot de morele verantwoordelijkheid volgens Levinas?",
+      "topic": "Morele verantwoordelijkheid",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat bedoelt Levinas met de 'intimiteit' die ontsloten wordt in de erkenning van de ander?",
+      "topic": "Relatie met de Ander",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem enkele manieren waarop Levinas' denken kan worden toegepast op hedendaagse ethische vraagstukken.",
+      "topic": "Toepassing van Levinas' denken",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen de benadering van Abraham en Odysseus volgens Levinas?",
+      "topic": "Vergelijking tussen figuren",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Waarom beschrijft Levinas het gelaat als een universeel karakter?",
+      "topic": "Universaliteit van het gelaat",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe beïnvloedt Levinas' kritiek op de Westerse filosofie onze kijk op ethiek?",
+      "topic": "Invloed van Levinas op ethiek",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt de term 'erkenning van de ander als ander' in?",
+      "topic": "Erkenning en identiteit",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de implicaties van Levinas' denken voor de manier waarop we met anderen omgaan?",
+      "topic": "Interpersoonlijke relaties",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    }
+  ]
+}

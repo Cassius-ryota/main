@@ -1,0 +1,378 @@
+{
+  "submitted_at": "2026-03-09T11:11:21.159Z",
+  "module_ids": [
+    "mod_1772548704509"
+  ],
+  "total_questions": 15,
+  "mcq_count": 15,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 80,
+  "open_avg_score": null,
+  "overall_score": 80,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de duur van het schriftelijk examen bestuursrecht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "1 uur",
+        "1,5 uur",
+        "2 uur",
+        "2,5 uur"
+      ],
+      "userAnswerText": "1,5 uur",
+      "correctAnswerText": "1,5 uur",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat wordt aanbevolen om mee te nemen naar de colleges?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een laptop",
+        "Een codex",
+        "Een syllabus",
+        "Een notitieboek"
+      ],
+      "userAnswerText": "Een codex",
+      "correctAnswerText": "Een codex",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Waar vindt de les plaats?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "In de bibliotheek",
+        "In aula PDS",
+        "Online",
+        "In het laboratorium"
+      ],
+      "userAnswerText": "In aula PDS",
+      "correctAnswerText": "In aula PDS",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is een belangrijk beginsel van bestuursrecht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Beginsel van privacy",
+        "Beginsel van behoorlijk bestuur",
+        "Beginsel van contractvrijheid",
+        "Beginsel van autonomie"
+      ],
+      "userAnswerText": "Beginsel van behoorlijk bestuur",
+      "correctAnswerText": "Beginsel van behoorlijk bestuur",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is de rol van de Raad van State in het bestuursrecht?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Het opstellen van wetten",
+        "Het uitvoeren van beleid",
+        "Het controleren van bestuurlijke beslissingen",
+        "Het geven van advies aan burgers"
+      ],
+      "userAnswerText": "Het controleren van bestuurlijke beslissingen",
+      "correctAnswerText": "Het controleren van bestuurlijke beslissingen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is een voorbeeld van territoriale decentralisatie?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De FOD",
+        "Gemeentebesturen",
+        "Vlaamse overheid",
+        "Federale overheid"
+      ],
+      "userAnswerText": "Gemeentebesturen",
+      "correctAnswerText": "Gemeentebesturen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat betekent 'openbaarheid van bestuur'?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Geheimhouding van documenten",
+        "Toegang tot overheidsinformatie",
+        "Vertrouwelijkheid van bestuursbeslissingen",
+        "Beperkingen in publicatie"
+      ],
+      "userAnswerText": "Toegang tot overheidsinformatie",
+      "correctAnswerText": "Toegang tot overheidsinformatie",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat zijn de gevolgen van een discretionaire bevoegdheid?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De overheid heeft geen keuze",
+        "Er is een hogere controle",
+        "De overheid kan zelfstandig beslissingen nemen",
+        "Het recht is altijd dwingend"
+      ],
+      "userAnswerText": "De overheid kan zelfstandig beslissingen nemen",
+      "correctAnswerText": "De overheid kan zelfstandig beslissingen nemen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de relatie tussen de regering en de administratie?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "Geen relatie",
+        "Volledige onafhankelijkheid",
+        "Politiek spanningsveld",
+        "Slechts formele samenwerking"
+      ],
+      "userAnswerText": "Slechts formele samenwerking",
+      "correctAnswerText": "Politiek spanningsveld",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is de functie van administratieve rekenplichtigheid?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Openbaarheid van bestuur",
+        "Verantwoordelijkheid van de administratie",
+        "Beperking van bevoegdheden",
+        "Versterking van politieke macht"
+      ],
+      "userAnswerText": "Verantwoordelijkheid van de administratie",
+      "correctAnswerText": "Verantwoordelijkheid van de administratie",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is een kenmerk van de bureaucratie volgens Max Weber?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "Flexibiliteit",
+        "De politiek primeert",
+        "Informele regels",
+        "Directe democratie"
+      ],
+      "userAnswerText": "Directe democratie",
+      "correctAnswerText": "De politiek primeert",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is een voorbeeld van een bestuursrechtelijke handeling?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een burgerlijk contract",
+        "Een gemeentelijk reglement",
+        "Een arbeidscontract",
+        "Een strafrechtelijke uitspraak"
+      ],
+      "userAnswerText": "Een gemeentelijk reglement",
+      "correctAnswerText": "Een gemeentelijk reglement",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat typeert de relatie tussen overheid en burger?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Gelijkheid",
+        "Fundamentele ongelijkheid",
+        "Volledige autonomie",
+        "Vrije keuze"
+      ],
+      "userAnswerText": "Volledige autonomie",
+      "correctAnswerText": "Fundamentele ongelijkheid",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is een hoofdthema van het publiekrecht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Individuele vrijheden",
+        "Legitimiteit van rechterlijk toezicht",
+        "Privaatrechtelijke overeenkomsten",
+        "Economische groei"
+      ],
+      "userAnswerText": "Legitimiteit van rechterlijk toezicht",
+      "correctAnswerText": "Legitimiteit van rechterlijk toezicht",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is de functie van een ombudsdienst?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Juridische bijstand geven",
+        "Klachten van burgers behandelen",
+        "Wetten opstellen",
+        "Bestuursbesluiten nemen"
+      ],
+      "userAnswerText": "Klachten van burgers behandelen",
+      "correctAnswerText": "Klachten van burgers behandelen",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de duur van het schriftelijk examen bestuursrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt aanbevolen om mee te nemen naar de colleges?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Waar vindt de les plaats?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk beginsel van bestuursrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de Raad van State in het bestuursrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van territoriale decentralisatie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent 'openbaarheid van bestuur'?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van een discretionaire bevoegdheid?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de relatie tussen de regering en de administratie?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de functie van administratieve rekenplichtigheid?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van de bureaucratie volgens Max Weber?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een voorbeeld van een bestuursrechtelijke handeling?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat typeert de relatie tussen overheid en burger?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een hoofdthema van het publiekrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de functie van een ombudsdienst?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 3
+}

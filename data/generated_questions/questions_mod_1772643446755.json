@@ -1,0 +1,464 @@
+{
+  "created_at": "2026-03-04T18:01:16.688Z",
+  "last_updated": "2026-03-12T11:16:08.352Z",
+  "module_id": "mod_1772643446755",
+  "module_title": "17-02 contract - begrip en soorten",
+  "total_count": 41,
+  "questions": [
+    {
+      "question": "Wat is de definitie van een contract volgens Belgisch recht?",
+      "options": [
+        "Een overeenkomst waarbij slechts één persoon wilsovereenstemming heeft.",
+        "Een wilsovereenstemming tussen twee of meer personen met de bedoeling rechtsgevolgen te doen ontstaan.",
+        "Een eenzijdige rechtshandeling zonder betrokken partijen.",
+        "Een mondelinge afspraak zonder juridische gevolgen."
+      ],
+      "correct_answer": "B",
+      "topic": "Begrip contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een meerpartijencontract?",
+      "options": [
+        "Het wordt altijd schriftelijk vastgelegd.",
+        "Het is altijd een eenzijdig contract.",
+        "Het wordt aangegaan door meer dan twee personen.",
+        "Het kan enkel door natuurlijke personen worden gesloten."
+      ],
+      "correct_answer": "C",
+      "topic": "Meerpartijencontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een eenzijdig contract?",
+      "options": [
+        "Er zijn altijd twee wilsuitingen nodig.",
+        "Enkel de ene partij heeft verbintenissen.",
+        "Het vereist altijd notariële akte.",
+        "Het is altijd bindend voor alle partijen."
+      ],
+      "correct_answer": "B",
+      "topic": "Eenzijdig contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat typeert een wederkerig contract?",
+      "options": [
+        "Er is slechts één partij die verplichtingen heeft.",
+        "Er zijn verbintenissen over en weer tussen partijen.",
+        "Het kan enkel schriftelijk worden vastgelegd.",
+        "Het is altijd onder kosteloze titel."
+      ],
+      "correct_answer": "B",
+      "topic": "Wederkerig contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een voorbeeld van een contract onder bezwarende titel?",
+      "options": [
+        "Een schenking.",
+        "Een huurcontract.",
+        "Een testament.",
+        "Een borgstelling."
+      ],
+      "correct_answer": "B",
+      "topic": "Contracten onder bezwarende titel",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt een kanscontract in?",
+      "options": [
+        "De prestaties zijn altijd gelijkwaardig.",
+        "De uitkomst van de prestaties hangt af van een onzekere gebeurtenis.",
+        "Het is een eenzijdig contract.",
+        "Het vereist altijd schriftelijke bevestiging."
+      ],
+      "correct_answer": "B",
+      "topic": "Kanscontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van een raamcontract?",
+      "options": [
+        "Het is altijd eenzijdig.",
+        "Het stelt de algemene principes voor latere contracten vast.",
+        "Het kan niet gewijzigd worden.",
+        "Het is enkel van toepassing voor consumentencontracten."
+      ],
+      "correct_answer": "B",
+      "topic": "Raamcontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een toetredingscontract?",
+      "options": [
+        "Het wordt gezamenlijk onderhandeld door alle partijen.",
+        "Het is vooraf en eenzijdig opgesteld door één partij.",
+        "Het vereist een notariële akte.",
+        "Het is altijd onder bezwarende titel."
+      ],
+      "correct_answer": "B",
+      "topic": "Toetredingscontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een natuurlijk gevolg van een mondeling contract in België?",
+      "options": [
+        "Het is altijd nietig.",
+        "Het kan geldig zijn zonder schriftelijke bevestiging.",
+        "Het vereist altijd getuigen.",
+        "Het kan enkel tussen natuurlijke personen worden gesloten."
+      ],
+      "correct_answer": "B",
+      "topic": "Mondeling contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een voorbeeld van een contract dat niet afdwingbaar is?",
+      "options": [
+        "Een koopcontract.",
+        "Een huurcontract.",
+        "Een gentlemen's agreement.",
+        "Een borgstelling."
+      ],
+      "correct_answer": "C",
+      "topic": "Niet-afdwingbaar contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende stellingen over meerpartijencontracten is juist volgens Belgisch recht?",
+      "options": [
+        "Een meerpartijencontract vereist altijd een schriftelijke overeenkomst.",
+        "Bij een meerpartijencontract moet elke partij haar wilsuiting richten tot alle andere partijen.",
+        "Een meerpartijencontract kan nooit voordeliger zijn dan afzonderlijke tweepartijencontracten.",
+        "Meerpartijencontracten zijn altijd eenzijdig van aard."
+      ],
+      "correct_answer": "B",
+      "topic": "Meerpartijencontracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Hoe wordt de geldigheid van een contract bepaald volgens artikel 5.4 BW?",
+      "options": [
+        "Een contract is alleen geldig als het schriftelijk is vastgelegd.",
+        "De wilsovereenstemming tussen de partijen is bepalend voor de geldigheid.",
+        "Een contract is altijd geldig als het door een notaris is goedgekeurd.",
+        "De aanwezigheid van twee getuigen is noodzakelijk voor geldigheid."
+      ],
+      "correct_answer": "B",
+      "topic": "Geldigheid van contracten",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een eenzijdig contract volgens Belgisch recht?",
+      "options": [
+        "Er zijn altijd twee wilsuitingen nodig.",
+        "Alleen de schuldenaar is verbonden tot prestatie.",
+        "Beide partijen moeten een voordeel halen uit het contract.",
+        "Het contract kan alleen mondeling tot stand komen."
+      ],
+      "correct_answer": "B",
+      "topic": "Eenzijdige contracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende contracten is een voorbeeld van een kanscontract?",
+      "options": [
+        "Een huurcontract voor een woning.",
+        "Een levensverzekering waarbij de uitkering afhankelijk is van het overlijden.",
+        "Een koopovereenkomst voor een auto.",
+        "Een bruiklening voor een boek."
+      ],
+      "correct_answer": "B",
+      "topic": "Kanscontracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat bepaalt artikel 5.67 BW over gemengde contracten?",
+      "options": [
+        "Alle bedingen in een gemengd contract zijn onderworpen aan dezelfde regels.",
+        "Bepalingen van verschillende categorieën worden apart behandeld.",
+        "Gemengde contracten zijn altijd ongeldig.",
+        "Een gemengd contract kan nooit meer dan twee soorten bedingen bevatten."
+      ],
+      "correct_answer": "B",
+      "topic": "Gemengde contracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "In welk geval is een contract onder bezwarende titel volgens Belgisch recht van toepassing?",
+      "options": [
+        "Wanneer een partij geen voordeel ontvangt.",
+        "Wanneer beide partijen een wederzijds voordeel hebben.",
+        "Wanneer het contract volledig kosteloos is.",
+        "Wanneer er geen wilsuiting is van de partijen."
+      ],
+      "correct_answer": "B",
+      "topic": "Contracten onder bezwarende titel",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke bepalingen zijn van toepassing op B2B-contracten volgens het WER?",
+      "options": [
+        "Alleen de bepalingen van Boek 5 zijn van toepassing.",
+        "De regels voor consumentencontracten zijn ook van toepassing.",
+        "Er zijn specifieke bescherming voor tijdige betaling en oneerlijke bedingen.",
+        "B2B-contracten zijn niet gereguleerd door de wet."
+      ],
+      "correct_answer": "C",
+      "topic": "B2B-contracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het effect van een onrechtmatig beding in een toetredingscontract?",
+      "options": [
+        "Het beding blijft geldig maar is niet afdwingbaar.",
+        "Het gehele contract wordt ongeldig verklaard.",
+        "Het beding wordt voor niet geschreven gehouden.",
+        "De andere bedingen blijven ongewijzigd."
+      ],
+      "correct_answer": "C",
+      "topic": "Toetredingscontracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van een raamcontract volgens artikel 5.9 BW?",
+      "options": [
+        "Het legt enkel de uitvoeringscontracten vast.",
+        "Het stelt algemene principes vast voor toekomstige contracten.",
+        "Het is altijd een contract van bepaalde duur.",
+        "Het vereist altijd een notariële akte."
+      ],
+      "correct_answer": "B",
+      "topic": "Raamcontracten",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende uitspraken over contracten intuitu personae is correct?",
+      "options": [
+        "Deze contracten kunnen niet overgedragen worden aan derden.",
+        "Ze zijn altijd eenzijdig van aard.",
+        "Ze zijn niet onderworpen aan enige vormvereiste.",
+        "Ze zijn alleen geldig bij notariele bevestiging."
+      ],
+      "correct_answer": "A",
+      "topic": "Contracten intuitu personae",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het belang van de consensus in een contract volgens Belgisch recht?",
+      "options": [
+        "Zonder consensus is het contract altijd ongeldig.",
+        "Consensus kan worden vervangen door schriftelijke bevestiging.",
+        "Consensus is enkel belangrijk voor eenzijdige contracten.",
+        "Er is geen nood aan consensus bij meerpartijencontracten."
+      ],
+      "correct_answer": "A",
+      "topic": "Consensus in contracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende contracten kan onderworpen zijn aan een vormvereiste?",
+      "options": [
+        "Een huurcontract.",
+        "Een koopovereenkomst.",
+        "Een schenking.",
+        "Een bruiklening."
+      ],
+      "correct_answer": "C",
+      "topic": "Vormvereisten in contracten",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van een vergeldend contract?",
+      "options": [
+        "De prestaties zijn niet gelijkwaardig.",
+        "De wederkerige prestaties worden als gelijkwaardig beschouwd.",
+        "Het contract kan niet gewijzigd worden.",
+        "Er is altijd een kosteloze titel."
+      ],
+      "correct_answer": "B",
+      "topic": "Vergeldende contracten",
+      "cognitive_level": "high",
+      "bloom_level": 4,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de wetgever in de bescherming van consumenten in contracten?",
+      "options": [
+        "De wetgever is niet betrokken bij consumentencontracten.",
+        "De wetgever stelt dwingende regels op ter bescherming van consumenten.",
+        "Consumenten hebben geen rechten onder de wet.",
+        "De wetgever kan enkel adviseren maar niet reguleren."
+      ],
+      "correct_answer": "B",
+      "topic": "Bescherming van consumenten",
+      "cognitive_level": "high",
+      "bloom_level": 3,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de definitie van een contract volgens Belgisch recht?",
+      "topic": "Definitie contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem de belangrijkste elementen die nodig zijn voor de totstandkoming van een meerpartijencontract.",
+      "topic": "Meerpartijencontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen een eenzijdig contract en een wederkerig contract?",
+      "topic": "Eenzijdig vs. wederkerig contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Leg uit wat een contract onder bezwarende titel inhoudt.",
+      "topic": "Contracten onder bezwarende titel",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de kenmerken van een contract van bepaalde duur volgens Belgisch recht?",
+      "topic": "Contract van bepaalde duur",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Geef een voorbeeld van een morele verbintenis en leg uit waarom deze niet afdwingbaar is.",
+      "topic": "Morele verbintenissen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat verstaat men onder een raamcontract?",
+      "topic": "Raamcontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de voorwaarden voor het sluiten van een huurcontract volgens het Belgisch recht?",
+      "topic": "Huurcontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem twee soorten contracten die onder de bepalingen van Boek 5 vallen.",
+      "topic": "Soorten contracten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen een benoemd en een onbenoemd contract?",
+      "topic": "Benoemd vs. onbenoemd contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Geef een voorbeeld van een kanscontract en leg het concept uit.",
+      "topic": "Kanscontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt het begrip 'intuitu personae' in bij contracten?",
+      "topic": "Intuitu personae",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de eisen voor de geldigheid van een contract volgens Belgisch recht?",
+      "topic": "Geldigheid van contracten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Leg uit wat een toetredingscontract is en geef een voorbeeld.",
+      "topic": "Toetredingscontract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is een natuurlijke verbintenis en hoe verschilt deze van andere verbintenissen?",
+      "topic": "Natuurlijke verbintenis",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de klassieke definitie van een contract volgens het Belgische recht?",
+      "topic": "Definitie van contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Leg uit wat een meerpartijencontract is en geef een voorbeeld.",
+      "topic": "Meerpartijencontract",
+      "cognitive_level": "low",
+      "bloom_level": 3,
+      "question_type": "open"
+    }
+  ]
+}

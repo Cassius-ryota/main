@@ -1,9 +1,9 @@
 {
   "created_at": "2026-03-03T13:17:42.986Z",
-  "last_updated": "2026-03-03T14:05:13.331Z",
+  "last_updated": "2026-03-06T20:39:20.751Z",
   "module_id": "mod_1772543215598",
   "module_title": "Sottiaux_1",
-  "total_count": 38,
+  "total_count": 53,
   "questions": [
     {
       "question": "Wat is de primaire functie van de grondwet volgens de leerstof?",
@@ -536,6 +536,111 @@
       "cognitive_level": "low",
       "bloom_level": 1,
       "question_type": "mcq"
+    },
+    {
+      "question": "Wat zijn de twee belangrijkste functies van de grondwet volgens de leerstof?",
+      "topic": "Functies van de grondwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe wordt de grondwet in materiële en formele zin gedefinieerd?",
+      "topic": "Grondwet in materiële en formele zin",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat verstaan we onder de term 'volkssoevereiniteit'?",
+      "topic": "Volkssoevereiniteit",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt de horizontale machtenscheiding in?",
+      "topic": "Machtenscheiding",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Noem drie kenmerken van een federale staat.",
+      "topic": "Federale staat",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het subsidiariteitsbeginsel?",
+      "topic": "Subsidiariteitsbeginsel",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de belangrijkste kenmerken van een gecentraliseerde eenheidsstaat?",
+      "topic": "Gecentraliseerde eenheidsstaat",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de verschillen tussen een representatieve democratie en een directe democratie?",
+      "topic": "Democratievormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe werd de grondwet beschouwd als een maatschappelijk contract?",
+      "topic": "Maatschappelijk contract",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de rol van de rechterlijke controle op de wetgever?",
+      "topic": "Rechterlijke controle",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van de term 'checks and balances' in de context van de grondwet?",
+      "topic": "Checks and balances",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Waarom is de scheiding der machten belangrijk in een democratische rechtsstaat?",
+      "topic": "Scheiding der machten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Welke documenten worden genoemd als belangrijke mijlpalen in de ontwikkeling van mensenrechten?",
+      "topic": "Mensenrechten",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het onderscheid tussen een federatie en een confederatie?",
+      "topic": "Federatie vs Confederatie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt de programmatorische functie van de grondwet in?",
+      "topic": "Programmatorische functie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
     }
   ]
 }

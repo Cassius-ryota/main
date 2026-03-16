@@ -1,0 +1,426 @@
+{
+  "submitted_at": "2026-03-09T10:54:21.313Z",
+  "module_ids": [
+    "mod_1772643453727"
+  ],
+  "total_questions": 17,
+  "mcq_count": 17,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 71,
+  "open_avg_score": null,
+  "overall_score": 71,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is het belangrijkste doel van de wilsautonomie binnen het Belgische contractenrecht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De individuele vrijheid van partijen beschermen.",
+        "De sociale gelijkheid van partijen waarborgen.",
+        "De rol van de rechter minimaliseren.",
+        "De economie stimuleren door contractvrijheid."
+      ],
+      "userAnswerText": "De individuele vrijheid van partijen beschermen.",
+      "correctAnswerText": "De individuele vrijheid van partijen beschermen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welk artikel in het Burgerlijk Wetboek legt de bindende kracht van een contract vast?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Art. 5.14 BW",
+        "Art. 5.37 BW",
+        "Art. 1134, lid 1 OBW",
+        "Art. 1.10 BW"
+      ],
+      "userAnswerText": "Art. 1134, lid 1 OBW",
+      "correctAnswerText": "Art. 1134, lid 1 OBW",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Hoe heeft de rol van de rechter in het contractenrecht zich ontwikkeld volgens de moderne visie?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "De rechter moet contracten altijd interpretatief lezen.",
+        "De rechter mag contracten niet corrigeren.",
+        "De rechter heeft een centrale rol in het vaststellen van rechten en plichten.",
+        "De rechter is enkel verantwoordelijk voor de handhaving van contracten."
+      ],
+      "userAnswerText": "De rechter is enkel verantwoordelijk voor de handhaving van contracten.",
+      "correctAnswerText": "De rechter heeft een centrale rol in het vaststellen van rechten en plichten.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welk beginsel ondersteunt de aanpassingsbevoegdheid van de rechter bij kennelijke onevenwichten?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De bindende kracht van contracten.",
+        "Het verbod op rechtsmisbruik.",
+        "De contractvrijheid.",
+        "Het consensualisme."
+      ],
+      "userAnswerText": "Het verbod op rechtsmisbruik.",
+      "correctAnswerText": "Het verbod op rechtsmisbruik.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is een belangrijke beperking aan de contractvrijheid volgens het Belgische recht?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "B",
+      "options": [
+        "De partijen moeten altijd schriftelijk overeenkomen.",
+        "Regels van openbare orde moeten worden gerespecteerd.",
+        "Contracten kunnen enkel tussen natuurlijke personen worden gesloten.",
+        "Er zijn geen beperkingen aan de contractvrijheid."
+      ],
+      "userAnswerText": null,
+      "correctAnswerText": "Regels van openbare orde moeten worden gerespecteerd.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat beoogt het verbod op rechtsmisbruik in de context van contractuele relaties?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "De bescherming van de zwakke partijen.",
+        "De vrijlating van contractuele verplichtingen.",
+        "De bevordering van contractuele onderhandelingen.",
+        "De beperking van de contractuele autonomie."
+      ],
+      "userAnswerText": "De bescherming van de zwakke partijen.",
+      "correctAnswerText": "De bescherming van de zwakke partijen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de belangrijkste functie van het consensualisme in het Belgische contractenrecht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het waarborgen van formele contracten.",
+        "Het mogelijk maken van contracten door loutere wilsovereenstemming.",
+        "Het creëren van dwingend recht.",
+        "Het beschermen van de zwakkere partij."
+      ],
+      "userAnswerText": "Het mogelijk maken van contracten door loutere wilsovereenstemming.",
+      "correctAnswerText": "Het mogelijk maken van contracten door loutere wilsovereenstemming.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wanneer kan de rechter de uitvoering van een contract matigen volgens de goede trouw?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Als er geen contractuele verplichtingen zijn.",
+        "Wanneer de uitvoering kennelijk onredelijk is.",
+        "Als partijen geen schriftelijk contract hebben.",
+        "Wanneer er een geschil ontstaat."
+      ],
+      "userAnswerText": "Wanneer de uitvoering kennelijk onredelijk is.",
+      "correctAnswerText": "Wanneer de uitvoering kennelijk onredelijk is.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is een voorbeeld van 'misbruik van omstandigheden' in de context van contracten?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Een contract dat niet is ondertekend.",
+        "Een partij die een contract weigert te ondertekenen zonder reden.",
+        "Een onevenwichtige prestatie door een partij binnen een contract.",
+        "Een contract dat niet voldoet aan de wettelijke eisen."
+      ],
+      "userAnswerText": "Een onevenwichtige prestatie door een partij binnen een contract.",
+      "correctAnswerText": "Een onevenwichtige prestatie door een partij binnen een contract.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke rol spelen de dwingende regels in het Belgische contractenrecht?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "A",
+      "options": [
+        "Ze beperken de contractvrijheid.",
+        "Ze bevorderen de contractvrijheid.",
+        "Ze zijn enkel informatief.",
+        "Ze zijn nooit van toepassing."
+      ],
+      "userAnswerText": null,
+      "correctAnswerText": "Ze beperken de contractvrijheid.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is de betekenis van het artikel 5.69 in het Burgerlijk Wetboek?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "Het legt de basis voor contractsvrijheid.",
+        "Het stelt dat een geldig contract geldt als wet voor de partijen.",
+        "Het verbiedt misbruik van omstandigheden.",
+        "Het legt de voorwaarden voor de totstandkoming van contracten vast."
+      ],
+      "userAnswerText": "Het legt de voorwaarden voor de totstandkoming van contracten vast.",
+      "correctAnswerText": "Het stelt dat een geldig contract geldt als wet voor de partijen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Hoe moet de rechter omgaan met onduidelijkheden in een contract volgens de richtlijnen van het Burgerlijk Wetboek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De rechter moet altijd de letterlijke betekenis volgen.",
+        "De rechter moet de gemeenschappelijke bedoeling van de partijen nagaan.",
+        "De rechter moet het contract ongeldig verklaren.",
+        "De rechter moet de partijen dwingen tot heronderhandeling."
+      ],
+      "userAnswerText": "De rechter moet de gemeenschappelijke bedoeling van de partijen nagaan.",
+      "correctAnswerText": "De rechter moet de gemeenschappelijke bedoeling van de partijen nagaan.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is de rol van de staat in het kader van de wilsautonomie volgens de evolutie van het Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "De staat moet contracten volledig verbieden.",
+        "De staat speelt een sturende rol voor meer sociale ordening.",
+        "De staat heeft geen enkele rol in contracten.",
+        "De staat bevordert uitsluitend de contractvrijheid."
+      ],
+      "userAnswerText": "De staat bevordert uitsluitend de contractvrijheid.",
+      "correctAnswerText": "De staat speelt een sturende rol voor meer sociale ordening.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Hoe kan een contract dat niet voldoet aan de regels van openbare orde worden gekwalificeerd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Als geldig en bindend.",
+        "Als nietig.",
+        "Als voorwaardelijk.",
+        "Als vrijblijvend."
+      ],
+      "userAnswerText": "Als nietig.",
+      "correctAnswerText": "Als nietig.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is de functie van de goede trouw in de uitvoering van contracten volgens het Belgische recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het waarborgen van contractuele verplichtingen.",
+        "Het aanvullen van contracten met bijkomende verplichtingen.",
+        "Het beperken van de contractvrijheid.",
+        "Het annuleren van contracten."
+      ],
+      "userAnswerText": "Het aanvullen van contracten met bijkomende verplichtingen.",
+      "correctAnswerText": "Het aanvullen van contracten met bijkomende verplichtingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Wat houdt het verbod op onrechtmatige bedingen in voor consumentencontracten?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Alle contracten moeten schriftelijk zijn.",
+        "Bedingen die een onevenwicht creëren zijn nietig.",
+        "Consumenten moeten altijd twee exemplaren ontvangen.",
+        "Consumenten hebben geen rechten in contracten."
+      ],
+      "userAnswerText": "Bedingen die een onevenwicht creëren zijn nietig.",
+      "correctAnswerText": "Bedingen die een onevenwicht creëren zijn nietig.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Wat is de impact van de evolutie naar 'socialisering' van het contractenrecht op de wilsautonomie?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Het heeft geen impact gehad.",
+        "Het heeft de wilsautonomie versterkt.",
+        "Het heeft geleid tot meer bescherming voor de zwakkere partij.",
+        "Het heeft de rol van de rechter verminderd."
+      ],
+      "userAnswerText": "Het heeft geleid tot meer bescherming voor de zwakkere partij.",
+      "correctAnswerText": "Het heeft geleid tot meer bescherming voor de zwakkere partij.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is het belangrijkste doel van de wilsautonomie binnen het Belgische contractenrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welk artikel in het Burgerlijk Wetboek legt de bindende kracht van een contract vast?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe heeft de rol van de rechter in het contractenrecht zich ontwikkeld volgens de moderne visie?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welk beginsel ondersteunt de aanpassingsbevoegdheid van de rechter bij kennelijke onevenwichten?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijke beperking aan de contractvrijheid volgens het Belgische recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat beoogt het verbod op rechtsmisbruik in de context van contractuele relaties?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de belangrijkste functie van het consensualisme in het Belgische contractenrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wanneer kan de rechter de uitvoering van een contract matigen volgens de goede trouw?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van 'misbruik van omstandigheden' in de context van contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke rol spelen de dwingende regels in het Belgische contractenrecht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de betekenis van het artikel 5.69 in het Burgerlijk Wetboek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Hoe moet de rechter omgaan met onduidelijkheden in een contract volgens de richtlijnen van het Burgerlijk Wetboek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de staat in het kader van de wilsautonomie volgens de evolutie van het Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Hoe kan een contract dat niet voldoet aan de regels van openbare orde worden gekwalificeerd?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de functie van de goede trouw in de uitvoering van contracten volgens het Belgische recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het verbod op onrechtmatige bedingen in voor consumentencontracten?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de impact van de evolutie naar 'socialisering' van het contractenrecht op de wilsautonomie?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643453727",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 5
+}

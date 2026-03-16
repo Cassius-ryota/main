@@ -1,0 +1,363 @@
+{
+  "submitted_at": "2026-03-06T21:02:36.045Z",
+  "module_ids": [
+    "mod_1772624419074"
+  ],
+  "total_questions": 14,
+  "mcq_count": 0,
+  "open_count": 14,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 76,
+  "overall_score": 76,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wie is Emmanuel Levinas en wat zijn zijn belangrijkste werken?",
+      "type": "open",
+      "userAnswer": "Emmanuel Levinas was een Franse filosoof; belangrijke werken zijn Totalité et Infini en Autrement qu’être.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies Emmanuel Levinas as a French philosopher and mentions two of his significant works, which is a good start. However, you could enhance your response by including more details about his philosophical contributions and the themes of his works.",
+      "key_points_covered": [
+        "Emmanuel Levinas was a French philosopher",
+        "Important works include Totalité et Infini and Autrement qu’être"
+      ],
+      "key_points_missed": [
+        "Levinas's focus on ethics and the Other",
+        "His influence on existentialism and phenomenology",
+        "Additional significant works or concepts, such as 'Otherwise than Being'"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat wordt er bedoeld met de 'zinloosheid' in Levinas' denken?",
+      "type": "open",
+      "userAnswer": "Dat het bestaan soms leeg of zonder duidelijke betekenis lijkt.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the concept of 'zinloosheid' as relating to existence feeling empty or lacking clear meaning, which is a fundamental aspect of Levinas' thought. However, you could have expanded on how this concept connects to ethics and the responsibility towards the Other, which is central to Levinas' philosophy.",
+      "key_points_covered": [
+        "Existence feeling empty",
+        "Lack of clear meaning"
+      ],
+      "key_points_missed": [
+        "Connection to ethics",
+        "Responsibility towards the Other",
+        "Levinas' broader philosophical context"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat zijn de twee belangrijke tegenstellingen die Levinas bespreekt in zijn kritiek op de Westerse filosofie?",
+      "type": "open",
+      "userAnswer": "Totaliteit tegenover alteriteit en kennis tegenover ethiek.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the two key oppositions discussed by Levinas: totaliteit versus alteriteit and kennis versus ethiek. These concepts are central to his critique of Western philosophy, highlighting the tension between the self and the other, as well as the conflict between knowledge and ethical responsibility. However, a bit more elaboration on how these oppositions relate to Levinas' overall critique would have strengthened your response.",
+      "key_points_covered": [
+        "totaliteit tegenover alteriteit",
+        "kennis tegenover ethiek"
+      ],
+      "key_points_missed": [
+        "elaborating on the implications of these oppositions",
+        "contextualizing Levinas' critique within Western philosophy"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Leg het concept van het 'gelaat' uit volgens Levinas.",
+      "type": "open",
+      "userAnswer": "Het gelaat is de directe ontmoeting met de ander die morele verantwoordelijkheid oproept.",
+      "score": 80,
+      "feedback": "Your answer captures the essence of Levinas' concept of the 'gelaat' by highlighting the moral responsibility that arises from the encounter with the Other. However, it would benefit from a more detailed explanation of how this encounter is foundational to Levinas' ethics and the implications of the face-to-face relationship.",
+      "key_points_covered": [
+        "Direct encounter with the Other",
+        "Moral responsibility"
+      ],
+      "key_points_missed": [
+        "The significance of the face as a representation of vulnerability and openness",
+        "The idea that the face commands ethical response",
+        "The broader context of Levinas' philosophy regarding ethics and alterity"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat betekent het 'gelaat' als ethisch imperatief in Levinas' denken?",
+      "type": "open",
+      "userAnswer": "Het gelaat roept op om de ander te respecteren en geen geweld te doen.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of the ethical imperative of the 'gelaat' in Levinas' philosophy by emphasizing respect for the other and the prohibition of violence. However, it would benefit from a deeper exploration of the concept, such as the idea of the face as a call to responsibility and the implications of ethical relations. Overall, a solid understanding is demonstrated.",
+      "key_points_covered": [
+        "Respect for the other",
+        "Prohibition of violence"
+      ],
+      "key_points_missed": [
+        "The face as a call to responsibility",
+        "The relational aspect of ethics in Levinas' thinking",
+        "The significance of the face in establishing ethical relations"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is de betekenis van 'il-y-a' in de context van Levinas' filosofie?",
+      "type": "open",
+      "userAnswer": "Het verwijst naar een anonieme vorm van bestaan of aanwezigheid.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies 'il-y-a' as relating to an anonymous form of existence or presence, which is a key aspect of Levinas' philosophy. However, a more comprehensive explanation of its implications in terms of ethical responsibility and the relationship to the Other would strengthen your response.",
+      "key_points_covered": [
+        "Anonymous form of existence",
+        "Presence"
+      ],
+      "key_points_missed": [
+        "Ethical implications of 'il-y-a'",
+        "Relationship to the Other",
+        "Context within Levinas' broader philosophical framework"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Hoe verhoudt de ervaring van 'er-zijn' zich tot de morele verantwoordelijkheid volgens Levinas?",
+      "type": "open",
+      "userAnswer": "Het besef van bestaan leidt tot verantwoordelijkheid tegenover anderen.",
+      "score": 75,
+      "feedback": "Your answer captures the essential idea that the awareness of existence ('er-zijn') leads to moral responsibility towards others, which is a fundamental concept in Levinas' philosophy. However, it would have been beneficial to elaborate on how this relationship specifically manifests in terms of ethical obligations or the notion of the 'Other' as described by Levinas.",
+      "key_points_covered": [
+        "Besef van bestaan leidt tot verantwoordelijkheid",
+        "Verantwoordelijkheid tegenover anderen"
+      ],
+      "key_points_missed": [
+        "Uitleg over de relatie tussen 'er-zijn' en de 'Andere'",
+        "Specifieke ethische verplichtingen die voortkomen uit deze verantwoordelijkheid"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat bedoelt Levinas met de 'intimiteit' die ontsloten wordt in de erkenning van de ander?",
+      "type": "open",
+      "userAnswer": "Dat in de ontmoeting met de ander een persoonlijke relatie ontstaat.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of Levinas' idea of 'intimiteit' as it relates to the personal relationship that emerges in the encounter with the other. However, it would benefit from a deeper exploration of how this recognition leads to ethical responsibility and the significance of the other in shaping one's identity.",
+      "key_points_covered": [
+        "Personal relationship",
+        "Encounter with the other"
+      ],
+      "key_points_missed": [
+        "Ethical responsibility in recognition",
+        "The transformative impact of the other on self-identity",
+        "The philosophical context of Levinas' thought"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Noem enkele manieren waarop Levinas' denken kan worden toegepast op hedendaagse ethische vraagstukken.",
+      "type": "open",
+      "userAnswer": "Bijvoorbeeld bij vluchtelingen, mensenrechten of zorgethiek.",
+      "score": 75,
+      "feedback": "Your answer identifies relevant contemporary ethical issues where Levinas' thinking can be applied, such as refugees and human rights. However, it would benefit from a deeper exploration of how his philosophy specifically relates to these topics, particularly in terms of responsibility and the ethical relationship with the 'Other'.",
+      "key_points_covered": [
+        "Refugees",
+        "Human rights"
+      ],
+      "key_points_missed": [
+        "Zorgethiek (care ethics) explanation",
+        "Connection between Levinas' philosophy and ethical implications",
+        "Specific examples of application in contemporary contexts"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is het verschil tussen de benadering van Abraham en Odysseus volgens Levinas?",
+      "type": "open",
+      "userAnswer": "Abraham staat voor openheid naar de ander, Odysseus voor terugkeer naar zichzelf.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the fundamental difference between Abraham and Odysseus in terms of openness to the other versus self-centeredness. However, it could be enhanced by providing more context about how Levinas articulates these concepts and their implications for ethical relationships.",
+      "key_points_covered": [
+        "Abraham represents openness to the other",
+        "Odysseus represents a return to oneself"
+      ],
+      "key_points_missed": [
+        "Explanation of Levinas' philosophical framework",
+        "Discussion of the ethical implications of each figure",
+        "Examples or quotes from Levinas to support the analysis"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Waarom beschrijft Levinas het gelaat als een universeel karakter?",
+      "type": "open",
+      "userAnswer": "Omdat elke mens een gelaat heeft dat morele betekenis heeft.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that every person has a face that carries moral significance, which aligns with Levinas' philosophy. However, it would have been beneficial to elaborate on how this universality relates to ethical responsibility and the encounter with the Other.",
+      "key_points_covered": [
+        "Every person has a face",
+        "The face has moral significance"
+      ],
+      "key_points_missed": [
+        "Explanation of the ethical implications of the face",
+        "Connection to the concept of the Other in Levinas' philosophy",
+        "Discussion on universality beyond individual moral meaning"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Hoe beïnvloedt Levinas' kritiek op de Westerse filosofie onze kijk op ethiek?",
+      "type": "open",
+      "userAnswer": "Het plaatst verantwoordelijkheid voor de ander centraal in ethiek.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the centrality of responsibility for the other in Levinas' ethical framework, which is a significant aspect of his critique of Western philosophy. However, expanding on how this perspective contrasts with traditional Western ethics or mentioning specific concepts like 'the face of the other' would strengthen your response.",
+      "key_points_covered": [
+        "Centrality of responsibility for the other in ethics"
+      ],
+      "key_points_missed": [
+        "Contrast with traditional Western ethics",
+        "Concept of 'the face of the other'",
+        "Implications for ethical relationships and decision-making"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat houdt de term 'erkenning van de ander als ander' in?",
+      "type": "open",
+      "userAnswer": "Dat men de ander respecteert als verschillend en niet reduceert tot zichzelf.",
+      "score": 80,
+      "feedback": "Your answer captures the essence of the term 'erkenning van de ander als ander' by emphasizing respect for the other as different. However, it could be strengthened by mentioning the importance of mutual recognition in identity formation, which is a key aspect of this concept in Belgian law and philosophy.",
+      "key_points_covered": [
+        "Respect for the other as different",
+        "Not reducing the other to oneself"
+      ],
+      "key_points_missed": [
+        "Mutual recognition in identity formation",
+        "The philosophical context of recognition"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat zijn de implicaties van Levinas' denken voor de manier waarop we met anderen omgaan?",
+      "type": "open",
+      "userAnswer": "Dat we meer verantwoordelijkheid moeten nemen voor andere mensen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the importance of taking responsibility for others, which aligns with Levinas' emphasis on ethical relations. However, it would benefit from a deeper exploration of how this responsibility manifests in interpersonal relationships and the implications for empathy and ethical obligations.",
+      "key_points_covered": [
+        "Verantwoordelijkheid voor andere mensen"
+      ],
+      "key_points_missed": [
+        "De rol van empathie in interpersoonlijke relaties",
+        "De ethische verplichtingen die voortkomen uit Levinas' denken",
+        "De impact van deze verantwoordelijkheden op sociale interacties"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wie is Emmanuel Levinas en wat zijn zijn belangrijkste werken?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt er bedoeld met de 'zinloosheid' in Levinas' denken?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de twee belangrijke tegenstellingen die Levinas bespreekt in zijn kritiek op de Westerse filosofie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Leg het concept van het 'gelaat' uit volgens Levinas.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat betekent het 'gelaat' als ethisch imperatief in Levinas' denken?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'il-y-a' in de context van Levinas' filosofie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Hoe verhoudt de ervaring van 'er-zijn' zich tot de morele verantwoordelijkheid volgens Levinas?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat bedoelt Levinas met de 'intimiteit' die ontsloten wordt in de erkenning van de ander?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem enkele manieren waarop Levinas' denken kan worden toegepast op hedendaagse ethische vraagstukken.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen de benadering van Abraham en Odysseus volgens Levinas?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Waarom beschrijft Levinas het gelaat als een universeel karakter?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Hoe beïnvloedt Levinas' kritiek op de Westerse filosofie onze kijk op ethiek?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'erkenning van de ander als ander' in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de implicaties van Levinas' denken voor de manier waarop we met anderen omgaan?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772624419074",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

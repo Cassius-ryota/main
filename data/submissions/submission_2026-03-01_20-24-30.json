@@ -1,0 +1,380 @@
+{
+  "submitted_at": "2026-03-06T20:24:30.270Z",
+  "module_ids": [
+    "mod_1772643453727"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 77,
+  "overall_score": 77,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt verstaan onder wilsautonomie in het Belgische recht?",
+      "type": "open",
+      "userAnswer": "Dat partijen vrij zijn om hun rechten en verplichtingen zelf te bepalen door een overeenkomst te sluiten.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies the essence of wilsautonomie as the freedom of parties to determine their rights and obligations through a contract. However, it would have been beneficial to mention that this principle is rooted in Article 1134 of the Belgian Civil Code, which emphasizes the binding nature of agreements between parties.",
+      "key_points_covered": [
+        "Freedom of parties",
+        "Determining rights and obligations",
+        "Contractual agreement"
+      ],
+      "key_points_missed": [
+        "Reference to Article 1134 of the Belgian Civil Code",
+        "Implications of wilsautonomie in contract law"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Noem de drie facetten van de bindende kracht van een contract volgens het oude Burgerlijk Wetboek (OBW).",
+      "type": "open",
+      "userAnswer": "Bindende kracht tussen partijen, uitvoering te goeder trouw en tegenwerpelijkheid aan derden.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the binding force of contracts between parties and the principle of good faith in execution. However, the third aspect you mentioned, 'tegenwerpelijkheid aan derden', is not a direct facet of the binding force itself but rather relates to the effects of contracts on third parties. Consider clarifying the distinction between these concepts in future responses.",
+      "key_points_covered": [
+        "Bindende kracht tussen partijen",
+        "Uitvoering te goeder trouw"
+      ],
+      "key_points_missed": [
+        "De derde facet van bindende kracht volgens het OBW, zoals 'de onherroepelijkheid van de overeenkomst' of 'de verplichting tot nakoming'"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat houdt de contractvrijheid in volgens het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Dat partijen vrij zijn om te beslissen of ze een contract sluiten en met wie.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that parties have the freedom to decide whether to enter into a contract and with whom, which is a fundamental aspect of contract freedom in Belgian law. However, you could enhance your response by mentioning that this freedom is also subject to certain limitations, such as public policy and good morals, as outlined in the Belgian Civil Code (Burgerlijk Wetboek).",
+      "key_points_covered": [
+        "Parties' freedom to decide whether to enter into a contract",
+        "Freedom to choose with whom to contract"
+      ],
+      "key_points_missed": [
+        "Limitations of contract freedom (public policy, good morals)",
+        "The principle of good faith in contractual relationships"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke rol speelt de staat in de context van wilsautonomie?",
+      "type": "open",
+      "userAnswer": "De staat kan grenzen stellen aan contractvrijheid via wetten en regels.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the state can impose limits on contract freedom through laws and regulations, which is a key aspect of wilsautonomie. However, it would have been beneficial to elaborate on specific examples of how Belgian law regulates this autonomy, such as consumer protection laws or public policy considerations.",
+      "key_points_covered": [
+        "De staat kan grenzen stellen aan contractvrijheid",
+        "Wetten en regels zijn betrokken bij wilsautonomie"
+      ],
+      "key_points_missed": [
+        "Specifieke voorbeelden van Belgische wetgeving",
+        "De balans tussen wilsautonomie en bescherming van zwakkere partijen"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is het consensualisme in het Belgische contractenrecht?",
+      "type": "open",
+      "userAnswer": "Dat een contract tot stand komt door loutere wilsovereenstemming van partijen.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies that consensualisme in Belgian contract law refers to the establishment of a contract through the mere agreement of the parties involved. However, it would be beneficial to mention that this principle is rooted in Article 1101 of the Belgian Civil Code, which emphasizes the importance of mutual consent in contract formation.",
+      "key_points_covered": [
+        "Contract formation through will agreement",
+        "Concept of consensualisme"
+      ],
+      "key_points_missed": [
+        "Reference to Article 1101 of the Belgian Civil Code",
+        "Explanation of the implications of consensualisme in contract law"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Noem een voorbeeld van een beperking op de contractvrijheid in België.",
+      "type": "open",
+      "userAnswer": "Consumentenbescherming of dwingende wetgeving.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies 'consumentenbescherming' (consumer protection) and 'dwingende wetgeving' (mandatory legislation) as limitations on contractual freedom in Belgium. However, providing a specific example or context for these concepts would strengthen your response.",
+      "key_points_covered": [
+        "Consumentenbescherming",
+        "Dwingende wetgeving"
+      ],
+      "key_points_missed": [
+        "Specific examples of consumer protection laws (e.g., Wet op de Marktpraktijken)",
+        "Explanation of how these limitations affect contract freedom"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is de betekenis van art. 1134, lid 1 OBW?",
+      "type": "open",
+      "userAnswer": "Dat overeenkomsten die wettig zijn aangegaan de partijen binden als wet.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies that legally entered agreements bind the parties like a law, which reflects the essence of Article 1134, paragraph 1 of the Belgian Civil Code (Burgerlijk Wetboek). However, you could have elaborated on the concept of 'bindende kracht' and the implications of this binding nature in contractual relationships for a more complete answer.",
+      "key_points_covered": [
+        "Overeenkomsten die wettig zijn aangegaan binden de partijen",
+        "De binding van overeenkomsten als een wet"
+      ],
+      "key_points_missed": [
+        "Uitleg over de betekenis van 'bindende kracht'",
+        "Implicaties van de bindende kracht in contractuele relaties"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat wordt verstaan onder de tegenwerpelijkheid van een contract voor derden?",
+      "type": "open",
+      "userAnswer": "Dat derden rekening moeten houden met het bestaan van een contract.",
+      "score": 70,
+      "feedback": "The student correctly identifies that third parties must consider the existence of a contract, which touches on the concept of tegenwerpelijkheid. However, the answer lacks detail on how this principle operates under Belgian law, such as the implications of Article 1123 of the Belgian Civil Code regarding the rights of third parties. More elaboration on the effects of tegenwerpelijkheid would strengthen the response.",
+      "key_points_covered": [
+        "Derden moeten rekening houden met het bestaan van een contract"
+      ],
+      "key_points_missed": [
+        "Uitleg over de juridische basis van tegenwerpelijkheid",
+        "Verwijzing naar relevante artikelen van het Burgerlijk Wetboek",
+        "Gevolgen van tegenwerpelijkheid voor derden"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is het verschil tussen dwingend recht en facultatief recht in het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Dwingend recht kan niet worden afgeweken, facultatief recht wel.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the fundamental distinction between dwingend recht (mandatory law) and facultatief recht (discretionary law) in Belgian law, noting that one cannot be deviated from while the other can. However, a more comprehensive explanation including examples or implications of each type of law would enhance your answer.",
+      "key_points_covered": [
+        "Dwingend recht cannot be deviated from",
+        "Facultatief recht can be deviated from"
+      ],
+      "key_points_missed": [
+        "Examples of dwingend and facultatief recht",
+        "Implications of each type of law in legal practice"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat zijn de gevolgen van misbruik van omstandigheden volgens art. 5.37 BW?",
+      "type": "open",
+      "userAnswer": "Het contract kan aangepast of vernietigd worden.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that a contract can be adjusted or annulled due to misbruik van omstandigheden, which is a key consequence under Article 5.37 BW. However, it would have been beneficial to elaborate on the conditions that constitute misbruik van omstandigheden and the implications for the parties involved.",
+      "key_points_covered": [
+        "Contract kan aangepast worden",
+        "Contract kan vernietigd worden"
+      ],
+      "key_points_missed": [
+        "Uitleg over wat misbruik van omstandigheden inhoudt",
+        "Voorwaarden voor het vaststellen van misbruik van omstandigheden",
+        "Gevolgen voor de betrokken partijen"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat houdt de matigende functie van goede trouw in?",
+      "type": "open",
+      "userAnswer": "Dat partijen hun rechten redelijk en eerlijk moeten uitoefenen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that parties must exercise their rights reasonably and fairly, which aligns with the principle of good faith (goede trouw) in Belgian law. However, you could have elaborated on how good faith also involves the obligation to act in accordance with the expectations of the other party and to avoid causing harm. Including references to relevant articles, such as Article 1134 of the Belgian Civil Code, would strengthen your response.",
+      "key_points_covered": [
+        "Parties must exercise their rights reasonably",
+        "Parties must act fairly"
+      ],
+      "key_points_missed": [
+        "Obligation to act in accordance with the expectations of the other party",
+        "Avoiding harm to the other party",
+        "Reference to relevant legal articles or principles"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Noem twee voorbeelden van situaties waarin een rechter kan ingrijpen in de uitvoering van een contract.",
+      "type": "open",
+      "userAnswer": "Bij misbruik van recht en bij onredelijke contractvoorwaarden.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two situations where a judge can intervene in contract execution: abuse of rights and unreasonable contract terms. However, it would have been beneficial to elaborate on these concepts or provide additional examples, such as situations involving public interest or fraud.",
+      "key_points_covered": [
+        "Misbruik van recht",
+        "Onredelijke contractvoorwaarden"
+      ],
+      "key_points_missed": [
+        "Interventie bij openbare orde",
+        "Interventie bij bedrog of dwaling"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat zijn de gevolgen van het verbod op rechtsmisbruik volgens art. 1.10 BW?",
+      "type": "open",
+      "userAnswer": "Dat een recht niet mag worden uitgeoefend op een manier die anderen schaadt.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that the exercise of a right should not harm others, which aligns with the principle of abuse of rights as outlined in Article 1.10 BW. However, you could enhance your response by mentioning specific consequences of such abuse, such as the potential for a court to deny the right or the obligation to compensate for damages.",
+      "key_points_covered": [
+        "A right should not be exercised in a way that harms others"
+      ],
+      "key_points_missed": [
+        "Specific consequences of abuse of rights under Article 1.10 BW",
+        "Examples of what constitutes rechtsmisbruik",
+        "The legal context or implications of the prohibition on abuse of rights"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is het belang van schriftelijke contracten volgens het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Ze dienen als bewijs van de overeenkomst.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that written contracts serve as evidence of the agreement, which is a fundamental principle under Belgian law (Art. 1317 BW). However, you could have expanded on other important aspects, such as the clarity they provide in terms of obligations and rights, and their role in preventing disputes.",
+      "key_points_covered": [
+        "Written contracts serve as evidence of the agreement."
+      ],
+      "key_points_missed": [
+        "Clarity of obligations and rights.",
+        "Prevention of disputes.",
+        "Legal enforceability and formal requirements under Belgian law."
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Hoe wordt de werkelijke wil van partijen vastgesteld bij de interpretatie van een contract?",
+      "type": "open",
+      "userAnswer": "Door te kijken naar de bedoeling van partijen en de omstandigheden van het contract.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the intention of the parties and the circumstances surrounding the contract are important for interpretation. However, you could enhance your response by mentioning specific principles from Belgian law, such as the relevance of the 'goede trouw' (good faith) principle and the importance of the written text of the contract as per Article 1134 of the Belgian Civil Code.",
+      "key_points_covered": [
+        "Intention of the parties",
+        "Circumstances of the contract"
+      ],
+      "key_points_missed": [
+        "Reference to 'goede trouw' (good faith)",
+        "Importance of the written text as per Article 1134 of the Belgian Civil Code"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt verstaan onder wilsautonomie in het Belgische recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Noem de drie facetten van de bindende kracht van een contract volgens het oude Burgerlijk Wetboek (OBW).",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de contractvrijheid in volgens het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de staat in de context van wilsautonomie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het consensualisme in het Belgische contractenrecht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Noem een voorbeeld van een beperking op de contractvrijheid in België.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van art. 1134, lid 1 OBW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt verstaan onder de tegenwerpelijkheid van een contract voor derden?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen dwingend recht en facultatief recht in het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van misbruik van omstandigheden volgens art. 5.37 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de matigende functie van goede trouw in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem twee voorbeelden van situaties waarin een rechter kan ingrijpen in de uitvoering van een contract.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van het verbod op rechtsmisbruik volgens art. 1.10 BW?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat is het belang van schriftelijke contracten volgens het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de werkelijke wil van partijen vastgesteld bij de interpretatie van een contract?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643453727",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

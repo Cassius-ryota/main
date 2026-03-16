@@ -1,0 +1,371 @@
+{
+  "submitted_at": "2026-03-06T20:35:54.875Z",
+  "module_ids": [
+    "mod_1772548704420"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 78,
+  "overall_score": 78,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de twee hoofdtypen van bronnen van het bestuursrecht volgens Prof. Steven Lierman?",
+      "type": "open",
+      "userAnswer": "Geschreven bronnen en ongeschreven bronnen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the two main types of sources of administrative law as written and unwritten sources. However, it would have been beneficial to provide examples or further clarification on what constitutes these sources according to Prof. Steven Lierman.",
+      "key_points_covered": [
+        "Geschreven bronnen",
+        "Ongeschreven bronnen"
+      ],
+      "key_points_missed": [
+        "Voorbeelden van geschreven en ongeschreven bronnen",
+        "Uitleg over de relevantie of toepassing van deze bronnen in het bestuursrecht"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat houdt de suprematie van internationaal recht in volgens het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Dat internationaal recht voorrang heeft op nationale wetten.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that international law takes precedence over national laws, which is a fundamental principle in Belgian law. However, it would have been beneficial to mention the specific legal framework or articles, such as Article 34 of the Belgian Constitution, which establishes the supremacy of international treaties over domestic legislation.",
+      "key_points_covered": [
+        "International law has precedence over national laws"
+      ],
+      "key_points_missed": [
+        "Reference to the Belgian Constitution or specific legal articles",
+        "Explanation of the implications of this supremacy"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Noem één voorbeeld van een internationaal verdrag dat van belang is voor de toegang tot informatie inzake milieuaangelegenheden.",
+      "type": "open",
+      "userAnswer": "Het Verdrag van Aarhus.",
+      "score": 90,
+      "feedback": "Your answer correctly identifies the Aarhus Convention, which is indeed a significant international treaty concerning access to information on environmental matters. However, providing a brief explanation of its relevance or purpose could have strengthened your response.",
+      "key_points_covered": [
+        "Identification of the Aarhus Convention",
+        "Relevance to environmental information access"
+      ],
+      "key_points_missed": [
+        "Explanation of the treaty's significance or key provisions"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke artikelen in de Grondwet waarborgen de gelijkheid en non-discriminatie van burgers?",
+      "type": "open",
+      "userAnswer": "Artikelen 10 en 11 van de Grondwet.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies Artikelen 10 en 11 van de Grondwet, which indeed address equality and non-discrimination. However, mentioning Artikel 14, which also emphasizes the principle of non-discrimination, would have strengthened your response.",
+      "key_points_covered": [
+        "Artikel 10 - recht op gelijkheid",
+        "Artikel 11 - bescherming tegen discriminatie"
+      ],
+      "key_points_missed": [
+        "Artikel 14 - non-discriminatie in de Grondwet"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is de rol van de Koning volgens artikel 108 van de Grondwet?",
+      "type": "open",
+      "userAnswer": "De Koning voert de wetten uit.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the King executes the laws, which is a fundamental aspect of Article 108 of the Belgian Constitution. However, it would have been beneficial to mention the King's role in the appointment of ministers and the ceremonial aspects of his duties to provide a more comprehensive understanding.",
+      "key_points_covered": [
+        "De Koning voert de wetten uit"
+      ],
+      "key_points_missed": [
+        "De rol van de Koning bij de benoeming van ministers",
+        "Ceremoniële taken van de Koning"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat wordt verstaan onder een wet in materiële zin?",
+      "type": "open",
+      "userAnswer": "Een regel die algemeen bindend is voor burgers.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a law in a material sense is a rule that is generally binding for citizens, which is a key aspect of the definition. However, it would have been beneficial to mention that such laws are enacted by a competent authority and are intended to regulate behavior in society, which is essential for a complete understanding.",
+      "key_points_covered": [
+        "Generally binding rule",
+        "Applicable to citizens"
+      ],
+      "key_points_missed": [
+        "Enacted by a competent authority",
+        "Regulates behavior in society"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is het verschil tussen organieke besluiten en individuele besluiten?",
+      "type": "open",
+      "userAnswer": "Organieke besluiten bevatten algemene regels, individuele besluiten gelden voor één persoon.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies the distinction between organieke besluiten and individuele besluiten, noting that the former contains general rules while the latter applies to individuals. However, you could enhance your answer by mentioning that organieke besluiten often relate to the organization of public authorities and that individuele besluiten can be administrative acts affecting specific rights or obligations.",
+      "key_points_covered": [
+        "Organieke besluiten contain general rules",
+        "Individuele besluiten apply to one person"
+      ],
+      "key_points_missed": [
+        "Organieke besluiten relate to the organization of public authorities",
+        "Individuele besluiten can affect specific rights or obligations"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Welke functie heeft de Raad van State binnen het Belgisch bestuursrecht?",
+      "type": "open",
+      "userAnswer": "Hij controleert en kan administratieve beslissingen vernietigen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the Raad van State has the authority to review and annul administrative decisions, which is a key function in protecting citizens' rights under Belgian administrative law. However, you could have elaborated on its role in providing legal advice to the government and its function in ensuring compliance with the law.",
+      "key_points_covered": [
+        "Controleert administratieve beslissingen",
+        "Kan administratieve beslissingen vernietigen"
+      ],
+      "key_points_missed": [
+        "Adviesfunctie voor de overheid",
+        "Rol in rechtsbescherming van de burger"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat zijn omzendbrieven en wat is hun juridische status in België?",
+      "type": "open",
+      "userAnswer": "Richtlijnen voor de administratie die meestal niet juridisch bindend zijn.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies omzendbrieven as guidelines for administration, which is a key aspect of their function. However, you missed mentioning their non-binding nature in more detail and the fact that they can influence administrative practice, which is important for understanding their legal status in Belgium.",
+      "key_points_covered": [
+        "Omzendbrieven zijn richtlijnen voor de administratie",
+        "Meestal niet juridisch bindend"
+      ],
+      "key_points_missed": [
+        "De invloed van omzendbrieven op administratieve praktijk",
+        "Specifieke verwijzingen naar relevante Belgische wetgeving of principes"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Noem één beginsel van behoorlijk bestuur dat van toepassing is in het Belgisch recht.",
+      "type": "open",
+      "userAnswer": "Het gelijkheidsbeginsel.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies the principle of equality (gelijkheidsbeginsel) as a key tenet of good governance in Belgian law. This principle is indeed fundamental, but it would have been beneficial to provide a brief explanation or context regarding its application or significance.",
+      "key_points_covered": [
+        "Gelijkheidsbeginsel (principle of equality)"
+      ],
+      "key_points_missed": [
+        "Explanation of the principle's significance or application in Belgian law",
+        "Other principles of good governance (e.g., legal certainty, proportionality)"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat houdt het begrip 'decentralisatie' in zoals vermeld in de Grondwet?",
+      "type": "open",
+      "userAnswer": "Dat bevoegdheden worden overgedragen aan lokale besturen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that decentralization involves the transfer of powers to local authorities, which is a key aspect of the concept in Belgian law. However, it would have been beneficial to mention that this principle is enshrined in Article 162 of the Belgian Constitution, which emphasizes the importance of local governance and autonomy.",
+      "key_points_covered": [
+        "Transfer of powers",
+        "Local authorities"
+      ],
+      "key_points_missed": [
+        "Reference to Article 162 of the Belgian Constitution",
+        "The concept of local governance and autonomy"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat is de functie van de omzendbrief van 8 juli 1997 betreffende gewestplannen?",
+      "type": "open",
+      "userAnswer": "Het geeft richtlijnen voor de toepassing van gewestplannen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that the omzendbrief provides guidelines for the application of gewestplannen. However, it would have been beneficial to mention the specific purpose of these guidelines, such as ensuring consistency in regional planning and decision-making across municipalities.",
+      "key_points_covered": [
+        "Provides guidelines for application of gewestplannen"
+      ],
+      "key_points_missed": [
+        "Purpose of ensuring consistency in regional planning",
+        "Reference to the legal framework or context of the omzendbrief"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is het doel van de wettelijke grondslag van een reglementair besluit?",
+      "type": "open",
+      "userAnswer": "Dat het besluit gebaseerd moet zijn op een wet.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that a reglementair besluit must be based on a law, which is a fundamental aspect of its legal foundation. However, you could have elaborated on the purpose of this requirement, such as ensuring legality and accountability in administrative actions.",
+      "key_points_covered": [
+        "Reglementair besluit must be based on a law"
+      ],
+      "key_points_missed": [
+        "Purpose of the legal basis (ensuring legality and accountability)",
+        "Reference to relevant Belgian legal principles (e.g., artikel 160 van de Grondwet)"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Hoe worden de bevoegdheden tussen federale en regionale overheden verdeeld volgens de Bijzondere wet tot hervorming der instellingen?",
+      "type": "open",
+      "userAnswer": "Door bevoegdheden toe te wijzen aan federale staat en gewesten.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that powers are assigned to the federal state and the regions, which is a fundamental aspect of the division of powers in Belgium. However, it lacks detail regarding the specific mechanisms or principles outlined in the Bijzondere wet tot hervorming der instellingen, such as the distinction between exclusive and concurrent powers.",
+      "key_points_covered": [
+        "Bevoegdheden toegewezen aan federale staat",
+        "Bevoegdheden toegewezen aan gewesten"
+      ],
+      "key_points_missed": [
+        "Specifieke mechanismen van bevoegdheidsverdeling",
+        "Uitleg over exclusieve en gelijktijdige bevoegdheden",
+        "Verwijzing naar de Bijzondere wet tot hervorming der instellingen"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is de betekenis van het 'zorgvuldigheidsbeginsel' binnen de beginselen van behoorlijk bestuur?",
+      "type": "open",
+      "userAnswer": "Dat de overheid beslissingen zorgvuldig moet voorbereiden.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the government must prepare decisions carefully, which is a fundamental aspect of the 'zorgvuldigheidsbeginsel'. However, it would have been beneficial to elaborate on how this principle ensures fairness and transparency in administrative actions, as well as its legal basis in Belgian law, such as Article 3:4 of the Belgian Administrative Code.",
+      "key_points_covered": [
+        "De overheid moet beslissingen zorgvuldig voorbereiden."
+      ],
+      "key_points_missed": [
+        "De rol van het zorgvuldigheidsbeginsel in het waarborgen van eerlijkheid en transparantie.",
+        "Verwijzing naar relevante wettelijke basis, zoals Artikel 3:4 van de Belgische Algemene Wet Bestuursrecht."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de twee hoofdtypen van bronnen van het bestuursrecht volgens Prof. Steven Lierman?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de suprematie van internationaal recht in volgens het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem één voorbeeld van een internationaal verdrag dat van belang is voor de toegang tot informatie inzake milieuaangelegenheden.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 90,
+      "correct": true
+    },
+    {
+      "question": "Welke artikelen in de Grondwet waarborgen de gelijkheid en non-discriminatie van burgers?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de Koning volgens artikel 108 van de Grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt verstaan onder een wet in materiële zin?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen organieke besluiten en individuele besluiten?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Welke functie heeft de Raad van State binnen het Belgisch bestuursrecht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn omzendbrieven en wat is hun juridische status in België?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem één beginsel van behoorlijk bestuur dat van toepassing is in het Belgisch recht.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het begrip 'decentralisatie' in zoals vermeld in de Grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de functie van de omzendbrief van 8 juli 1997 betreffende gewestplannen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het doel van de wettelijke grondslag van een reglementair besluit?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Hoe worden de bevoegdheden tussen federale en regionale overheden verdeeld volgens de Bijzondere wet tot hervorming der instellingen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van het 'zorgvuldigheidsbeginsel' binnen de beginselen van behoorlijk bestuur?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704420",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

@@ -1,0 +1,383 @@
+{
+  "submitted_at": "2026-03-06T20:21:56.453Z",
+  "module_ids": [
+    "mod_1772643446755"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 78,
+  "overall_score": 78,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de definitie van een contract volgens Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Een contract is een overeenkomst tussen twee of meer partijen die juridische gevolgen heeft.",
+      "score": 85,
+      "feedback": "Your definition of a contract as an agreement between two or more parties that has legal consequences is correct and captures the essence of a contract under Belgian law. However, it would have been beneficial to mention that a contract must also meet certain requirements, such as consent, capacity, and a lawful object.",
+      "key_points_covered": [
+        "Agreement between two or more parties",
+        "Legal consequences"
+      ],
+      "key_points_missed": [
+        "Requirements for validity (consent, capacity, lawful object)"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Noem de belangrijkste elementen die nodig zijn voor de totstandkoming van een meerpartijencontract.",
+      "type": "open",
+      "userAnswer": "Overeenstemming van wil, minstens twee partijen en een bepaald voorwerp.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the need for the agreement of wills (overeenstemming van wil), the requirement for at least two parties, and the necessity of a certain object (bepaald voorwerp) in a multi-party contract. However, you could have mentioned the importance of capacity to contract and the legality of the object, which are also essential elements under Belgian law.",
+      "key_points_covered": [
+        "Overeenstemming van wil",
+        "Minstens twee partijen",
+        "Bepaald voorwerp"
+      ],
+      "key_points_missed": [
+        "Capaciteit om te contracteren",
+        "Wettigheid van het voorwerp"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is het verschil tussen een eenzijdig contract en een wederkerig contract?",
+      "type": "open",
+      "userAnswer": "Bij een eenzijdig contract heeft één partij verplichtingen, bij een wederkerig contract hebben beide partijen verplichtingen.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies the main distinction between a eenzijdig contract and a wederkerig contract, noting that in a one-sided contract, only one party has obligations while both parties have obligations in a reciprocal contract. However, you could enhance your answer by mentioning examples or the legal implications of each type of contract under Belgian law, such as the relevance of Articles 1101 and 1102 of the Belgian Civil Code.",
+      "key_points_covered": [
+        "Eenzijdig contract involves obligations for one party",
+        "Wederkerig contract involves obligations for both parties"
+      ],
+      "key_points_missed": [
+        "Examples of each type of contract",
+        "Legal implications or references to relevant Belgian law"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Leg uit wat een contract onder bezwarende titel inhoudt.",
+      "type": "open",
+      "userAnswer": "Een contract waarbij beide partijen een voordeel krijgen in ruil voor een prestatie.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a contract under a burdensome title involves mutual benefits for both parties. However, it lacks specificity regarding the legal definition and implications of such contracts under Belgian law, particularly the requirement that each party provides a performance that has value. Including references to relevant legal principles would strengthen your response.",
+      "key_points_covered": [
+        "Mutual benefits for both parties",
+        "Exchange of performance"
+      ],
+      "key_points_missed": [
+        "Specific definition of 'contract under burdensome title'",
+        "Reference to Belgian legal principles or statutes",
+        "Importance of the value of the performances exchanged"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat zijn de kenmerken van een contract van bepaalde duur volgens Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Het contract loopt voor een vastgestelde periode en eindigt meestal na die termijn.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a contract of definite duration runs for a specified period and ends after that term. However, it would benefit from mentioning additional characteristics, such as the requirement of a clear start and end date and the implications of non-renewal under Belgian law.",
+      "key_points_covered": [
+        "Contract runs for a fixed period",
+        "Ends after the specified term"
+      ],
+      "key_points_missed": [
+        "Clear start and end date",
+        "Implications of non-renewal",
+        "Legal basis under the Belgian Civil Code (e.g., Article 1134)"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Geef een voorbeeld van een morele verbintenis en leg uit waarom deze niet afdwingbaar is.",
+      "type": "open",
+      "userAnswer": "Bijvoorbeeld een belofte om iemand financieel te helpen; het is moreel maar niet juridisch afdwingbaar.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies a moral obligation with the example of a promise to provide financial help, which is a good start. However, you could enhance your explanation by elaborating on why moral obligations are not legally enforceable, such as the absence of legal consequences or the lack of a formal contract.",
+      "key_points_covered": [
+        "Example of a moral obligation",
+        "Recognition that it is not legally enforceable"
+      ],
+      "key_points_missed": [
+        "Explanation of why moral obligations are not enforceable under Belgian law",
+        "Discussion of the distinction between moral and legal obligations"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat verstaat men onder een raamcontract?",
+      "type": "open",
+      "userAnswer": "Een overeenkomst die de algemene voorwaarden vastlegt voor toekomstige contracten.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a raamcontract establishes general conditions for future contracts, which is a key aspect of this type of agreement. However, it would be beneficial to mention that a raamcontract can also specify the duration and scope of the future contracts, as well as the flexibility it provides in negotiating specific terms later on.",
+      "key_points_covered": [
+        "Establishes general conditions",
+        "Applies to future contracts"
+      ],
+      "key_points_missed": [
+        "Duration and scope of the raamcontract",
+        "Flexibility in negotiating specific terms"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat zijn de voorwaarden voor het sluiten van een huurcontract volgens het Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Overeenstemming tussen partijen, een huurprijs en een goed dat verhuurd wordt.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the essential elements for forming a lease agreement under Belgian law, including the need for agreement between parties, a rental price, and a property to be leased. However, you could have mentioned the requirement of a written contract for leases longer than 9 years and the necessity of the parties having legal capacity.",
+      "key_points_covered": [
+        "Overeenstemming tussen partijen",
+        "Huurprijs",
+        "Goed dat verhuurd wordt"
+      ],
+      "key_points_missed": [
+        "Schriftelijke overeenkomst voor huurcontracten langer dan 9 jaar",
+        "Juridische capaciteit van de partijen"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Noem twee soorten contracten die onder de bepalingen van Boek 5 vallen.",
+      "type": "open",
+      "userAnswer": "Koopcontract en huurcontract.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two types of contracts that fall under the provisions of Book 5 of the Belgian Civil Code: the sale contract (koopcontract) and the lease contract (huurcontract). However, it would have been beneficial to mention that Book 5 encompasses various other types of contracts as well, such as loan contracts or service contracts.",
+      "key_points_covered": [
+        "Koopcontract",
+        "Huurcontract"
+      ],
+      "key_points_missed": [
+        "Mention of other types of contracts under Book 5",
+        "Reference to the specific provisions or principles of Book 5"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is het verschil tussen een benoemd en een onbenoemd contract?",
+      "type": "open",
+      "userAnswer": "Een benoemd contract is wettelijk geregeld, een onbenoemd contract niet specifiek.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a benoemd contract is legally regulated, while an onbenoemd contract is not specifically defined by law. However, it would have been beneficial to elaborate on examples of each type of contract and their implications under Belgian law, such as the fact that benoemde contracten are defined in the Belgian Civil Code (Burgerlijk Wetboek).",
+      "key_points_covered": [
+        "Benoemd contract is legally regulated",
+        "Onbenoemd contract is not specifically defined"
+      ],
+      "key_points_missed": [
+        "Examples of benoemd and onbenoemd contracts",
+        "Implications of each type under Belgian law",
+        "Reference to relevant articles in the Belgian Civil Code"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Geef een voorbeeld van een kanscontract en leg het concept uit.",
+      "type": "open",
+      "userAnswer": "Een verzekeringscontract; het resultaat hangt af van een onzekere gebeurtenis.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies an insurance contract as an example of a chance contract and acknowledges the dependence on an uncertain event. However, a more thorough explanation of the concept of a chance contract, including its definition and the legal implications under Belgian law, would strengthen your response.",
+      "key_points_covered": [
+        "Identified an insurance contract as an example of a chance contract",
+        "Mentioned the dependence on an uncertain event"
+      ],
+      "key_points_missed": [
+        "Definition of a chance contract",
+        "Legal implications or characteristics under Belgian law (e.g., Article 1966 of the Belgian Civil Code regarding chance contracts)"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat houdt het begrip 'intuitu personae' in bij contracten?",
+      "type": "open",
+      "userAnswer": "Dat het contract gesloten wordt omwille van de persoon van één van de partijen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that 'intuitu personae' refers to contracts being formed based on the personal qualities of one of the parties. However, it would have been beneficial to elaborate on its implications, such as the idea that these contracts are typically non-transferable and rely heavily on the trust and relationship between the parties involved.",
+      "key_points_covered": [
+        "Contract is based on the person of one of the parties"
+      ],
+      "key_points_missed": [
+        "Implications of non-transferability",
+        "Importance of trust and personal relationship in such contracts"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat zijn de eisen voor de geldigheid van een contract volgens Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Toestemming van partijen, een voorwerp en een geoorloofde oorzaak.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies three essential elements for the validity of a contract under Belgian law: the consent of the parties, a lawful object (voorwerp), and a lawful cause (geoorloofde oorzaak). However, you could have elaborated on the requirement for the parties to have legal capacity and the necessity of a certain form for specific types of contracts, which are also important aspects of contract validity.",
+      "key_points_covered": [
+        "Toestemming van partijen",
+        "Een voorwerp",
+        "Een geoorloofde oorzaak"
+      ],
+      "key_points_missed": [
+        "Juridische capaciteit van partijen",
+        "Vereiste vorm voor bepaalde contracten"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Leg uit wat een toetredingscontract is en geef een voorbeeld.",
+      "type": "open",
+      "userAnswer": "Een contract waarbij één partij de voorwaarden bepaalt en de andere enkel kan toetreden, zoals een telecomcontract.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies a toetredingscontract as a contract where one party sets the terms and the other party can only accept them, which is a key aspect of this type of agreement. However, you could have strengthened your response by mentioning that these contracts often involve standard terms and conditions, and providing a specific example beyond a telecom contract would have enhanced your answer.",
+      "key_points_covered": [
+        "Definition of a toetredingscontract",
+        "One party sets the terms"
+      ],
+      "key_points_missed": [
+        "Mention of standard terms and conditions",
+        "A more detailed or varied example"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is een natuurlijke verbintenis en hoe verschilt deze van andere verbintenissen?",
+      "type": "open",
+      "userAnswer": "Een verbintenis die juridisch niet afdwingbaar is maar vrijwillig kan worden uitgevoerd.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that a natuurlijke verbintenis is a commitment that is not legally enforceable but can be voluntarily fulfilled. However, it would have been beneficial to elaborate on how it differs from andere verbintenissen, such as wettelijke verbintenissen, which are enforceable by law. Including a reference to the relevant legal principles from the Belgische wetgeving would strengthen your response.",
+      "key_points_covered": [
+        "Natuurlijke verbintenis is niet afdwingbaar",
+        "Vrijwillige uitvoering is mogelijk"
+      ],
+      "key_points_missed": [
+        "Verschil met andere verbintenissen",
+        "Voorbeelden van wettelijke verbintenissen",
+        "Relevante Belgische wetgeving of principes"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de definitie van een contract volgens Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Noem de belangrijkste elementen die nodig zijn voor de totstandkoming van een meerpartijencontract.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen een eenzijdig contract en een wederkerig contract?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Leg uit wat een contract onder bezwarende titel inhoudt.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de kenmerken van een contract van bepaalde duur volgens Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Geef een voorbeeld van een morele verbintenis en leg uit waarom deze niet afdwingbaar is.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat verstaat men onder een raamcontract?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de voorwaarden voor het sluiten van een huurcontract volgens het Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem twee soorten contracten die onder de bepalingen van Boek 5 vallen.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen een benoemd en een onbenoemd contract?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Geef een voorbeeld van een kanscontract en leg het concept uit.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het begrip 'intuitu personae' in bij contracten?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de eisen voor de geldigheid van een contract volgens Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Leg uit wat een toetredingscontract is en geef een voorbeeld.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is een natuurlijke verbintenis en hoe verschilt deze van andere verbintenissen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

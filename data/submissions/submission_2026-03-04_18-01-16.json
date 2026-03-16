@@ -1,0 +1,258 @@
+{
+  "submitted_at": "2026-03-04T18:01:16.670Z",
+  "module_ids": [
+    "mod_1772643446755"
+  ],
+  "total_questions": 10,
+  "mcq_count": 10,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 100,
+  "open_avg_score": null,
+  "overall_score": 100,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de definitie van een contract volgens Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een overeenkomst waarbij slechts één persoon wilsovereenstemming heeft.",
+        "Een wilsovereenstemming tussen twee of meer personen met de bedoeling rechtsgevolgen te doen ontstaan.",
+        "Een eenzijdige rechtshandeling zonder betrokken partijen.",
+        "Een mondelinge afspraak zonder juridische gevolgen."
+      ],
+      "userAnswerText": "Een wilsovereenstemming tussen twee of meer personen met de bedoeling rechtsgevolgen te doen ontstaan.",
+      "correctAnswerText": "Een wilsovereenstemming tussen twee of meer personen met de bedoeling rechtsgevolgen te doen ontstaan.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is een kenmerk van een meerpartijencontract?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Het wordt altijd schriftelijk vastgelegd.",
+        "Het is altijd een eenzijdig contract.",
+        "Het wordt aangegaan door meer dan twee personen.",
+        "Het kan enkel door natuurlijke personen worden gesloten."
+      ],
+      "userAnswerText": "Het wordt aangegaan door meer dan twee personen.",
+      "correctAnswerText": "Het wordt aangegaan door meer dan twee personen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is een kenmerk van een eenzijdig contract?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Er zijn altijd twee wilsuitingen nodig.",
+        "Enkel de ene partij heeft verbintenissen.",
+        "Het vereist altijd notariële akte.",
+        "Het is altijd bindend voor alle partijen."
+      ],
+      "userAnswerText": "Enkel de ene partij heeft verbintenissen.",
+      "correctAnswerText": "Enkel de ene partij heeft verbintenissen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat typeert een wederkerig contract?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Er is slechts één partij die verplichtingen heeft.",
+        "Er zijn verbintenissen over en weer tussen partijen.",
+        "Het kan enkel schriftelijk worden vastgelegd.",
+        "Het is altijd onder kosteloze titel."
+      ],
+      "userAnswerText": "Er zijn verbintenissen over en weer tussen partijen.",
+      "correctAnswerText": "Er zijn verbintenissen over en weer tussen partijen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is een voorbeeld van een contract onder bezwarende titel?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een schenking.",
+        "Een huurcontract.",
+        "Een testament.",
+        "Een borgstelling."
+      ],
+      "userAnswerText": "Een huurcontract.",
+      "correctAnswerText": "Een huurcontract.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt een kanscontract in?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De prestaties zijn altijd gelijkwaardig.",
+        "De uitkomst van de prestaties hangt af van een onzekere gebeurtenis.",
+        "Het is een eenzijdig contract.",
+        "Het vereist altijd schriftelijke bevestiging."
+      ],
+      "userAnswerText": "De uitkomst van de prestaties hangt af van een onzekere gebeurtenis.",
+      "correctAnswerText": "De uitkomst van de prestaties hangt af van een onzekere gebeurtenis.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat is een belangrijk kenmerk van een raamcontract?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het is altijd eenzijdig.",
+        "Het stelt de algemene principes voor latere contracten vast.",
+        "Het kan niet gewijzigd worden.",
+        "Het is enkel van toepassing voor consumentencontracten."
+      ],
+      "userAnswerText": "Het stelt de algemene principes voor latere contracten vast.",
+      "correctAnswerText": "Het stelt de algemene principes voor latere contracten vast.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is een kenmerk van een toetredingscontract?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het wordt gezamenlijk onderhandeld door alle partijen.",
+        "Het is vooraf en eenzijdig opgesteld door één partij.",
+        "Het vereist een notariële akte.",
+        "Het is altijd onder bezwarende titel."
+      ],
+      "userAnswerText": "Het is vooraf en eenzijdig opgesteld door één partij.",
+      "correctAnswerText": "Het is vooraf en eenzijdig opgesteld door één partij.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is een natuurlijk gevolg van een mondeling contract in België?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het is altijd nietig.",
+        "Het kan geldig zijn zonder schriftelijke bevestiging.",
+        "Het vereist altijd getuigen.",
+        "Het kan enkel tussen natuurlijke personen worden gesloten."
+      ],
+      "userAnswerText": "Het kan geldig zijn zonder schriftelijke bevestiging.",
+      "correctAnswerText": "Het kan geldig zijn zonder schriftelijke bevestiging.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is een voorbeeld van een contract dat niet afdwingbaar is?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Een koopcontract.",
+        "Een huurcontract.",
+        "Een gentlemen's agreement.",
+        "Een borgstelling."
+      ],
+      "userAnswerText": "Een gentlemen's agreement.",
+      "correctAnswerText": "Een gentlemen's agreement.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de definitie van een contract volgens Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een meerpartijencontract?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een eenzijdig contract?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat typeert een wederkerig contract?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van een contract onder bezwarende titel?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt een kanscontract in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van een raamcontract?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een toetredingscontract?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een natuurlijk gevolg van een mondeling contract in België?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van een contract dat niet afdwingbaar is?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

@@ -1,0 +1,380 @@
+{
+  "submitted_at": "2026-03-06T20:39:20.728Z",
+  "module_ids": [
+    "mod_1772543215598"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 77,
+  "overall_score": 77,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de twee belangrijkste functies van de grondwet volgens de leerstof?",
+      "type": "open",
+      "userAnswer": "Het organiseren van de staat en het beschermen van rechten van burgers.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two key functions of the constitution: organizing the state and protecting citizens' rights. However, it would have been beneficial to elaborate on how these functions are implemented or provide specific examples from Belgian law to strengthen your response.",
+      "key_points_covered": [
+        "Organizing the state",
+        "Protecting rights of citizens"
+      ],
+      "key_points_missed": [
+        "Specific examples of how these functions are applied in Belgian law",
+        "The role of the constitution in establishing the rule of law"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Hoe wordt de grondwet in materiële en formele zin gedefinieerd?",
+      "type": "open",
+      "userAnswer": "Materieel: alle regels over staatsorganisatie; formeel: regels die in de grondwet zelf staan.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the distinction between the material and formal definitions of the constitution. However, it could be improved by providing more detail on what constitutes the material aspects of the constitution, such as the principles of governance and fundamental rights, as well as specifying that the formal aspect includes the legal procedures for amending the constitution.",
+      "key_points_covered": [
+        "Materieel: regels over staatsorganisatie",
+        "Formeel: regels die in de grondwet zelf staan"
+      ],
+      "key_points_missed": [
+        "Specifieke inhoud van materiële grondwet, zoals fundamentele rechten",
+        "Procedures voor wijziging van de grondwet"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat verstaan we onder de term 'volkssoevereiniteit'?",
+      "type": "open",
+      "userAnswer": "Dat de macht uiteindelijk van het volk komt.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that 'volkssoevereiniteit' refers to the idea that power ultimately resides with the people. However, it would have been beneficial to elaborate on how this principle is foundational to democratic governance in Belgium, as well as its implications for political representation and legitimacy.",
+      "key_points_covered": [
+        "De macht komt van het volk"
+      ],
+      "key_points_missed": [
+        "De relatie tussen volkssoevereiniteit en democratie",
+        "De rol van volkssoevereiniteit in de Belgische grondwet",
+        "Implicaties voor politieke vertegenwoordiging"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de horizontale machtenscheiding in?",
+      "type": "open",
+      "userAnswer": "De scheiding tussen wetgevende, uitvoerende en rechterlijke macht.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the three branches of government involved in the horizontal separation of powers: the legislative, executive, and judicial branches. However, it would have been beneficial to elaborate on how these branches interact and maintain checks and balances as part of the concept of horizontal separation of powers.",
+      "key_points_covered": [
+        "Wetgevende macht",
+        "Uitvoerende macht",
+        "Rechterlijke macht"
+      ],
+      "key_points_missed": [
+        "Interactie tussen de machten",
+        "Checks and balances",
+        "Belang van horizontale machtenscheiding in de rechtsstaat"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Noem drie kenmerken van een federale staat.",
+      "type": "open",
+      "userAnswer": "Verdeling van bevoegdheden, autonomie van deelstaten en een federale grondwet.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies three key characteristics of a federal state: the distribution of powers, the autonomy of constituent states, and the existence of a federal constitution. These elements are essential to understanding the structure of a federal state, particularly in the context of Belgian law. However, you could have elaborated on how these characteristics function specifically within the Belgian federal system for a more comprehensive answer.",
+      "key_points_covered": [
+        "Verdeling van bevoegdheden",
+        "Autonomie van deelstaten",
+        "Federale grondwet"
+      ],
+      "key_points_missed": []
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is het subsidiariteitsbeginsel?",
+      "type": "open",
+      "userAnswer": "Dat beslissingen zoveel mogelijk op een lager niveau worden genomen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the essence of the subsidiariteitsbeginsel as the principle that decisions should be made at the lowest possible level. However, it would be beneficial to elaborate on its application within the context of Belgian law, particularly how it relates to the distribution of powers between different levels of government. Overall, you captured the main idea well.",
+      "key_points_covered": [
+        "Decisions should be made at a lower level"
+      ],
+      "key_points_missed": [
+        "The principle's role in the distribution of powers in Belgium",
+        "The relationship to EU law and local governance",
+        "The implications for efficiency and local autonomy"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat zijn de belangrijkste kenmerken van een gecentraliseerde eenheidsstaat?",
+      "type": "open",
+      "userAnswer": "Alle macht ligt bij de centrale overheid en lokale besturen hebben weinig autonomie.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that in a gecentraliseerde eenheidsstaat, the central government holds the majority of power and local authorities have limited autonomy. However, you could enhance your response by mentioning the implications of this structure, such as the lack of regional representation and the uniformity of laws across the state.",
+      "key_points_covered": [
+        "Alle macht ligt bij de centrale overheid",
+        "Lokale besturen hebben weinig autonomie"
+      ],
+      "key_points_missed": [
+        "Implicaties van beperkte autonomie voor lokale besturen",
+        "Uniformiteit van wetten en beleid",
+        "Mogelijke voordelen en nadelen van een gecentraliseerde structuur"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat zijn de verschillen tussen een representatieve democratie en een directe democratie?",
+      "type": "open",
+      "userAnswer": "In representatieve democratie kiezen burgers vertegenwoordigers, in directe democratie beslissen burgers zelf.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies the fundamental difference between representative democracy and direct democracy. However, it could be improved by providing examples or elaborating on how each system functions in practice.",
+      "key_points_covered": [
+        "Burgers kiezen vertegenwoordigers in representatieve democratie",
+        "Burgers beslissen zelf in directe democratie"
+      ],
+      "key_points_missed": [
+        "Voorbeelden van representatieve democratie (bijv. verkiezingen)",
+        "Voorbeelden van directe democratie (bijv. referenda)",
+        "De rol van de overheid en wetgeving in beide systemen"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Hoe werd de grondwet beschouwd als een maatschappelijk contract?",
+      "type": "open",
+      "userAnswer": "Als een overeenkomst tussen burgers over hoe de staat georganiseerd wordt.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the constitution as an agreement among citizens regarding the organization of the state, which is a fundamental aspect of the social contract theory. However, you could enhance your response by discussing the implications of this contract, such as the protection of rights and the establishment of government authority under Belgian law.",
+      "key_points_covered": [
+        "Constitution as an agreement between citizens",
+        "Organization of the state"
+      ],
+      "key_points_missed": [
+        "Implications of the social contract (e.g., protection of rights, legitimacy of government authority)",
+        "Reference to specific Belgian legal principles or statutes related to the social contract"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is de rol van de rechterlijke controle op de wetgever?",
+      "type": "open",
+      "userAnswer": "De rechter kan wetten controleren en soms buiten toepassing laten.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the judiciary has the power to review laws and can set them aside if they are found to be in violation of higher legal norms. However, it would have been beneficial to mention the principle of 'toetsing aan de grondwet' (constitutional review) and the role of the Constitutional Court in this process for a more complete answer.",
+      "key_points_covered": [
+        "Rechter kan wetten controleren",
+        "Wetten buiten toepassing laten"
+      ],
+      "key_points_missed": [
+        "Toetsing aan de grondwet",
+        "Rol van het Grondwettelijk Hof"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is de betekenis van de term 'checks and balances' in de context van de grondwet?",
+      "type": "open",
+      "userAnswer": "Dat machten elkaar controleren en in evenwicht houden.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the essence of 'checks and balances' as the mutual control and equilibrium between powers. However, it would have been beneficial to elaborate on how this principle is implemented in the Belgian Constitution, such as the separation of powers among the legislative, executive, and judicial branches.",
+      "key_points_covered": [
+        "Mutual control of powers",
+        "Maintaining balance between powers"
+      ],
+      "key_points_missed": [
+        "Specific reference to the separation of powers",
+        "Examples of how checks and balances function in the Belgian legal system"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Waarom is de scheiding der machten belangrijk in een democratische rechtsstaat?",
+      "type": "open",
+      "userAnswer": "Om machtsmisbruik te voorkomen.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that the separation of powers is important to prevent abuse of power, which is a fundamental principle in a democratic state. However, it would have been beneficial to elaborate on how this separation ensures checks and balances among the legislative, executive, and judicial branches, as outlined in Article 33 of the Belgian Constitution.",
+      "key_points_covered": [
+        "Preventing abuse of power"
+      ],
+      "key_points_missed": [
+        "Checks and balances between branches of government",
+        "Protection of individual rights and freedoms",
+        "Ensuring accountability and transparency in governance"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Welke documenten worden genoemd als belangrijke mijlpalen in de ontwikkeling van mensenrechten?",
+      "type": "open",
+      "userAnswer": "De Magna Carta en de Verklaring van de Rechten van de Mens.",
+      "score": 70,
+      "feedback": "The student correctly identified the Magna Carta and the Verklaring van de Rechten van de Mens as important milestones in the development of human rights. However, additional key documents such as de Universele Verklaring van de Rechten van de Mens (Universal Declaration of Human Rights) and de Europese Conventie voor de Rechten van de Mens (European Convention on Human Rights) could have strengthened the answer.",
+      "key_points_covered": [
+        "Magna Carta",
+        "Verklaring van de Rechten van de Mens"
+      ],
+      "key_points_missed": [
+        "Universele Verklaring van de Rechten van de Mens",
+        "Europese Conventie voor de Rechten van de Mens"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is het onderscheid tussen een federatie en een confederatie?",
+      "type": "open",
+      "userAnswer": "In een federatie is er een sterke centrale staat, in een confederatie werken staten los samen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the main distinction between a federation and a confederation, highlighting the strength of the central authority in a federation versus the loose cooperation in a confederation. However, you could enhance your answer by mentioning that in a federation, the central government has the power to legislate directly on its citizens, while in a confederation, the member states retain their sovereignty.",
+      "key_points_covered": [
+        "Strong central state in a federation",
+        "Loose cooperation among states in a confederation"
+      ],
+      "key_points_missed": [
+        "Central government's direct legislative power in a federation",
+        "Sovereignty of member states in a confederation"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat houdt de programmatorische functie van de grondwet in?",
+      "type": "open",
+      "userAnswer": "Dat de grondwet ook doelen en richtlijnen voor de toekomst van de staat bevat.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the constitution contains goals and guidelines for the future of the state, which is a key aspect of its programmatorische functie. However, you could enhance your response by mentioning specific examples of these goals or how they guide legislative action, which would provide a more comprehensive understanding.",
+      "key_points_covered": [
+        "De grondwet bevat doelen voor de toekomst van de staat.",
+        "De grondwet biedt richtlijnen."
+      ],
+      "key_points_missed": [
+        "Specifieke voorbeelden van doelen en richtlijnen.",
+        "De rol van de programmatorische functie in de wetgeving."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de twee belangrijkste functies van de grondwet volgens de leerstof?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de grondwet in materiële en formele zin gedefinieerd?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat verstaan we onder de term 'volkssoevereiniteit'?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de horizontale machtenscheiding in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem drie kenmerken van een federale staat.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Wat is het subsidiariteitsbeginsel?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de belangrijkste kenmerken van een gecentraliseerde eenheidsstaat?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de verschillen tussen een representatieve democratie en een directe democratie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Hoe werd de grondwet beschouwd als een maatschappelijk contract?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechterlijke controle op de wetgever?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van de term 'checks and balances' in de context van de grondwet?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Waarom is de scheiding der machten belangrijk in een democratische rechtsstaat?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Welke documenten worden genoemd als belangrijke mijlpalen in de ontwikkeling van mensenrechten?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat is het onderscheid tussen een federatie en een confederatie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de programmatorische functie van de grondwet in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772543215598",
+      "score": 75,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

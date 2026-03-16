@@ -1,0 +1,387 @@
+{
+  "submitted_at": "2026-03-06T20:31:12.747Z",
+  "module_ids": [
+    "mod_1772548704509"
+  ],
+  "total_questions": 15,
+  "mcq_count": 0,
+  "open_count": 15,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 76,
+  "overall_score": 76,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat wordt verstaan onder 'bestuursrecht' in het kader van de Belgische rechtsorde?",
+      "type": "open",
+      "userAnswer": "Het recht dat de organisatie en werking van de overheid regelt.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that 'bestuursrecht' pertains to the regulation of government organization and functioning. However, it would be beneficial to elaborate on specific aspects such as the relationship between the government and citizens, and the principles of legality and proportionality that are fundamental in Belgian administrative law.",
+      "key_points_covered": [
+        "Regulation of government organization",
+        "Regulation of government functioning"
+      ],
+      "key_points_missed": [
+        "Relationship between government and citizens",
+        "Principles of legality and proportionality",
+        "Specific statutes or legal frameworks relevant to Belgian administrative law"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Noem twee centrale thema's van het publiekrecht volgens de leerstof.",
+      "type": "open",
+      "userAnswer": "Organisatie van de overheid en bescherming van burgers.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two central themes of public law: the organization of the government and the protection of citizens. These are indeed fundamental aspects of public law in Belgium. However, you could have elaborated on how these themes interact with principles such as the rule of law or the separation of powers for a more comprehensive response.",
+      "key_points_covered": [
+        "Organisatie van de overheid",
+        "Bescherming van burgers"
+      ],
+      "key_points_missed": [
+        "Interactie met de rechtsstaat",
+        "Scheiding der machten"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is de rol van de overheid binnen het bestuursrecht?",
+      "type": "open",
+      "userAnswer": "De overheid voert wetten uit en neemt administratieve beslissingen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the government executes laws and makes administrative decisions, which are fundamental aspects of its role in administrative law. However, you could enhance your response by discussing the relationship between the government and citizens, including principles such as legality and proportionality in administrative actions.",
+      "key_points_covered": [
+        "De overheid voert wetten uit",
+        "De overheid neemt administratieve beslissingen"
+      ],
+      "key_points_missed": [
+        "De relatie tussen overheid en burger",
+        "Beginselen zoals legaliteit en proportionaliteit",
+        "De rol van de overheid in het beschermen van rechten van burgers"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat zijn de kenmerken van de horizontale machtenscheiding in de Belgische staatsstructuur?",
+      "type": "open",
+      "userAnswer": "Dat de macht verdeeld is tussen wetgevende, uitvoerende en rechterlijke macht.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies the three branches of government in the Belgian state structure: the legislative, executive, and judicial powers. However, it could be improved by briefly explaining the principle of separation of powers and how these branches operate independently and check each other.",
+      "key_points_covered": [
+        "Verdeling van de macht",
+        "Wetgevende macht",
+        "Uitvoerende macht",
+        "Rechterlijke macht"
+      ],
+      "key_points_missed": [
+        "Principe van scheiding der machten",
+        "Onafhankelijkheid van de verschillende machten",
+        "Controlemechanismen tussen de machten"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is het verschil tussen decentralisatie en deconcentratie in het bestuursrecht?",
+      "type": "open",
+      "userAnswer": "Decentralisatie geeft bevoegdheden aan andere rechtspersonen, deconcentratie blijft binnen dezelfde overheid.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that decentralisatie involves transferring powers to other legal entities, while deconcentratie refers to the distribution of administrative functions within the same government structure. However, a more detailed explanation of the implications and examples of each concept would strengthen your response.",
+      "key_points_covered": [
+        "Decentralisatie involves transferring powers to other legal entities.",
+        "Deconcentratie remains within the same government."
+      ],
+      "key_points_missed": [
+        "Explanation of the implications of decentralisatie and deconcentratie.",
+        "Examples of entities involved in decentralisatie.",
+        "The role of Belgian administrative law in these concepts."
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat houdt de term 'beginselen van behoorlijk bestuur' in?",
+      "type": "open",
+      "userAnswer": "Regels die bepalen dat de overheid eerlijk en zorgvuldig moet handelen.",
+      "score": 75,
+      "feedback": "Your answer captures the essence of the 'beginselen van behoorlijk bestuur' by highlighting the importance of fairness and care in governmental actions. However, you could enhance your response by mentioning specific principles such as proportionality, legality, and the duty to give reasons, which are also crucial components of these principles under Belgian law.",
+      "key_points_covered": [
+        "Eerlijk handelen",
+        "Zorgvuldig handelen"
+      ],
+      "key_points_missed": [
+        "Proportionaliteit",
+        "Legaliteit",
+        "Motiveringsplicht"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Welke rol speelt de Raad van State binnen het Belgische bestuursrecht?",
+      "type": "open",
+      "userAnswer": "Hij controleert administratieve beslissingen en kan ze vernietigen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the Raad van State (Council of State) plays a role in controlling administrative decisions and has the authority to annul them. However, you could have elaborated on its broader functions, such as providing legal advice to the government and its role in ensuring the legality of administrative actions under Belgian law.",
+      "key_points_covered": [
+        "Controleert administratieve beslissingen",
+        "Kan ze vernietigen"
+      ],
+      "key_points_missed": [
+        "Adviesfunctie voor de overheid",
+        "Rol in de waarborging van de rechtsstaat",
+        "Behandeling van geschillen tussen burgers en de overheid"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Noem een voorbeeld van een administratieve rechtshandeling.",
+      "type": "open",
+      "userAnswer": "Een vergunning.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies a 'vergunning' (permit) as an example of an administrative act, which aligns with the concept of bestuursrecht in Belgian law. However, providing a bit more context or an example of the type of permit would strengthen your response.",
+      "key_points_covered": [
+        "Identified 'vergunning' as an administrative act",
+        "Correctly relates to the concept of bestuursrecht"
+      ],
+      "key_points_missed": [
+        "Lack of specific context or example of the type of permit",
+        "No mention of relevant legal principles or statutory references"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat zijn de voorrechten van de bestuurlijke rechtshandeling?",
+      "type": "open",
+      "userAnswer": "Ze zijn uitvoerbaar en gelden zonder voorafgaande toestemming van een rechter.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that administrative acts are enforceable and do not require prior judicial approval, which is a key aspect of their privileges. However, you could have expanded on other important privileges, such as the presumption of legality and the binding nature of these acts on third parties.",
+      "key_points_covered": [
+        "Bestuurlijke rechtshandeling is uitvoerbaar",
+        "Geen voorafgaande toestemming van een rechter nodig"
+      ],
+      "key_points_missed": [
+        "Presumptie van wettigheid",
+        "Bindende aard voor derden",
+        "Mogelijkheid tot rechtsbescherming"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat wordt bedoeld met 'openbaarheid van bestuur'?",
+      "type": "open",
+      "userAnswer": "Dat burgers toegang hebben tot documenten van de overheid.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that citizens have access to government documents, which is a fundamental aspect of 'openbaarheid van bestuur'. However, it would be beneficial to elaborate on the principles behind this access, such as transparency and accountability in governance as outlined in the Belgian Law on Access to Administrative Documents (Wet van 11 april 1994).",
+      "key_points_covered": [
+        "Burgers hebben toegang tot documenten van de overheid"
+      ],
+      "key_points_missed": [
+        "Belang van transparantie en verantwoording",
+        "Specifieke wettelijke referentie (Wet van 11 april 1994)"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is de betekenis van 'administratieve rekenplichtigheid'?",
+      "type": "open",
+      "userAnswer": "Dat de administratie verantwoording moet afleggen over haar handelingen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that the administration must account for its actions, which is a key aspect of 'administratieve rekenplichtigheid'. However, it would have been beneficial to elaborate on the context of this accountability within the relationship between the government and the administration, as well as any relevant legal principles or statutes that govern this obligation.",
+      "key_points_covered": [
+        "Verantwoording afleggen over handelingen"
+      ],
+      "key_points_missed": [
+        "Context van de verhouding tussen regering en administratie",
+        "Specifieke Belgische wetgeving of principes die administratieve rekenplichtigheid ondersteunen"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Noem een manier waarop burgers kunnen participeren in bestuursprocessen.",
+      "type": "open",
+      "userAnswer": "Via inspraakprocedures of openbare consultaties.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies 'inspraakprocedures' and 'openbare consultaties' as valid methods for citizen participation in administrative processes. While you captured the main idea, you could have elaborated on how these procedures function within the context of Belgian law, such as referencing the relevant provisions in the Belgian Constitution or the Law on the Council of State.",
+      "key_points_covered": [
+        "inspraakprocedures",
+        "openbare consultaties"
+      ],
+      "key_points_missed": [
+        "specific legal framework or references (e.g., Belgian Constitution, Law on the Council of State)",
+        "examples of how these procedures enhance citizen engagement"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat zijn de gevolgen van de evolutie naar verzelfstandiging binnen de overheid?",
+      "type": "open",
+      "userAnswer": "Dat sommige taken worden uitgevoerd door zelfstandige instellingen.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that some tasks are performed by autonomous institutions, which is a key aspect of the evolution towards decentralization within the government. However, it would have been beneficial to elaborate on the implications of this shift, such as increased efficiency, accountability, and the legal framework governing these autonomous entities under Belgian law.",
+      "key_points_covered": [
+        "Taken uitgevoerd door zelfstandige instellingen"
+      ],
+      "key_points_missed": [
+        "Gevolgen voor efficiëntie en verantwoordelijkheid",
+        "Juridische kaders voor verzelfstandiging",
+        "Impact op de relatie tussen overheid en instellingen"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is het belang van de 'motie van wantrouwen' binnen de verhouding tussen regering en administratie?",
+      "type": "open",
+      "userAnswer": "Het parlement kan daarmee de regering tot ontslag dwingen.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies that a 'motie van wantrouwen' can lead to the resignation of the government, which is a crucial aspect of the relationship between the government and the administration. However, you could have expanded on the implications of this motion, such as its role in holding the government accountable and its impact on the stability of the administration.",
+      "key_points_covered": [
+        "Parliament can force the government to resign"
+      ],
+      "key_points_missed": [
+        "The role of the motion in ensuring government accountability",
+        "The implications for the stability of the administration",
+        "The procedural aspects of how a motion of no confidence is initiated and voted on"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat zijn de belangrijkste bronnen van het bestuursrecht in België?",
+      "type": "open",
+      "userAnswer": "De grondwet, wetten en rechtspraak.",
+      "score": 70,
+      "feedback": "Your answer correctly identifies the Constitution (grondwet), laws (wetten), and case law (rechtspraak) as important sources of administrative law in Belgium. However, you could have expanded your response by mentioning other sources such as regulations and European Union law, which are also significant in this context.",
+      "key_points_covered": [
+        "Grondwet (Constitution)",
+        "Wetten (Laws)",
+        "Rechtspraak (Case law)"
+      ],
+      "key_points_missed": [
+        "Regelingen (Regulations)",
+        "Europese Unie recht (European Union law)",
+        "Algemene beginselen van het recht (General principles of law)"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat wordt verstaan onder 'bestuursrecht' in het kader van de Belgische rechtsorde?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem twee centrale thema's van het publiekrecht volgens de leerstof.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de overheid binnen het bestuursrecht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de kenmerken van de horizontale machtenscheiding in de Belgische staatsstructuur?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen decentralisatie en deconcentratie in het bestuursrecht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'beginselen van behoorlijk bestuur' in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Welke rol speelt de Raad van State binnen het Belgische bestuursrecht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Noem een voorbeeld van een administratieve rechtshandeling.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de voorrechten van de bestuurlijke rechtshandeling?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat wordt bedoeld met 'openbaarheid van bestuur'?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de betekenis van 'administratieve rekenplichtigheid'?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem een manier waarop burgers kunnen participeren in bestuursprocessen.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de gevolgen van de evolutie naar verzelfstandiging binnen de overheid?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat is het belang van de 'motie van wantrouwen' binnen de verhouding tussen regering en administratie?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 70,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de belangrijkste bronnen van het bestuursrecht in België?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772548704509",
+      "score": 70,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

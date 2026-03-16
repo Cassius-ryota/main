@@ -1,0 +1,468 @@
+{
+  "submitted_at": "2026-03-12T11:30:18.337Z",
+  "module_ids": [
+    "mod_1772643460609"
+  ],
+  "total_questions": 20,
+  "mcq_count": 20,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 35,
+  "open_avg_score": null,
+  "overall_score": 35,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Welke van de volgende elementen is geen geldigheidsvereiste voor een contract volgens artikel 5.27 BW?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Vrije en bewuste toestemming van elke partij",
+        "Handelingsbekwaamheid",
+        "Een schriftelijke overeenkomst",
+        "Geoorloofde oorzaak"
+      ],
+      "userAnswerText": "Een schriftelijke overeenkomst",
+      "correctAnswerText": "Een schriftelijke overeenkomst",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is de belangrijkste juridische consequentie wanneer een partij een precontractuele informatieplicht schendt?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "De overeenkomst is automatisch nietig",
+        "De benadeelde partij kan een schadevergoeding eisen",
+        "De precontractuele aansprakelijkheid kan ontstaan",
+        "De overeenkomst wordt geacht nooit tot stand gekomen te zijn"
+      ],
+      "userAnswerText": "De overeenkomst wordt geacht nooit tot stand gekomen te zijn",
+      "correctAnswerText": "De precontractuele aansprakelijkheid kan ontstaan",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "In welke situatie kan een aanbod niet meer worden ingetrokken volgens artikel 5.19 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Wanneer het aanbod nog niet is ontvangen door de bestemmeling",
+        "Wanneer er een bedenktijd is overeengekomen",
+        "Wanneer het aanbod aan het publiek is gedaan",
+        "Wanneer het aanbod is afgewezen door de bestemmeling"
+      ],
+      "userAnswerText": "Wanneer er een bedenktijd is overeengekomen",
+      "correctAnswerText": "Wanneer er een bedenktijd is overeengekomen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt de term 'negatief contractbelang' in bij precontractuele aansprakelijkheid?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "C",
+      "options": [
+        "Herstel van de netto-voordelen die men had verwacht",
+        "Herstel van de kosten die men heeft gemaakt in de onderhandelingen",
+        "Herstel van de situatie als ware het contract nooit gesloten",
+        "Herstel van de verliezen die men heeft geleden door andere contracten"
+      ],
+      "userAnswerText": "Herstel van de verliezen die men heeft geleden door andere contracten",
+      "correctAnswerText": "Herstel van de situatie als ware het contract nooit gesloten",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat gebeurt er met een contract als beide partijen verwijzen naar verschillende algemene voorwaarden?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "B",
+      "options": [
+        "Het contract komt niet tot stand",
+        "Het contract komt tot stand met de onverenigbare bedingen",
+        "De meest recente voorwaarden zijn van toepassing",
+        "Het contract is automatisch nietig"
+      ],
+      "userAnswerText": "De meest recente voorwaarden zijn van toepassing",
+      "correctAnswerText": "Het contract komt tot stand met de onverenigbare bedingen",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Onder welke voorwaarde kan een schijnvertegenwoordiging leiden tot toerekening aan de vertegenwoordigde?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Wanneer de vertegenwoordiger expliciet bevoegd is",
+        "Wanneer de derde redelijkerwijs vertrouwt op de bevoegdheid van de vertegenwoordiger",
+        "Wanneer er een schriftelijke overeenkomst is",
+        "Wanneer de vertegenwoordigde expliciet instemt"
+      ],
+      "userAnswerText": "Wanneer de derde redelijkerwijs vertrouwt op de bevoegdheid van de vertegenwoordiger",
+      "correctAnswerText": "Wanneer de derde redelijkerwijs vertrouwt op de bevoegdheid van de vertegenwoordiger",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat houdt artikel 5.20 in met betrekking tot aanvaarding van een aanbod?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "De aanvaarding kan gepaard gaan met wijzigingen",
+        "De aanvaarding moet zonder voorwaarden zijn",
+        "De aanvaarding kan stilzwijgend zijn",
+        "De aanvaarding moet altijd schriftelijk zijn"
+      ],
+      "userAnswerText": "De aanvaarding kan gepaard gaan met wijzigingen",
+      "correctAnswerText": "De aanvaarding moet zonder voorwaarden zijn",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Bij een aanbod aan het publiek, wanneer kan het aanbod niet meer worden ingetrokken?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "A",
+      "options": [
+        "Zodra het aanbod is gepubliceerd",
+        "Zodra een potentiële cliënt het aanbod heeft ontvangen",
+        "Zodra de bedenktijd verstrijkt",
+        "Zodra het aanbod wordt afgewezen door een geïnteresseerde"
+      ],
+      "userAnswerText": "Zodra een potentiële cliënt het aanbod heeft ontvangen",
+      "correctAnswerText": "Zodra het aanbod is gepubliceerd",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is een vereiste voor de geldigheid van een contract volgens artikel 5.27 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het contract moet schriftelijk zijn",
+        "Er moet een geoorloofde oorzaak zijn",
+        "Er moet een getuige aanwezig zijn",
+        "De partijen moeten deskundigen zijn"
+      ],
+      "userAnswerText": "Er moet een geoorloofde oorzaak zijn",
+      "correctAnswerText": "Er moet een geoorloofde oorzaak zijn",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is de rol van goede trouw tijdens de precontractuele onderhandelingen?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het is een optionele richtlijn voor de partijen",
+        "Het is een verplichting die partijen moeten respecteren",
+        "Het mag genegeerd worden bij dringende onderhandelingen",
+        "Het is enkel van toepassing op schriftelijke onderhandelingen"
+      ],
+      "userAnswerText": "Het is een verplichting die partijen moeten respecteren",
+      "correctAnswerText": "Het is een verplichting die partijen moeten respecteren",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat kan de gevolgen zijn van het foutief afbreken van onderhandelingen?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Er is geen juridische consequentie",
+        "De benadeelde kan alleen de kosten terugvorderen",
+        "De benadeelde kan een schadevergoeding eisen",
+        "De benadeelde moet het contract alsnog sluiten"
+      ],
+      "userAnswerText": "De benadeelde kan een schadevergoeding eisen",
+      "correctAnswerText": "De benadeelde kan een schadevergoeding eisen",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "In welke situatie is een contract nietig door een wilsgebrek?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "Bij gebrek aan toestemming",
+        "Bij een onduidelijke overeenkomst",
+        "Bij gebrek aan schriftelijke bevestiging",
+        "Bij een niet-geoorloofd voorwerp"
+      ],
+      "userAnswerText": "Bij een niet-geoorloofd voorwerp",
+      "correctAnswerText": "Bij gebrek aan toestemming",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is de verhouding tussen de precontractuele aansprakelijkheid en de nietigheid van het contract?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "D",
+      "options": [
+        "Ze zijn volledig onafhankelijk van elkaar",
+        "De nietigheid kan de aansprakelijkheid uitsluiten",
+        "Ze zijn altijd gelijk in omvang",
+        "De nietigheid kan ontstaan door een precontractuele fout"
+      ],
+      "userAnswerText": "De nietigheid kan ontstaan door een precontractuele fout",
+      "correctAnswerText": "De nietigheid kan ontstaan door een precontractuele fout",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is een gevolg van het niet naleven van de informatieplicht tijdens de onderhandelingen?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "De overeenkomst is automatisch nietig",
+        "De aansprakelijkheid kan worden ingeroepen",
+        "De onderhandelingen moeten worden hervat",
+        "Er kan geen schadevergoeding worden geëist"
+      ],
+      "userAnswerText": "De overeenkomst is automatisch nietig",
+      "correctAnswerText": "De aansprakelijkheid kan worden ingeroepen",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wanneer kan een aanbod niet meer worden ingetrokken volgens artikel 5.19 BW?",
+      "type": "mcq",
+      "userAnswer": "Een aanbod blijft onherroepelijk gedurende de erin bepaalde termijn of, bij gebrek daaraan, gedurende een redelijke termijn.",
+      "correctAnswer": "C",
+      "options": [],
+      "userAnswerText": null,
+      "correctAnswerText": null,
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Wat gebeurt er als een vertegenwoordiger een rechtshandeling verricht zonder bevoegdheid?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "B",
+      "options": [],
+      "userAnswerText": null,
+      "correctAnswerText": null,
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Welke van de volgende situaties kan leiden tot precontractuele aansprakelijkheid?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "B",
+      "options": [],
+      "userAnswerText": null,
+      "correctAnswerText": null,
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Wanneer kan een partij een herroepingsrecht uitoefenen?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "B",
+      "options": [],
+      "userAnswerText": null,
+      "correctAnswerText": null,
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Wat gebeurt er als een aanbod niet tijdig wordt aanvaard volgens artikel 5.19 BW?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "B",
+      "options": [],
+      "userAnswerText": null,
+      "correctAnswerText": null,
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Welke van de volgende stellingen over precontractuele aansprakelijkheid is juist?",
+      "type": "mcq",
+      "userAnswer": null,
+      "correctAnswer": "C",
+      "options": [],
+      "userAnswerText": null,
+      "correctAnswerText": null,
+      "isCorrect": false
+    }
+  ],
+  "questions": [
+    {
+      "question": "Welke van de volgende elementen is geen geldigheidsvereiste voor een contract volgens artikel 5.27 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de belangrijkste juridische consequentie wanneer een partij een precontractuele informatieplicht schendt?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "In welke situatie kan een aanbod niet meer worden ingetrokken volgens artikel 5.19 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt de term 'negatief contractbelang' in bij precontractuele aansprakelijkheid?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat gebeurt er met een contract als beide partijen verwijzen naar verschillende algemene voorwaarden?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Onder welke voorwaarde kan een schijnvertegenwoordiging leiden tot toerekening aan de vertegenwoordigde?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt artikel 5.20 in met betrekking tot aanvaarding van een aanbod?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Bij een aanbod aan het publiek, wanneer kan het aanbod niet meer worden ingetrokken?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een vereiste voor de geldigheid van een contract volgens artikel 5.27 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van goede trouw tijdens de precontractuele onderhandelingen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat kan de gevolgen zijn van het foutief afbreken van onderhandelingen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "In welke situatie is een contract nietig door een wilsgebrek?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is de verhouding tussen de precontractuele aansprakelijkheid en de nietigheid van het contract?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een gevolg van het niet naleven van de informatieplicht tijdens de onderhandelingen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wanneer kan een aanbod niet meer worden ingetrokken volgens artikel 5.19 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat gebeurt er als een vertegenwoordiger een rechtshandeling verricht zonder bevoegdheid?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke van de volgende situaties kan leiden tot precontractuele aansprakelijkheid?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wanneer kan een partij een herroepingsrecht uitoefenen?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat gebeurt er als een aanbod niet tijdig wordt aanvaard volgens artikel 5.19 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke van de volgende stellingen over precontractuele aansprakelijkheid is juist?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643460609",
+      "score": 0,
+      "correct": false
+    }
+  ],
+  "bad_questions_count": 13
+}

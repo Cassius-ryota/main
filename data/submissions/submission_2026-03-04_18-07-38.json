@@ -1,0 +1,354 @@
+{
+  "submitted_at": "2026-03-04T18:07:38.408Z",
+  "module_ids": [
+    "mod_1772643446755"
+  ],
+  "total_questions": 14,
+  "mcq_count": 14,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 86,
+  "open_avg_score": null,
+  "overall_score": 86,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Welke van de volgende stellingen over meerpartijencontracten is juist volgens Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een meerpartijencontract vereist altijd een schriftelijke overeenkomst.",
+        "Bij een meerpartijencontract moet elke partij haar wilsuiting richten tot alle andere partijen.",
+        "Een meerpartijencontract kan nooit voordeliger zijn dan afzonderlijke tweepartijencontracten.",
+        "Meerpartijencontracten zijn altijd eenzijdig van aard."
+      ],
+      "userAnswerText": "Bij een meerpartijencontract moet elke partij haar wilsuiting richten tot alle andere partijen.",
+      "correctAnswerText": "Bij een meerpartijencontract moet elke partij haar wilsuiting richten tot alle andere partijen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Hoe wordt de geldigheid van een contract bepaald volgens artikel 5.4 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een contract is alleen geldig als het schriftelijk is vastgelegd.",
+        "De wilsovereenstemming tussen de partijen is bepalend voor de geldigheid.",
+        "Een contract is altijd geldig als het door een notaris is goedgekeurd.",
+        "De aanwezigheid van twee getuigen is noodzakelijk voor geldigheid."
+      ],
+      "userAnswerText": "De wilsovereenstemming tussen de partijen is bepalend voor de geldigheid.",
+      "correctAnswerText": "De wilsovereenstemming tussen de partijen is bepalend voor de geldigheid.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is een kenmerk van een eenzijdig contract volgens Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Er zijn altijd twee wilsuitingen nodig.",
+        "Alleen de schuldenaar is verbonden tot prestatie.",
+        "Beide partijen moeten een voordeel halen uit het contract.",
+        "Het contract kan alleen mondeling tot stand komen."
+      ],
+      "userAnswerText": "Alleen de schuldenaar is verbonden tot prestatie.",
+      "correctAnswerText": "Alleen de schuldenaar is verbonden tot prestatie.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Welke van de volgende contracten is een voorbeeld van een kanscontract?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een huurcontract voor een woning.",
+        "Een levensverzekering waarbij de uitkering afhankelijk is van het overlijden.",
+        "Een koopovereenkomst voor een auto.",
+        "Een bruiklening voor een boek."
+      ],
+      "userAnswerText": "Een levensverzekering waarbij de uitkering afhankelijk is van het overlijden.",
+      "correctAnswerText": "Een levensverzekering waarbij de uitkering afhankelijk is van het overlijden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat bepaalt artikel 5.67 BW over gemengde contracten?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "B",
+      "options": [
+        "Alle bedingen in een gemengd contract zijn onderworpen aan dezelfde regels.",
+        "Bepalingen van verschillende categorieën worden apart behandeld.",
+        "Gemengde contracten zijn altijd ongeldig.",
+        "Een gemengd contract kan nooit meer dan twee soorten bedingen bevatten."
+      ],
+      "userAnswerText": "Alle bedingen in een gemengd contract zijn onderworpen aan dezelfde regels.",
+      "correctAnswerText": "Bepalingen van verschillende categorieën worden apart behandeld.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "In welk geval is een contract onder bezwarende titel volgens Belgisch recht van toepassing?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Wanneer een partij geen voordeel ontvangt.",
+        "Wanneer beide partijen een wederzijds voordeel hebben.",
+        "Wanneer het contract volledig kosteloos is.",
+        "Wanneer er geen wilsuiting is van de partijen."
+      ],
+      "userAnswerText": "Wanneer beide partijen een wederzijds voordeel hebben.",
+      "correctAnswerText": "Wanneer beide partijen een wederzijds voordeel hebben.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Welke bepalingen zijn van toepassing op B2B-contracten volgens het WER?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Alleen de bepalingen van Boek 5 zijn van toepassing.",
+        "De regels voor consumentencontracten zijn ook van toepassing.",
+        "Er zijn specifieke bescherming voor tijdige betaling en oneerlijke bedingen.",
+        "B2B-contracten zijn niet gereguleerd door de wet."
+      ],
+      "userAnswerText": "Er zijn specifieke bescherming voor tijdige betaling en oneerlijke bedingen.",
+      "correctAnswerText": "Er zijn specifieke bescherming voor tijdige betaling en oneerlijke bedingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is het effect van een onrechtmatig beding in een toetredingscontract?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Het beding blijft geldig maar is niet afdwingbaar.",
+        "Het gehele contract wordt ongeldig verklaard.",
+        "Het beding wordt voor niet geschreven gehouden.",
+        "De andere bedingen blijven ongewijzigd."
+      ],
+      "userAnswerText": "Het beding wordt voor niet geschreven gehouden.",
+      "correctAnswerText": "Het beding wordt voor niet geschreven gehouden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is een belangrijk kenmerk van een raamcontract volgens artikel 5.9 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Het legt enkel de uitvoeringscontracten vast.",
+        "Het stelt algemene principes vast voor toekomstige contracten.",
+        "Het is altijd een contract van bepaalde duur.",
+        "Het vereist altijd een notariële akte."
+      ],
+      "userAnswerText": "Het stelt algemene principes vast voor toekomstige contracten.",
+      "correctAnswerText": "Het stelt algemene principes vast voor toekomstige contracten.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke van de volgende uitspraken over contracten intuitu personae is correct?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Deze contracten kunnen niet overgedragen worden aan derden.",
+        "Ze zijn altijd eenzijdig van aard.",
+        "Ze zijn niet onderworpen aan enige vormvereiste.",
+        "Ze zijn alleen geldig bij notariele bevestiging."
+      ],
+      "userAnswerText": "Deze contracten kunnen niet overgedragen worden aan derden.",
+      "correctAnswerText": "Deze contracten kunnen niet overgedragen worden aan derden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Wat is het belang van de consensus in een contract volgens Belgisch recht?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Zonder consensus is het contract altijd ongeldig.",
+        "Consensus kan worden vervangen door schriftelijke bevestiging.",
+        "Consensus is enkel belangrijk voor eenzijdige contracten.",
+        "Er is geen nood aan consensus bij meerpartijencontracten."
+      ],
+      "userAnswerText": "Zonder consensus is het contract altijd ongeldig.",
+      "correctAnswerText": "Zonder consensus is het contract altijd ongeldig.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Welke van de volgende contracten kan onderworpen zijn aan een vormvereiste?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "Een huurcontract.",
+        "Een koopovereenkomst.",
+        "Een schenking.",
+        "Een bruiklening."
+      ],
+      "userAnswerText": "Een huurcontract.",
+      "correctAnswerText": "Een schenking.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat is een kenmerk van een vergeldend contract?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De prestaties zijn niet gelijkwaardig.",
+        "De wederkerige prestaties worden als gelijkwaardig beschouwd.",
+        "Het contract kan niet gewijzigd worden.",
+        "Er is altijd een kosteloze titel."
+      ],
+      "userAnswerText": "De wederkerige prestaties worden als gelijkwaardig beschouwd.",
+      "correctAnswerText": "De wederkerige prestaties worden als gelijkwaardig beschouwd.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Wat is de rol van de wetgever in de bescherming van consumenten in contracten?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De wetgever is niet betrokken bij consumentencontracten.",
+        "De wetgever stelt dwingende regels op ter bescherming van consumenten.",
+        "Consumenten hebben geen rechten onder de wet.",
+        "De wetgever kan enkel adviseren maar niet reguleren."
+      ],
+      "userAnswerText": "De wetgever stelt dwingende regels op ter bescherming van consumenten.",
+      "correctAnswerText": "De wetgever stelt dwingende regels op ter bescherming van consumenten.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Welke van de volgende stellingen over meerpartijencontracten is juist volgens Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe wordt de geldigheid van een contract bepaald volgens artikel 5.4 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een eenzijdig contract volgens Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende contracten is een voorbeeld van een kanscontract?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat bepaalt artikel 5.67 BW over gemengde contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "In welk geval is een contract onder bezwarende titel volgens Belgisch recht van toepassing?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke bepalingen zijn van toepassing op B2B-contracten volgens het WER?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het effect van een onrechtmatig beding in een toetredingscontract?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van een raamcontract volgens artikel 5.9 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende uitspraken over contracten intuitu personae is correct?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het belang van de consensus in een contract volgens Belgisch recht?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende contracten kan onderworpen zijn aan een vormvereiste?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat is een kenmerk van een vergeldend contract?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de wetgever in de bescherming van consumenten in contracten?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643446755",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 2
+}

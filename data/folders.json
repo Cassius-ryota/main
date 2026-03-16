@@ -35,6 +35,18 @@
       "name": "bestuursrecht",
       "parent_id": "root",
       "created_at": "2026-03-03T14:38:16.320Z"
+    },
+    {
+      "id": "folder_1772624409409",
+      "name": "ethiek",
+      "parent_id": "root",
+      "created_at": "2026-03-04T11:40:09.409Z"
+    },
+    {
+      "id": "folder_1772642569513",
+      "name": "verbintenissenrecht",
+      "parent_id": "root",
+      "created_at": "2026-03-04T16:42:49.513Z"
     }
   ]
 }

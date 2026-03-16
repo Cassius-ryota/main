@@ -1,0 +1,330 @@
+{
+  "submitted_at": "2026-03-08T13:14:15.646Z",
+  "module_ids": [
+    "mod_1772643465208"
+  ],
+  "total_questions": 13,
+  "mcq_count": 13,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 69,
+  "open_avg_score": null,
+  "overall_score": 69,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat zijn de vier geldigheidsvereisten voor de totstandkoming van een contract volgens artikel 5.27 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Vrije en bewuste toestemming, bekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+        "Vrije toestemming, bekwaamheid, onbepaalbaar voorwerp, geoorloofde oorzaak",
+        "Vrije en onbewuste toestemming, bekwaamheid, bepaalbaar voorwerp, ongeoorloofde oorzaak",
+        "Onbewuste toestemming, bekwaamheid, niet-bepaalbaar voorwerp, geoorloofde oorzaak"
+      ],
+      "userAnswerText": "Vrije en bewuste toestemming, bekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+      "correctAnswerText": "Vrije en bewuste toestemming, bekwaamheid, bepaalbaar voorwerp, geoorloofde oorzaak",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Welke van de volgende uitspraken over wilsgebreken is correct?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "D",
+      "options": [
+        "Bedrog is altijd een nietigheidsgrond ongeacht de omstandigheden.",
+        "Dwaling kan alleen worden ingeroepen als de wederpartij niet op de hoogte was van de vergissing.",
+        "Geweld is enkel een nietigheidsgrond als de vrees voor schade niet onrechtmatig is.",
+        "Misbruik van omstandigheden vereist een kennelijk onevenwicht tussen prestaties."
+      ],
+      "userAnswerText": "Dwaling kan alleen worden ingeroepen als de wederpartij niet op de hoogte was van de vergissing.",
+      "correctAnswerText": "Misbruik van omstandigheden vereist een kennelijk onevenwicht tussen prestaties.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Welke sanctie kan worden opgelegd bij een contract dat tot stand is gekomen door dwaling?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "B",
+      "options": [
+        "Absolute nietigheid van het contract.",
+        "Relatieve nietigheid en schadeherstel.",
+        "Geen sanctie indien de wederpartij niet op de hoogte was.",
+        "Sanctie is afhankelijk van de goedkeuring van de rechter."
+      ],
+      "userAnswerText": "Sanctie is afhankelijk van de goedkeuring van de rechter.",
+      "correctAnswerText": "Relatieve nietigheid en schadeherstel.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Bij welke van de volgende situaties is er waarschijnlijk sprake van misbruik van omstandigheden?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een partij sluit een contract onder druk van een derde partij.",
+        "Een partij profiteert van de financiële nood van de andere partij.",
+        "Een partij wordt misleid door onjuiste informatie over het contract.",
+        "Een partij sluit een contract terwijl ze niet bekwaam is."
+      ],
+      "userAnswerText": "Een partij profiteert van de financiële nood van de andere partij.",
+      "correctAnswerText": "Een partij profiteert van de financiële nood van de andere partij.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat is een voorwaarde voor de relatieve nietigheid van een contract dat is gesloten onder geweld?",
+      "type": "mcq",
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "options": [
+        "De vrees moet redelijk zijn.",
+        "De dreiging moet van een derde komen.",
+        "De schade moet financieel zijn.",
+        "De partij moet geestelijk instabiel zijn."
+      ],
+      "userAnswerText": "De partij moet geestelijk instabiel zijn.",
+      "correctAnswerText": "De vrees moet redelijk zijn.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat kan een rechter doen als er sprake is van een misbruik van omstandigheden volgens artikel 5.37 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De overeenkomst volledig nietig verklaren.",
+        "De verbintenissen van de zwakke partij aanpassen.",
+        "De overeenkomst handhaven zonder aanpassingen.",
+        "De partijen verplichten tot schadevergoeding."
+      ],
+      "userAnswerText": "De verbintenissen van de zwakke partij aanpassen.",
+      "correctAnswerText": "De verbintenissen van de zwakke partij aanpassen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wanneer kan een partij een beroep doen op dwaling volgens artikel 5.34 BW?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Als de vergissing uitsluitend de waarde van een goed betreft.",
+        "Als de vergissing verschoonbaar is en de wederpartij op de hoogte was van het belang ervan.",
+        "Als de vergissing door een derde partij is veroorzaakt.",
+        "Als de vergissing niet doorslaggevend was voor de contractsluiting."
+      ],
+      "userAnswerText": "Als de vergissing verschoonbaar is en de wederpartij op de hoogte was van het belang ervan.",
+      "correctAnswerText": "Als de vergissing verschoonbaar is en de wederpartij op de hoogte was van het belang ervan.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Welke van de volgende voorwaarden is NIET vereist om te spreken van bedrog volgens artikel 5.35 BW?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De kunstgreep moet opzettelijk zijn.",
+        "De kunstgreep moet een partij misleiden.",
+        "De wederpartij moet onwetend zijn van de kunstgreep.",
+        "De kunstgreep moet leiden tot dwaling."
+      ],
+      "userAnswerText": "De wederpartij moet onwetend zijn van de kunstgreep.",
+      "correctAnswerText": "De wederpartij moet onwetend zijn van de kunstgreep.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is de rol van de kennisgeving in de wilsuiting volgens artikel 1.5 BW?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "De kennisgeving is optioneel voor een geldige overeenkomst.",
+        "De kennisgeving moet door alle partijen worden bevestigd.",
+        "De kennisgeving is constitutief voor de gevolgen van de overeenkomst.",
+        "De kennisgeving is enkel relevant in geval van dwaling."
+      ],
+      "userAnswerText": "De kennisgeving is constitutief voor de gevolgen van de overeenkomst.",
+      "correctAnswerText": "De kennisgeving is constitutief voor de gevolgen van de overeenkomst.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Welke van de volgende situaties kan leiden tot een relatieve nietigheid van een contract?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Een partij is onder invloed van alcohol tijdens de contractsluiting.",
+        "Een partij heeft een contract gesloten met een onbekende.",
+        "Een partij heeft de voorwaarden niet gelezen.",
+        "Een partij heeft een andere partij niet goed geïnformeerd."
+      ],
+      "userAnswerText": "Een partij is onder invloed van alcohol tijdens de contractsluiting.",
+      "correctAnswerText": "Een partij is onder invloed van alcohol tijdens de contractsluiting.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Hoe kan de rechter optreden bij misbruik van omstandigheden volgens artikel 5.37 BW?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "C",
+      "options": [
+        "De rechter kan de overeenkomst geheel nietig verklaren.",
+        "De rechter kan eisen dat beide partijen hun verplichtingen nakomen.",
+        "De rechter kan de contractvoorwaarden aanpassen.",
+        "De rechter kan geen actie ondernemen."
+      ],
+      "userAnswerText": "De rechter kan de overeenkomst geheel nietig verklaren.",
+      "correctAnswerText": "De rechter kan de contractvoorwaarden aanpassen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat kan een koper doen als hij ontdekt dat de verkoper bedrog heeft gepleegd?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De overeenkomst handhaven zonder gevolgen.",
+        "De overeenkomst nietig verklaren en schadevergoeding eisen.",
+        "Een nieuw contract aangaan met de verkoper.",
+        "De verkoper aanklagen zonder bewijs."
+      ],
+      "userAnswerText": "De overeenkomst nietig verklaren en schadevergoeding eisen.",
+      "correctAnswerText": "De overeenkomst nietig verklaren en schadevergoeding eisen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Welke van de volgende uitspraken over de rol van wilsuitingen in contracten is waar?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Wilsuitingen hoeven nooit aan de andere partij bekendgemaakt te worden.",
+        "Wilsuitingen kunnen enkel expliciet zijn.",
+        "Wilsuitingen zijn voldoende als ze stilzwijgend zijn en voor geen andere interpretatie vatbaar.",
+        "Wilsuitingen kunnen nooit leiden tot rechtsgevolgen."
+      ],
+      "userAnswerText": "Wilsuitingen zijn voldoende als ze stilzwijgend zijn en voor geen andere interpretatie vatbaar.",
+      "correctAnswerText": "Wilsuitingen zijn voldoende als ze stilzwijgend zijn en voor geen andere interpretatie vatbaar.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat zijn de vier geldigheidsvereisten voor de totstandkoming van een contract volgens artikel 5.27 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende uitspraken over wilsgebreken is correct?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Welke sanctie kan worden opgelegd bij een contract dat tot stand is gekomen door dwaling?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Bij welke van de volgende situaties is er waarschijnlijk sprake van misbruik van omstandigheden?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorwaarde voor de relatieve nietigheid van een contract dat is gesloten onder geweld?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat kan een rechter doen als er sprake is van een misbruik van omstandigheden volgens artikel 5.37 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wanneer kan een partij een beroep doen op dwaling volgens artikel 5.34 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende voorwaarden is NIET vereist om te spreken van bedrog volgens artikel 5.35 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de kennisgeving in de wilsuiting volgens artikel 1.5 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende situaties kan leiden tot een relatieve nietigheid van een contract?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Hoe kan de rechter optreden bij misbruik van omstandigheden volgens artikel 5.37 BW?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Wat kan een koper doen als hij ontdekt dat de verkoper bedrog heeft gepleegd?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Welke van de volgende uitspraken over de rol van wilsuitingen in contracten is waar?",
+      "question_type": "mcq",
+      "cognitive_level": "high",
+      "module_id": "mod_1772643465208",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 4
+}

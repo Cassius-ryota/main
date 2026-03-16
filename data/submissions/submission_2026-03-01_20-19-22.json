@@ -1,0 +1,404 @@
+{
+  "submitted_at": "2026-03-06T20:19:22.125Z",
+  "module_ids": [
+    "mod_1772643438941"
+  ],
+  "total_questions": 16,
+  "mcq_count": 0,
+  "open_count": 16,
+  "essay_count": 0,
+  "mcq_score": null,
+  "open_avg_score": 80,
+  "overall_score": 80,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is de definitie van een verbintenis volgens Belgisch recht?",
+      "type": "open",
+      "userAnswer": "Een verbintenis is een rechtsband waarbij een schuldenaar verplicht is een prestatie te leveren aan een schuldeiser.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies a verbintenis as a legal bond involving a debtor's obligation to perform a service for a creditor. However, it would be beneficial to mention that a verbintenis can arise from a contract or law, which is an important aspect of its definition under Belgian law.",
+      "key_points_covered": [
+        "Definition of verbintenis as a legal bond",
+        "Obligation of the debtor to perform a service for the creditor"
+      ],
+      "key_points_missed": [
+        "Mention of the sources of verbintenis (contract or law)",
+        "The concept of 'prestatie' could be elaborated on (what constitutes a performance)"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat is het belangrijkste kenmerk van een natuurlijke verbintenis?",
+      "type": "open",
+      "userAnswer": "Dat ze niet juridisch afdwingbaar is maar wel vrijwillig kan worden nagekomen.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies that a natuurlijke verbintenis is not legally enforceable, which is a key characteristic. Additionally, you mention that it can be fulfilled voluntarily, which is also relevant. However, you could have expanded on the concept by mentioning that such obligations arise from moral or social considerations rather than legal ones.",
+      "key_points_covered": [
+        "Niet juridisch afdwingbaar",
+        "Vrijwillig nagekomen"
+      ],
+      "key_points_missed": [
+        "Oorsprong in morele of sociale overwegingen",
+        "Geen rechtsgevolgen bij niet-nakoming"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Noem twee bronnen van verbintenissen zoals vermeld in artikel 5.3 BW.",
+      "type": "open",
+      "userAnswer": "Contract en buitencontractuele aansprakelijkheid.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies 'contract' as a source of obligations, which is a key point. However, 'buitencontractuele aansprakelijkheid' (extracontractual liability) is not explicitly mentioned in Article 5.3 BW as a source of obligations; instead, it is more related to tort law. Overall, you captured the main idea well.",
+      "key_points_covered": [
+        "contract"
+      ],
+      "key_points_missed": [
+        "buitencontractuele aansprakelijkheid is not a source in Article 5.3 BW",
+        "other sources such as statutory obligations or unilateral acts"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat is het verschil tussen vorderingsrechten en zakelijke rechten?",
+      "type": "open",
+      "userAnswer": "Een vorderingsrecht werkt tegenover een bepaalde persoon, een zakelijk recht tegenover iedereen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a vorderingsrecht (claim right) is enforceable against a specific person, while a zakelijk recht (real right) is enforceable against everyone. However, you could have expanded on the implications of these rights and provided examples or references to relevant Belgian law, such as the Civil Code articles that define these rights.",
+      "key_points_covered": [
+        "Vorderingsrecht is enforceable against a specific person.",
+        "Zakelijk recht is enforceable against everyone."
+      ],
+      "key_points_missed": [
+        "Definition of vorderingsrechten and zakelijke rechten.",
+        "Examples of each type of right.",
+        "Relevant articles from the Belgian Civil Code."
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Wat zijn de drie belangrijkste elementen die een verbintenis kenmerken?",
+      "type": "open",
+      "userAnswer": "Schuldeiser, schuldenaar en een prestatie.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the creditor (schuldeiser), debtor (schuldenaar), and performance (prestatie) as key elements of a commitment (verbintenis). However, it would be beneficial to elaborate on the legal relationship and obligations that arise from these elements to fully capture the concept of a verbintenis under Belgian law.",
+      "key_points_covered": [
+        "Schuldeiser (creditor)",
+        "Schuldenaar (debtor)",
+        "Prestatie (performance)"
+      ],
+      "key_points_missed": [
+        "The legal relationship between creditor and debtor",
+        "The obligation to fulfill the performance",
+        "The concept of mutual consent or agreement"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat gebeurt er als een natuurlijke verbintenis wordt nagekomen zonder dwang of vergissing?",
+      "type": "open",
+      "userAnswer": "Dan blijft de uitvoering geldig en kan ze niet teruggevorderd worden.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies that the performance of a natural obligation is valid and cannot be reclaimed. However, it would be beneficial to mention that a natural obligation, under Belgian law, is not enforceable in court, which adds depth to your response.",
+      "key_points_covered": [
+        "Uitvoering is geldig",
+        "Kan niet teruggevorderd worden"
+      ],
+      "key_points_missed": [
+        "Natuurlijke verbintenis is niet afdwingbaar in de rechtbank"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Geef een voorbeeld van een eenzijdige rechtshandeling volgens Belgisch recht.",
+      "type": "open",
+      "userAnswer": "Een belofte van betaling.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies a promise of payment as an example of a unilateral legal act under Belgian law. However, it would have been beneficial to elaborate on the nature of such acts or provide additional examples to strengthen your response.",
+      "key_points_covered": [
+        "Identified a unilateral legal act",
+        "Provided a relevant example (promise of payment)"
+      ],
+      "key_points_missed": [
+        "Explanation of the nature of a unilateral legal act",
+        "Additional examples of unilateral legal acts"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat houdt een wederkerig contract in?",
+      "type": "open",
+      "userAnswer": "Een contract waarbij beide partijen verplichtingen tegenover elkaar hebben.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a wederkerig contract involves obligations between both parties, which is a fundamental aspect of this type of contract. However, you could enhance your response by mentioning that these obligations are mutually dependent and that such contracts are governed by the Belgian Civil Code, specifically Articles 1101-1134, which outline the principles of obligations in contracts.",
+      "key_points_covered": [
+        "Both parties have obligations",
+        "Definition of a wederkerig contract"
+      ],
+      "key_points_missed": [
+        "Mutual dependence of obligations",
+        "Reference to the Belgian Civil Code"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is het voorwerp van een verbintenis en welke vormen kan dit aannemen?",
+      "type": "open",
+      "userAnswer": "De prestatie die moet geleverd worden, bijvoorbeeld iets geven, doen of niet doen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies that the object of a commitment (verbintenis) involves a performance that must be delivered, such as giving, doing, or refraining from doing something. However, you could have expanded on the different forms this performance can take, such as specific performance, monetary compensation, or other obligations under Belgian law (e.g., Article 1134 of the Belgian Civil Code).",
+      "key_points_covered": [
+        "Prestatie die moet geleverd worden",
+        "Voorbeelden van prestaties (geven, doen, niet doen)"
+      ],
+      "key_points_missed": [
+        "Verschillende vormen van prestaties",
+        "Verwijzing naar relevante Belgische wetgeving (bijv. Burgerlijk Wetboek)"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is het verschil tussen een resultaatsverbintenis en een inspanningsverbintenis?",
+      "type": "open",
+      "userAnswer": "Bij een resultaatsverbintenis moet een bepaald resultaat bereikt worden, bij een inspanningsverbintenis moet men alleen moeite doen.",
+      "score": 85,
+      "feedback": "Your answer correctly identifies the fundamental difference between a resultaatsverbintenis and an inspanningsverbintenis, highlighting the requirement for a specific result versus the obligation to exert effort. However, you could enhance your response by mentioning relevant legal principles or examples from Belgian law that illustrate these concepts more clearly.",
+      "key_points_covered": [
+        "Resultaatsverbintenis requires a specific result",
+        "Inspanningsverbintenis requires effort"
+      ],
+      "key_points_missed": [
+        "Examples of each type of obligation in Belgian law",
+        "Legal implications or consequences of each type"
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Hoe kan een schuldeiser de uitvoering van een verbintenis afdwingen?",
+      "type": "open",
+      "userAnswer": "Door naar de rechter te stappen en uitvoering te vragen.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a creditor can enforce a commitment by going to court, which is a fundamental aspect of enforcing obligations under Belgian law. However, you could have elaborated on the specific legal mechanisms available, such as the concept of 'uitvoerbare titel' or the role of enforcement procedures under the Belgian Civil Code.",
+      "key_points_covered": [
+        "Going to court",
+        "Enforcement of commitment"
+      ],
+      "key_points_missed": [
+        "Specific legal mechanisms (e.g., 'uitvoerbare titel')",
+        "Enforcement procedures under the Belgian Civil Code"
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Wat zijn de stappen die een schuldeiser moet volgen om gedwongen uitvoering te krijgen?",
+      "type": "open",
+      "userAnswer": "Ingebrekestelling, daarna een procedure starten bij de rechter.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies the need for an 'ingebrekestelling' and the initiation of a procedure with the court, which are essential steps in the process of forced execution. However, you could have elaborated on additional steps, such as obtaining a title or the execution process itself, to provide a more complete answer.",
+      "key_points_covered": [
+        "Ingebrekestelling",
+        "Procedure starten bij de rechter"
+      ],
+      "key_points_missed": [
+        "Verkrijgen van een uitvoerbare titel",
+        "Mogelijke stappen na de rechterlijke procedure zoals beslaglegging"
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Wat zijn de juridische gevolgen van een niet-nakoming van een verbintenis?",
+      "type": "open",
+      "userAnswer": "Schadevergoeding of gedwongen uitvoering.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies two important legal consequences of non-performance of an obligation: damages (schadevergoeding) and specific performance (gedwongen uitvoering). However, it would have been beneficial to mention the possibility of contract termination (ontbinding) as another consequence, which is also relevant under Belgian law.",
+      "key_points_covered": [
+        "Schadevergoeding",
+        "Gedwongen uitvoering"
+      ],
+      "key_points_missed": [
+        "Ontbinding van de overeenkomst"
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Noem een voorbeeld van een contract dat een verbintenis tot geven inhoudt.",
+      "type": "open",
+      "userAnswer": "Een koopcontract.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies a koopcontract (purchase contract) as an example of a contract that involves a verbintenis tot geven (obligation to give). However, providing a brief explanation of how this contract exemplifies the concept would have strengthened your response.",
+      "key_points_covered": [
+        "Identified a koopcontract as an example of a contract",
+        "Recognized that it involves an obligation to give"
+      ],
+      "key_points_missed": [
+        "Explanation of how a koopcontract functions as a verbintenis tot geven",
+        "Reference to relevant Belgian legal principles or articles related to contracts"
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Wat is de rol van de rechter bij de uitvoering van een verbintenis?",
+      "type": "open",
+      "userAnswer": "De rechter kan de uitvoering bevelen of schadevergoeding toekennen.",
+      "score": 75,
+      "feedback": "Your answer correctly identifies two important roles of the judge in the execution of an obligation: ordering performance and awarding damages. However, you could enhance your response by mentioning the judge's role in resolving disputes and ensuring compliance with the law, as well as referencing relevant legal principles such as those found in the Belgian Civil Code (Burgerlijk Wetboek).",
+      "key_points_covered": [
+        "De rechter kan de uitvoering bevelen",
+        "De rechter kan schadevergoeding toekennen"
+      ],
+      "key_points_missed": [
+        "De rol van de rechter bij geschiloplossing",
+        "Zorg voor naleving van de wet",
+        "Verwijzing naar relevante artikelen in het Burgerlijk Wetboek"
+      ]
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Leg uit wat een 'gentlemen's agreement' inhoudt in het kader van verbintenissenrecht.",
+      "type": "open",
+      "userAnswer": "Een overeenkomst tussen partijen die moreel bindend is maar juridisch meestal niet afdwingbaar.",
+      "score": 80,
+      "feedback": "Your answer correctly identifies that a gentlemen's agreement is morally binding but typically not legally enforceable, which is a key aspect of such agreements. However, you could have elaborated on the context in which these agreements are used and their implications in Belgian law, such as the distinction between binding and non-binding agreements under the Belgian Civil Code.",
+      "key_points_covered": [
+        "Moreel bindend",
+        "Juridisch meestal niet afdwingbaar"
+      ],
+      "key_points_missed": [
+        "Context van gebruik",
+        "Implicaties in het Belgisch recht",
+        "Verschil tussen bindende en niet-bindende overeenkomsten"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is de definitie van een verbintenis volgens Belgisch recht?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Wat is het belangrijkste kenmerk van een natuurlijke verbintenis?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Noem twee bronnen van verbintenissen zoals vermeld in artikel 5.3 BW.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen vorderingsrechten en zakelijke rechten?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de drie belangrijkste elementen die een verbintenis kenmerken?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat gebeurt er als een natuurlijke verbintenis wordt nagekomen zonder dwang of vergissing?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Geef een voorbeeld van een eenzijdige rechtshandeling volgens Belgisch recht.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt een wederkerig contract in?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is het voorwerp van een verbintenis en welke vormen kan dit aannemen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat is het verschil tussen een resultaatsverbintenis en een inspanningsverbintenis?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 85,
+      "correct": true
+    },
+    {
+      "question": "Hoe kan een schuldeiser de uitvoering van een verbintenis afdwingen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de stappen die een schuldeiser moet volgen om gedwongen uitvoering te krijgen?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Wat zijn de juridische gevolgen van een niet-nakoming van een verbintenis?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Noem een voorbeeld van een contract dat een verbintenis tot geven inhoudt.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    },
+    {
+      "question": "Wat is de rol van de rechter bij de uitvoering van een verbintenis?",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 75,
+      "correct": true
+    },
+    {
+      "question": "Leg uit wat een 'gentlemen's agreement' inhoudt in het kader van verbintenissenrecht.",
+      "question_type": "open",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 80,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 0
+}

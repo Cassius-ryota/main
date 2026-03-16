@@ -1,0 +1,258 @@
+{
+  "submitted_at": "2026-03-04T17:02:30.309Z",
+  "module_ids": [
+    "mod_1772643438941"
+  ],
+  "total_questions": 10,
+  "mcq_count": 10,
+  "open_count": 0,
+  "essay_count": 0,
+  "mcq_score": 90,
+  "open_avg_score": null,
+  "overall_score": 90,
+  "results": [
+    {
+      "questionNumber": 1,
+      "questionText": "Wat is een verbintenis volgens artikel 5.1 van het Burgerlijk Wetboek?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een recht dat niet afdwingbaar is.",
+        "Een rechtsband waarbij de schuldeiser een prestatie kan eisen van de schuldenaar.",
+        "Een afspraak tussen vrienden.",
+        "Een morele verplichting zonder juridische consequenties."
+      ],
+      "userAnswerText": "Een rechtsband waarbij de schuldeiser een prestatie kan eisen van de schuldenaar.",
+      "correctAnswerText": "Een rechtsband waarbij de schuldeiser een prestatie kan eisen van de schuldenaar.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Wat kenmerkt een natuurlijke verbintenis?",
+      "type": "mcq",
+      "userAnswer": "C",
+      "correctAnswer": "C",
+      "options": [
+        "Deze kan altijd in rechte worden afgedwongen.",
+        "Restitutie is mogelijk bij uitvoering.",
+        "De uitvoering kan niet afgedwongen worden.",
+        "Deze ontstaat altijd uit een rechtshandeling."
+      ],
+      "userAnswerText": "De uitvoering kan niet afgedwongen worden.",
+      "correctAnswerText": "De uitvoering kan niet afgedwongen worden.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Wat is een voorbeeld van een wederkerige verbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een schenking.",
+        "Een huurcontract.",
+        "Een belofte zonder tegenprestatie.",
+        "Een eenzijdige rechtshandeling."
+      ],
+      "userAnswerText": "Een huurcontract.",
+      "correctAnswerText": "Een huurcontract.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Wat houdt het principe van 'derdenwerking' in?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "D",
+      "options": [
+        "Het recht van derden om een verbintenis te eisen.",
+        "De mogelijkheid om een verbintenis te beëindigen.",
+        "De invloed van derden op een contract.",
+        "De relatieve afdwingbaarheid van verbintenissen."
+      ],
+      "userAnswerText": "Het recht van derden om een verbintenis te eisen.",
+      "correctAnswerText": "De relatieve afdwingbaarheid van verbintenissen.",
+      "isCorrect": false
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Volgens artikel 5.3, wat zijn de bronnen van verbintenissen?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Alleen overeenkomsten.",
+        "Rechtshandelingen en buitencontractuele aansprakelijkheid.",
+        "Enkel wettelijke bepalingen.",
+        "Alle morele verplichtingen."
+      ],
+      "userAnswerText": "Rechtshandelingen en buitencontractuele aansprakelijkheid.",
+      "correctAnswerText": "Rechtshandelingen en buitencontractuele aansprakelijkheid.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Wat is een resultaatsverbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Een verbintenis waarbij de schuldenaar alle inspanningen moet leveren.",
+        "Een verbintenis die een specifiek resultaat vereist.",
+        "Een verbintenis die altijd kan worden afgewezen.",
+        "Een verbintenis zonder enige juridische waarde."
+      ],
+      "userAnswerText": "Een verbintenis die een specifiek resultaat vereist.",
+      "correctAnswerText": "Een verbintenis die een specifiek resultaat vereist.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Wat gebeurt er als een schuldenaar zijn verbintenis niet nakomt?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De verbintenis vervalt automatisch.",
+        "De schuldeiser kan de schuldenaar in rechte dwingen.",
+        "De schuldeiser kan niets doen.",
+        "De verbintenis wordt aangemerkt als een natuurlijke verbintenis."
+      ],
+      "userAnswerText": "De schuldeiser kan de schuldenaar in rechte dwingen.",
+      "correctAnswerText": "De schuldeiser kan de schuldenaar in rechte dwingen.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Wat is een kenmerk van een morele verbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "Altijd afdwingbaar in de rechtbank.",
+        "Nooit afdwingbaar.",
+        "Afdwingbaar als de andere partij het eist.",
+        "Altijd bindend voor beide partijen."
+      ],
+      "userAnswerText": "Nooit afdwingbaar.",
+      "correctAnswerText": "Nooit afdwingbaar.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Wat is het voorwerp van een verbintenis?",
+      "type": "mcq",
+      "userAnswer": "B",
+      "correctAnswer": "B",
+      "options": [
+        "De wettelijke basis van de verbintenis.",
+        "De prestatie die de schuldenaar moet leveren.",
+        "De relatie tussen partijen.",
+        "De juridische gevolgen van een overeenkomst."
+      ],
+      "userAnswerText": "De prestatie die de schuldenaar moet leveren.",
+      "correctAnswerText": "De prestatie die de schuldenaar moet leveren.",
+      "isCorrect": true
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Wat is het gevolg van de erkenning van een natuurlijke verbintenis?",
+      "type": "mcq",
+      "userAnswer": "A",
+      "correctAnswer": "A",
+      "options": [
+        "Er ontstaat automatisch een verbintenis.",
+        "Er is geen enkele juridische waarde.",
+        "De verbintenis vervalt.",
+        "De prestatie kan niet meer geëist worden."
+      ],
+      "userAnswerText": "Er ontstaat automatisch een verbintenis.",
+      "correctAnswerText": "Er ontstaat automatisch een verbintenis.",
+      "isCorrect": true
+    }
+  ],
+  "questions": [
+    {
+      "question": "Wat is een verbintenis volgens artikel 5.1 van het Burgerlijk Wetboek?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat kenmerkt een natuurlijke verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een voorbeeld van een wederkerige verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat houdt het principe van 'derdenwerking' in?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 0,
+      "correct": false
+    },
+    {
+      "question": "Volgens artikel 5.3, wat zijn de bronnen van verbintenissen?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een resultaatsverbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat gebeurt er als een schuldenaar zijn verbintenis niet nakomt?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is een kenmerk van een morele verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het voorwerp van een verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    },
+    {
+      "question": "Wat is het gevolg van de erkenning van een natuurlijke verbintenis?",
+      "question_type": "mcq",
+      "cognitive_level": "low",
+      "module_id": "mod_1772643438941",
+      "score": 100,
+      "correct": true
+    }
+  ],
+  "bad_questions_count": 1
+}

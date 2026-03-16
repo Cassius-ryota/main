@@ -1,0 +1,310 @@
+{
+  "created_at": "2026-03-04T12:07:23.332Z",
+  "last_updated": "2026-03-06T20:59:50.348Z",
+  "module_id": "mod_1772624419252",
+  "module_title": "Ethiek - H3- Kant - 2526",
+  "total_count": 29,
+  "questions": [
+    {
+      "question": "Wat is het grondprincipe van de zedelijkheid volgens Kant?",
+      "options": [
+        "De goede wil is het enige dat als goed kan worden beschouwd.",
+        "De zedenwet is een empirisch gegeven.",
+        "De zedelijke vrijheid is volledig onafhankelijk.",
+        "De zedelijkheid is gebaseerd op sociale normen."
+      ],
+      "correct_answer": "A",
+      "topic": "Zedelijkheid",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat wordt bedoeld met het morele factum?",
+      "options": [
+        "Het zedelijk bewustzijn van het individu.",
+        "De sociale normen die gedrag bepalen.",
+        "De wetgeving van de staat.",
+        "De subjectieve ervaringen van een persoon."
+      ],
+      "correct_answer": "A",
+      "topic": "Zedelijk bewustzijn",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de categorische imperatief volgens Kant?",
+      "options": [
+        "Een regel die alleen geldt voor specifieke situaties.",
+        "Een morele wet die universieel toepasbaar is.",
+        "Een persoonlijke voorkeur in morele beslissingen.",
+        "Een richtlijn voor juridische beslissingen."
+      ],
+      "correct_answer": "B",
+      "topic": "Kategorische imperatief",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van de goede wil volgens Kant?",
+      "options": [
+        "Deze handelt uit plicht.",
+        "Deze is altijd succesvol.",
+        "Deze is subjectief en persoonlijk.",
+        "Deze is afhankelijk van de gevolgen."
+      ],
+      "correct_answer": "A",
+      "topic": "Goede wil",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de eerste formulering van de categorische imperatief?",
+      "options": [
+        "Handel volgens de maxime die je als een algemeen wet kunt willen.",
+        "Respecteer de mensheid in jezelf en anderen.",
+        "Gebruik anderen nooit louter als middel.",
+        "Streef altijd naar geluk."
+      ],
+      "correct_answer": "A",
+      "topic": "Categorische imperatief",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het eindpunt van de regressieve analyse van het morele factum?",
+      "options": [
+        "De autonomie vraagt geen verdere fundering.",
+        "De zedenwet heeft geen waarde.",
+        "De goede wil is subjectief.",
+        "Vrijheid is een illusie."
+      ],
+      "correct_answer": "A",
+      "topic": "Zedelijk bewustzijn",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent autonomie in de context van Kants ethiek?",
+      "options": [
+        "Zelfbepaling in morele keuzes.",
+        "Afhankelijkheid van externe normen.",
+        "De afwezigheid van regels.",
+        "Een staat van volledige vrijheid."
+      ],
+      "correct_answer": "A",
+      "topic": "Autonomie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de fundering van de categorische imperatief?",
+      "options": [
+        "De goede wil.",
+        "De sociale contracten.",
+        "De gevolgen van daden.",
+        "De historische context."
+      ],
+      "correct_answer": "A",
+      "topic": "Categorische imperatief",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt het begrip 'persoon' in volgens Kant?",
+      "options": [
+        "De capaciteit tot zedelijk handelen.",
+        "De sociale status van een individu.",
+        "De juridische rechten van een persoon.",
+        "De subjectieve ervaring van een individu."
+      ],
+      "correct_answer": "A",
+      "topic": "Persoon",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de relatie tussen vrijheid en zedelijk bewustzijn volgens Kant?",
+      "options": [
+        "Vrijheid is de basis van zedelijk bewustzijn.",
+        "Zedelijk bewustzijn leidt tot vrijheid.",
+        "Vrijheid is irrelevant voor zedelijkheid.",
+        "Zedelijk bewustzijn is onafhankelijk van vrijheid."
+      ],
+      "correct_answer": "A",
+      "topic": "Vrijheid en zedelijk bewustzijn",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de betekenis van 'respect voor de persoon' in de tweede formulering van de KI?",
+      "options": [
+        "Iedereen moet als doel worden behandeld.",
+        "Er zijn geen grenzen aan het gebruik van mensen.",
+        "Mensen zijn altijd louter middelen.",
+        "Zelfrespect is niet belangrijk."
+      ],
+      "correct_answer": "A",
+      "topic": "Respect voor de persoon",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat zegt Kant over de goede wil?",
+      "options": [
+        "Het is het enige dat zonder beperking goed is.",
+        "Het is subjectief en afhankelijk van de situatie.",
+        "Het is een middel om geluk te bereiken.",
+        "Het is irrelevant voor ethische overwegingen."
+      ],
+      "correct_answer": "A",
+      "topic": "Goede wil",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de essentie van Kants moraalfilosofie?",
+      "options": [
+        "De nadruk op de autonomie van de persoon.",
+        "De focus op de gevolgen van daden.",
+        "De afhankelijkheid van sociale normen.",
+        "De subjectiviteit van ethiek."
+      ],
+      "correct_answer": "A",
+      "topic": "Kants moraalfilosofie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'universalisering' in de context van de categorische imperatief?",
+      "options": [
+        "Een maxime moet als algemeen wet kunnen gelden.",
+        "Elke daad is subjectief.",
+        "De gevolgen zijn belangrijker dan de intenties.",
+        "Zedelijke normen zijn niet noodzakelijk."
+      ],
+      "correct_answer": "A",
+      "topic": "Universalisering",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat verstaat men onder het morele factum volgens Kant?",
+      "topic": "Zedelijk bewustzijn",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de rol van de goede wil in Kants ethiek?",
+      "topic": "Goede wil",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt Kants categorische imperatief in?",
+      "topic": "Categorische imperatief",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen hypothetische en categorische imperatieven volgens Kant?",
+      "topic": "Imperatieven",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat betekent de formulering van de categorische imperatief die verwijst naar universaliteit?",
+      "topic": "Universaliteit",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt het begrip autonomie in binnen Kants ethiek?",
+      "topic": "Autonomie",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van de zedenwet in Kants filosofie?",
+      "topic": "Zedenwet",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe definieert Kant de vrijheid in zijn ethiek?",
+      "topic": "Vrijheid",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de relatie tussen autonomie en de zedelijke imperatief volgens Kant?",
+      "topic": "Relatie autonomie en zedelijke imperatief",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Welke rol speelt de menselijke waardigheid in Kants ethiek?",
+      "topic": "Menselijke waardigheid",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat betekent het om de mensheid niet louter als middel te gebruiken volgens Kant?",
+      "topic": "Respect voor de persoon",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van de term 'maxime' in Kants ethische theorie?",
+      "topic": "Maxime",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe kan men de praktische rede volgens Kant begrijpen?",
+      "topic": "Praktische rede",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat verstaat Kant onder de term 'hoogste goed'?",
+      "topic": "Hoogste goed",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de implicaties van Kants idee dat de vrijheid de basis is van het zedelijk bewustzijn?",
+      "topic": "Implicaties van vrijheid",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    }
+  ]
+}

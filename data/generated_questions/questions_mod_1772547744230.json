@@ -1,9 +1,9 @@
 {
   "created_at": "2026-03-03T14:27:09.447Z",
-  "last_updated": "2026-03-03T14:27:09.447Z",
+  "last_updated": "2026-03-06T20:47:41.165Z",
   "module_id": "mod_1772547744230",
   "module_title": "Sottiaux_3",
-  "total_count": 15,
+  "total_count": 30,
   "questions": [
     {
       "question": "Wat betekent de term 'rechtsorde' in het Belgisch recht?",
@@ -214,6 +214,111 @@
       "cognitive_level": "low",
       "bloom_level": 1,
       "question_type": "mcq"
+    },
+    {
+      "question": "Wat verstaat men onder de term 'rechtsorde' in het Belgisch recht?",
+      "topic": "Algemene begrippen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen directe en onrechtstreekse toepasselijkheid?",
+      "topic": "Geldigheid",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt het voorrangsbeginsel in binnen de Belgische rechtsorde?",
+      "topic": "Voorrang",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de gevolgen van een conflict tussen rechtsnormen in België?",
+      "topic": "Gevolgen conflict",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat betekent 'inroepbaarheid' in de context van het Belgisch recht?",
+      "topic": "Inroepbaarheid",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de rol van de rechter in het Belgische rechtssysteem?",
+      "topic": "Rol rechter",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt het begrip 'federale staat' in binnen het Belgisch recht?",
+      "topic": "Federale staat",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is de betekenis van 'monisme' in het Belgisch recht?",
+      "topic": "Monisme",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Hoe is de verhouding tussen internationale en nationale rechtsnormen geregeld in België?",
+      "topic": "Verhoudingen tussen rechtsnormen",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt de term 'directe werking' in en wanneer is deze van toepassing?",
+      "topic": "Directe werking",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de belangrijkste bepalingen van artikel 34 van de Belgische Grondwet?",
+      "topic": "Artikel 34 G.W.",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat is het verschil tussen exclusieve en gedeelde bevoegdheden binnen een federale staat?",
+      "topic": "Bevoegdheden",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Welke rol speelt de Europese Unie in de Belgische rechtsorde?",
+      "topic": "Europese Unie perspectief",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat zijn de implicaties van het arrest Van Gend & Loos voor het Belgische recht?",
+      "topic": "Arrest Van Gend & Loos",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
+    },
+    {
+      "question": "Wat houdt het begrip 'constitutioneel pluralisme' in?",
+      "topic": "Constitutioneel pluralisme",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "open"
     }
   ]
 }
